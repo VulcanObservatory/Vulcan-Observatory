@@ -21,6 +21,11 @@ function pick(list, when) {
       risks: a.riscos ?? [], description: a.descricao ?? null, instructions: a.instrucoes ?? null,
       start: stamp(a.data_inicio, a.hora_inicio), end: stamp(a.data_fim, a.hora_fim),
       cities: ours.sort((x, y) => x.localeCompare(y, 'pt')), states: a.estados ?? null,
+      // tamanho real do aviso: quantos municipios ele cobre e em quantos estados. Sem isso o post
+      // dizia "13 cidades", que e so o nosso recorte, nao a area do aviso.
+      municipalities_total: codes.size,
+      states_count: String(a.estados ?? '').split(',').filter((x) => x.trim()).length,
+      url: `https://avisos.inmet.gov.br/${a.id}`,
     })
   }
   return out.sort((x, y) => (x.start ?? '').localeCompare(y.start ?? '') || String(x.severity).localeCompare(String(y.severity)))
@@ -81,7 +86,7 @@ export async function collectAlerts() {
   const cem = await collectCemaden().catch((e) => ({ updated: null, source: { name: 'CEMADEN, painel de alertas', url: 'https://painelalertas.cemaden.gov.br/', api: CEMADEN }, alerts: [], error: String(e.message ?? e) }))
   return {
     generated_at: new Date().toISOString(),
-    source: { name: 'INMET, avisos meteorologicos ativos', url: 'https://portal.inmet.gov.br/avisos', api: API },
+    source: { name: 'INMET, avisos meteorologicos ativos', url: 'https://avisos.inmet.gov.br', api: API },
     municipalities: cities.length,
     active, upcoming,
     cemaden: cem,

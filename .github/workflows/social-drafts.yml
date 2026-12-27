@@ -1,0 +1,40 @@
+name: Posts sociais (rascunhos)
+on:
+  schedule: [{ cron: '10 8 * * *' }]   # 05:10 BRT, depois do coletor diário das 07:17 UTC
+  workflow_dispatch:
+    inputs:
+      only: { description: 'inmet,barragens,noticia,institucional (vazio = todos)', required: false }
+      limit: { description: 'máximo de posts', required: false }
+permissions: { contents: read }
+concurrency: { group: social-drafts, cancel-in-progress: false }
+jobs:
+  posts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Índice anterior (para não repetir aviso já postado)
+        uses: actions/cache/restore@v4
+        with:
+          path: social-drafts/index.json
+          key: social-index-${{ github.run_id }}
+          restore-keys: social-index-
+      - name: Gerar rascunhos
+        run: |
+          ARGS=""
+          [ -n "${{ github.event.inputs.only }}" ] && ARGS="$ARGS --only ${{ github.event.inputs.only }}"
+          [ -n "${{ github.event.inputs.limit }}" ] && ARGS="$ARGS --limit ${{ github.event.inputs.limit }}"
+          python3 scripts/social/generate-posts.py $ARGS
+        env: { CHROME_BIN: google-chrome }
+      - name: Guardar índice
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: social-drafts/index.json
+          key: social-index-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: social-drafts
+          path: social-drafts/
+          retention-days: 30

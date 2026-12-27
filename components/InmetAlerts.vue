@@ -28,7 +28,7 @@
 const props = defineProps<{ variant?: 'home' | 'city'; city?: string }>()
 const { active, data } = useInmetAlerts()
 const { t } = useLocale()
-const SOURCE = 'https://portal.inmet.gov.br/avisos'
+const SOURCE = 'https://avisos.inmet.gov.br'
 const ready = computed(() => !!data.value)
 const lvl = (a: { severity: string }) => (a.severity === 'Grande Perigo' ? 3 : a.severity === 'Perigo' ? 2 : 1)
 const dt = (s: string | null) => {

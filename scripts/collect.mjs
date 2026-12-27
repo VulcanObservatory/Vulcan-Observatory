@@ -35,9 +35,9 @@ try {
   writeFileSync('public/data/alerts.json', JSON.stringify(al))
   // CEMADEN travels in the same file; when it fails the INMET warnings are still published and the note says why.
   const cemErr = al.cemaden?.error
-  health.push({ id: 'inmet-avisos', name: 'INMET e CEMADEN, avisos e alertas', url: 'https://portal.inmet.gov.br/avisos', kind: 'dado oficial', status: 'ok', items: al.active.length + al.upcoming.length + (al.cemaden?.alerts?.length ?? 0), ...(cemErr ? { note: `CEMADEN: ${cemErr}` } : {}) })
+  health.push({ id: 'inmet-avisos', name: 'INMET e CEMADEN, avisos e alertas', url: 'https://avisos.inmet.gov.br', kind: 'dado oficial', status: 'ok', items: al.active.length + al.upcoming.length + (al.cemaden?.alerts?.length ?? 0), ...(cemErr ? { note: `CEMADEN: ${cemErr}` } : {}) })
 }
-catch (e) { console.error('inmet-avisos:', e.message); health.push({ id: 'inmet-avisos', name: 'INMET, avisos meteorologicos', url: 'https://portal.inmet.gov.br/avisos', kind: 'dado oficial', status: 'falhou, mantendo dados anteriores', items: 0, note: String(e.message ?? e) }) }
+catch (e) { console.error('inmet-avisos:', e.message); health.push({ id: 'inmet-avisos', name: 'INMET, avisos meteorologicos', url: 'https://avisos.inmet.gov.br', kind: 'dado oficial', status: 'falhou, mantendo dados anteriores', items: 0, note: String(e.message ?? e) }) }
 // Keep older headlines of a feed that failed today.
 const failed = new Set(r.health.filter((h) => h.status === 'falhou').map((h) => h.name))
 rss.push(...prev.filter((x) => x.type === 'noticia' && failed.has(x.source.name)))
