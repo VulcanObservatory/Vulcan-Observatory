@@ -5,6 +5,7 @@ import { onboardingPublic, onboardingAdmin } from './onboarding.mjs';
 import { layoutsPublic, layoutsAdmin, siteConfigPublic, siteConfigAdmin } from './layouts.mjs';
 import { handlePublic as suggestPublic, handleAdmin as suggestAdmin } from './suggestions.mjs';
 import { postsPublic, postsAdmin } from './posts.mjs';
+import { socialDrafts } from './social-drafts.mjs';
 import { likesPublic } from './likes.mjs';
 import { prefsSession, unsubscribePublic } from './prefs.mjs';
 import { focousPublic, focousSession } from './focous.mjs';
@@ -534,6 +535,7 @@ async function adminPlaces(req, env, path, m, url, actor) {
   if (path.startsWith('/api/admin/coverage')) return coverageAdmin({ req, env, path, m, url, actor, json, err, readJson, sb, sbJson, sbReady, placeAudit });
   if (path.startsWith('/api/admin/leitor')) return leitorAdmin({ req, env, path, m, url, actor, json, err, readJson, sb, sbJson, sbReady, placeAudit });
   if (path.startsWith('/api/admin/posts')) return postsAdmin({ url, req, env, path, m, actor, json, err, readJson, sbJson, sbReady, placeAudit });
+  if (path === '/api/admin/social-drafts' || path.startsWith('/api/admin/social-drafts/')) { const r = await socialDrafts({ req, env, path, m, url, actor, json, err, readJson, sbJson, sbReady }); if (r) return r; }
   { const r = await peopleAdmin({ req, env, path, m, url, actor, json, err, readJson, sb, sbJson, sbReady }); if (r) return r; }
   if (path.startsWith('/api/admin/hero')) return adminHero(req, env, path, m, actor);
   if (path.startsWith('/api/admin/gmaps/')) return gmapsAdmin({ req, env, path, m, actor, json, err, readJson, sbJson, sbReady, placeAudit, mirror, clean, esc });
