@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-27T14:42:47.719Z",
+ "generated_at": "2026-12-27T15:29:45.075Z",
  "cities": [
   {
    "slug": "caldas",
    "name": "Caldas",
    "uf": "MG",
    "counts": {
-    "news": 40,
+    "news": 39,
     "camara": 4,
     "photos": 18,
     "species": 93,
@@ -31,7 +31,9 @@
     "ucs": 1,
     "osm_areas": 2
    },
-   "failed": []
+   "failed": [
+    "osmplaces"
+   ]
   },
   {
    "slug": "aguas-da-prata",
@@ -166,7 +168,7 @@
    "name": "Botelhos",
    "uf": "MG",
    "counts": {
-    "news": 18,
+    "news": 17,
     "camara": 15,
     "photos": 15,
     "species": 22,
