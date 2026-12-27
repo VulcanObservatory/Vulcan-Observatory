@@ -4,7 +4,7 @@ on:
   # para aviso novo virar rascunho no mesmo dia.
   schedule: [{ cron: '10 8 * * *' }]   # 05:10 BRT, caso a coleta não tenha rodado
   workflow_run:
-    workflows: ['Collect data (daily)']
+    workflows: ['Collect data (daily)', 'Collect alerts (every 3 hours)']
     types: [completed]
   workflow_dispatch:
     inputs:
