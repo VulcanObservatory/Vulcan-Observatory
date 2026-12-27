@@ -1,6 +1,11 @@
 name: Posts sociais (rascunhos)
 on:
-  schedule: [{ cron: '10 8 * * *' }]   # 05:10 BRT, depois do coletor diário das 07:17 UTC
+  # o cron é só a rede de segurança: o gatilho normal é o fim de cada coleta diária,
+  # para aviso novo virar rascunho no mesmo dia.
+  schedule: [{ cron: '10 8 * * *' }]   # 05:10 BRT, caso a coleta não tenha rodado
+  workflow_run:
+    workflows: ['Collect data (daily)']
+    types: [completed]
   workflow_dispatch:
     inputs:
       only: { description: 'inmet,barragens,noticia,institucional (vazio = todos)', required: false }
@@ -10,6 +15,7 @@ concurrency: { group: social-drafts, cancel-in-progress: false }
 jobs:
   posts:
     runs-on: ubuntu-latest
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
