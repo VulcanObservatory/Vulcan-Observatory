@@ -290,8 +290,20 @@ function regionSort(a, b) {
 }
 
 export async function collectDamRegistry() {
-  const res = await fetch(CSV, { headers: { 'user-agent': UA, accept: 'text/csv,*/*' }, signal: AbortSignal.timeout(120000) })
-  if (!res.ok) throw new Error(`SIGBM CSV: HTTP ${res.status}`)
+  // The GitHub runner failed once with a bare "fetch failed" while the CSV answered fine from a browser and
+  // from here, so try again with backoff and, as a last resort, over plain http. The file is public either way.
+  const tries = [CSV, CSV, CSV.replace('https://', 'http://')]
+  let res = null, last = 'sem resposta'
+  for (let i = 0; i < tries.length; i++) {
+    try {
+      const r = await fetch(tries[i], { headers: { 'user-agent': UA, accept: 'text/csv,*/*', connection: 'close' }, signal: AbortSignal.timeout(120000) })
+      if (!r.ok) { last = `HTTP ${r.status}`; continue }
+      res = r
+      break
+    } catch (e) { last = String(e.message ?? e) }
+    if (i < tries.length - 1) await new Promise((ok) => setTimeout(ok, 3000 * (i + 1)))
+  }
+  if (!res) throw new Error(`SIGBM CSV: ${last}`)
   const text = decode(Buffer.from(await res.arrayBuffer()))
   const rows = parseCsv(text)
   const head = rows.shift()
