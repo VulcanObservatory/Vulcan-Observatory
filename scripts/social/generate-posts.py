@@ -1655,9 +1655,17 @@ def page_dams_others(ev, label, photo, total, top=10, no=5):
     for lv in ("Emergência Nivel 1", "Emergência Nivel 2", "Emergência Nivel 3", "Nível de Alerta", "Sem emergência"):
         if by.get(lv):
             parts.append(f"{by[lv]} {_lvl(lv).lower()}")
+    # Só o que o SIGBM mostra: nível declarado e PAEBM por barragem. PAEBM depende da classificação de
+    # risco e dano (PNSB), não do nível de emergência, então a frase não afirma relação entre os dois.
     quiet = all("Sem emergência" in (x.get("level") or "") for x in dams) if dams else False
-    _quiet_line = ('<div class="dmid" style="margin-top:18px;font-size:19px">Nenhuma destas está em emergência: '
-                   'entram no mapa do raio, mas não exigem plano de ação nem aviso a quem está a jusante.</div>') if quiet else ""
+    n_paebm = sum(1 for x in dams if x.get("paebm"))
+    _quiet_line = ""
+    if quiet:
+        pa = (f"{n_paebm} têm PAEBM (plano de ação emergencial) e {len(dams) - n_paebm} não"
+              if 0 < n_paebm < len(dams) else
+              (f"todas as {len(dams)} têm PAEBM" if n_paebm else "nenhuma tem PAEBM"))
+        _quiet_line = ('<div class="dmid" style="margin-top:18px;font-size:19px">Nenhuma destas tem nível de '
+                       f'emergência declarado no SIGBM. {pa}.</div>')
     body = f"""<div class="dbody">
     <div class="dkick">as demais do raio de {radius.get('km') or 150} km</div>
     <div class="dtitle">O RESTO<br><span class="acc">DO RAIO</span></div>
