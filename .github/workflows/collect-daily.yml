@@ -13,6 +13,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - name: poppler-utils, para ler o PDF do boletim da ANM
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - name: Collect public sources
         run: node scripts/collect.mjs
       - name: Terras raras counts per municipality (spatial join on the fresh ANM polygons)
