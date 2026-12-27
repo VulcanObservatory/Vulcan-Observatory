@@ -4,6 +4,11 @@ on:
     branches: [master]
   workflow_dispatch:
   workflow_call:
+    inputs:
+      ref:
+        description: 'Commit ou branch a publicar (vazio = o que disparou o workflow)'
+        type: string
+        required: false
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
 jobs:
@@ -11,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref || github.ref_name }}
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: pnpm }

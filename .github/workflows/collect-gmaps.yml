@@ -7,6 +7,9 @@ permissions: { contents: write }
 jobs:
   collect:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      commit: ${{ steps.commit.outputs.commit }}
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
@@ -20,17 +23,29 @@ jobs:
         env: { GMAPS_BIN: /tmp/gms }
         run: node scripts/collect-gmaps.mjs
       - name: Commit when changed
+        id: commit
         run: |
+          echo "changed=0" >> "$GITHUB_OUTPUT"
           git config user.name guardioesdaterra
           git config user.email guardioesdaterra@users.noreply.github.com
           git add public/data/gmaps-candidates.json
-          if ! git diff --cached --quiet; then
-            git commit -m "data: google maps candidates"
-            for i in 1 2 3 4 5; do
-              git fetch -q origin "$GITHUB_REF_NAME"
-              git rebase -X theirs "origin/$GITHUB_REF_NAME" || { git rebase --abort; exit 1; }
-              git push && break
-              [ "$i" = 5 ] && exit 1
-              sleep $((i * 5))
-            done
-          fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data: google maps candidates"
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git rebase -X theirs "origin/$GITHUB_REF_NAME" || { git rebase --abort; exit 1; }
+            if git push; then pushed=1; break; fi
+            sleep $((i * 5))
+          done
+          [ "$pushed" = 1 ] || exit 1
+          echo "changed=1" >> "$GITHUB_OUTPUT"
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  # O push do coletor usa o token do Actions, que não reaciona workflows.
+  # Sem este job, o site continuaria com os dados antigos até o próximo push de código.
+  deploy:
+    needs: collect
+    if: needs.collect.outputs.changed == '1'
+    uses: ./.github/workflows/deploy.yml
+    with: { ref: '${{ needs.collect.outputs.commit }}' }
+    permissions: { contents: read, pages: write, id-token: write }
