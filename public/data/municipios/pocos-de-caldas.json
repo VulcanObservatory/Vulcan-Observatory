@@ -5,10 +5,10 @@
  "ibge": 3151800,
  "lat": -21.7878,
  "lon": -46.5619,
- "generated_at": "2026-12-27T13:16:57.421Z",
+ "generated_at": "2026-12-27T14:19:03.924Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "title": "Poços de Caldas",
    "description": "município brasileiro do estado de Minas Gerais",
    "extract": "Poços de Caldas é um município brasileiro do estado de Minas Gerais, na Região Sudeste do país. Está localizado na Região Imediata de Poços de Caldas e na Região Geográfica Intermediária de Pouso Alegre. Segundo a estimativa do IBGE para 2024, possui 171 533 habitantes, sendo o 15º município mais populoso do estado e o mais populoso do Sul de Minas.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "qid": "Q817216",
    "url": "https://www.wikidata.org/wiki/Q817216",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "POÇOS DE CALDAS,M.G. DO ALTO DO BONDINHO - panoramio.jpg",
@@ -226,7 +226,7 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-21.7878,-46.5619"
   },
   "inat": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "place_id": 22254,
    "place": "Poços de Caldas, MG, BR",
    "url": "https://www.inaturalist.org/observations?place_id=22254&quality_grade=research",
@@ -358,102 +358,104 @@
    "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
   },
   "camara": {
-   "fetched_at": "2026-12-08T21:17:08.139Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "name": "Câmara Municipal de Poços de Caldas",
    "site": "https://www.pocosdecaldas.mg.leg.br/",
    "items": [
     {
-     "title": "4. Rio de Janeiro-RJ: a lei que quase existiu",
-     "date": "2026-12-08",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/biblioteca-do-poder-legislativo-de-pocos-de-caldas/dose-legal/1a-temporada/4-rio-de-janeiro-rj-a-lei-que-quase-existiu"
+     "title": "Sessão Solene de Outorga de Título de Cidadania ao Desemb. Nelson Missias de Morais - 2023",
+     "text": "Dia 11 de agosto de 2023, às 10h, em solenidade realizada no Plenário da Câmara Municipal de Poços de Caldas, o Dr. Nelson Missias de Morais, Desembargador do Tribunal de Justiça do Estado de MG, recebeu o Título de Cidadania Poçoscaldense.",
+     "date": "2026-12-23",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/fotos/sessao-solene-de-outorga-de-titulo-de-cidadania-ao-desemb-nelson-missias-de-morais-2023"
     },
     {
-     "title": "Câmara de Poços elege nova Mesa Diretora para o biênio 2027/2028",
-     "text": "Nova composição",
-     "date": "2026-12-07",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/camara-de-pocos-elege-nova-mesa-diretora-para-o-bienio-2027-2028"
+     "title": "Lucas Arruda pede informações sobre represas e prevenção de alagamentos",
+     "text": "Comportas",
+     "date": "2026-12-23",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/lucas-arruda-pede-informacoes-sobre-represas-e-prevencao-de-alagamentos"
     },
     {
-     "title": "3. Guarulhos-SP: o bloco que entrou no calendário",
-     "date": "2026-12-07",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/biblioteca-do-poder-legislativo-de-pocos-de-caldas/dose-legal/1a-temporada/guarulhos-sp-o-bloco-que-entrou-no-calendario"
+     "title": "Sessão Comemorativa pelos 95 anos do Colégio Jesus Maria José - 2023",
+     "text": "Dia 20 de junho de 2023, às 19:30, a Câmara Municipal realizou uma homenagem pelos 95 anos do Colégio Jesus Maria José.",
+     "date": "2026-12-23",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/fotos/sessao-comemorativa-pelos-95-anos-do-colegio-jesus-maria-jose-2023"
     },
     {
-     "title": "Cerimônia de inauguração da TV Câmara acontece na próxima sexta-feira",
-     "text": "Rede Legislativa de Rádio e TV",
-     "date": "2026-12-04",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/cerimonia-de-inauguracao-da-tv-camara-acontece-na-proxima-sexta-feira"
+     "title": "Câmara de Poços e TCE-MG firmam parceria para novos projetos de educação cidadã em 2027",
+     "text": "Protocolo de Intenções",
+     "date": "2026-12-23",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/camara-de-pocos-e-tce-mg-firmam-parceria-para-novos-projetos-de-educacao-cidada-em-2027"
     },
     {
-     "title": "Dofu questiona andamento de programa de cidadania e sustentabilidade nas escolas",
-     "text": "Educação cidadã",
-     "date": "2026-12-04",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/dofu-questiona-andamento-de-programa-de-cidadania-e-sustentabilidade-nas-escolas"
+     "title": "Dofu solicita informações sobre transferências de recursos do Grupo DME ao Município",
+     "text": "Capacidade de investimentos",
+     "date": "2026-12-23",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/dofu-solicita-informacoes-sobre-transferencias-de-recursos-do-grupo-dme-ao-municipio"
     },
     {
-     "title": "Audiência vai debater desafios e propostas para o fortalecimento do turismo em Poços",
-     "text": "Demandas",
-     "date": "2026-12-04",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/audiencia-vai-debater-desafios-e-propostas-para-o-fortalecimento-do-turismo-em-pocos"
+     "title": "NOTA DE REPÚDIO E SOLIDARIEDADE",
+     "date": "2026-12-23",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/nota-de-repudio-e-solidariedade"
     },
     {
-     "title": "Flavinho aciona MP por atrasos nos pagamentos às instituições e falta de transporte rural",
-     "text": "Ofícios",
-     "date": "2026-12-04",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/flavinho-aciona-mp-por-atrasos-nos-pagamentos-as-instituicoes-e-falta-de-transporte-rural"
+     "title": "Vereadores do PL destacam trabalho legislativo realizado em 2026",
+     "text": "Fiscalização",
+     "date": "2026-12-22",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/vereadores-do-pl-destacam-trabalho-legislativo-realizado-em-2026"
     },
     {
-     "title": "Escola SESI e PUC Minas são destaques no Câmara em Visita de novembro",
-     "text": "Educação para cidadania",
-     "date": "2026-12-04",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/escola-sesi-e-puc-minas-sao-destaques-no-camara-em-visita-de-novembro"
+     "title": "Trilha da Cidadania: Câmara lança cartilha voltada ao público infantil",
+     "text": "Participação social",
+     "date": "2026-12-21",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/trilha-da-cidadania-camara-lanca-cartilha-voltada-ao-publico-infantil"
     },
     {
-     "title": "2 . Ribeirão Preto-SP: um dia contra o estigma",
-     "date": "2026-12-04",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/biblioteca-do-poder-legislativo-de-pocos-de-caldas/dose-legal/1a-temporada/2-ribeirao-preto-sp-um-dia-contra-o-estigma"
+     "title": "Câmara Municipal realiza última sessão de 2026 e encerra ano legislativo",
+     "text": "Extraordinária",
+     "date": "2026-12-21",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/camara-municipal-realiza-ultima-sessao-de-2026-e-encerra-ano-legislativo"
     },
     {
-     "title": "Câmara realiza Sessão Comemorativa pelos 20 anos do SAMU em Poços de Caldas",
-     "text": "Reconhecimento",
-     "date": "2026-12-03",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/camara-realiza-sessao-comemorativa-pelos-20-anos-do-samu-em-pocos-de-caldas"
+     "title": "Sessão Comemorativa pelos 30 anos de fundação do Capítulo Poços de Caldas da Ordem Demolay n. 182 - 2023",
+     "text": "Dia 25 de abril de 2023, às 19h30, a Câmara Municipal realizou a cerimônia de homenagem pelos 30 anos de fundação da Ordem Demolay n. 182 - Poços de Caldas - 2023.",
+     "date": "2026-12-21",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/fotos/sessao-comemorativa-em-homenagem-pelos-30-anos-de-fundacao-do-capitulo-pocos-de-caldas-da-ordem-demolay-n-182-2023"
     },
     {
-     "title": "Mafra questiona suspensão de licitação do Plano de Saneamento e seus impactos após chuvas",
-     "text": "Requerimento",
-     "date": "2026-12-03",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/mafra-questiona-suspensao-de-licitacao-do-plano-de-saneamento-e-seus-impactos-apos-chuvas"
+     "title": "Câmara de Poços participa do V Seminário da Rede Equidade",
+     "text": "\"Ações Afirmativas e Trajetórias Negras no Serviço Público”",
+     "date": "2026-12-21",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/camara-de-pocos-participa-do-v-seminario-da-rede-equidade"
     },
     {
-     "title": "Álvaro Cagnani recebe resposta sobre prevenção e atendimento de pneumonia infantil",
-     "text": "Pediatria",
-     "date": "2026-12-03",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/alvaro-cagnani-recebe-resposta-sobre-prevencao-e-atendimento-de-pneumonia-infantil"
+     "title": "Inscrições de escolas para o Parlamento Jovem vão até 31 de janeiro",
+     "text": "Escola do Legislativo",
+     "date": "2026-12-18",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/inscricoes-de-escolas-para-o-parlamento-jovem-vao-ate-31-de-janeiro"
     },
     {
-     "title": "1. Minas Gerais: o caminho de Guimarães Rosa",
-     "date": "2026-12-03",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/biblioteca-do-poder-legislativo-de-pocos-de-caldas/dose-legal/1a-temporada/1-minas-gerais-o-caminho-de-guimaraes-rosa"
+     "title": "Mafra cobra mapeamento de imóveis abandonados ou ociosos no município",
+     "text": "Leis já aprovadas",
+     "date": "2026-12-18",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/mafra-cobra-mapeamento-de-imoveis-abandonados-ou-ociosos-no-municipio"
     },
     {
-     "title": "1ª temporada",
-     "date": "2026-12-02",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/biblioteca-do-poder-legislativo-de-pocos-de-caldas/dose-legal/1a-temporada"
+     "title": "12. Biritiba-Mirim-SP: o projeto que proibia morrer",
+     "date": "2026-12-18",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/biblioteca-do-poder-legislativo-de-pocos-de-caldas/dose-legal/1a-temporada/12-biritiba-mirim-sp-o-projeto-que-proibia-morrer"
     },
     {
-     "title": "Dose Legal",
-     "text": "Um pouquinho diário de legislação inusitada que surge pelo Brasil",
-     "date": "2026-12-02",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/biblioteca-do-poder-legislativo-de-pocos-de-caldas/dose-legal"
+     "title": "Álvaro Cagnani pede informações sobre melhorias em Praça da Vila Cruz",
+     "text": "Manutenção e iluminação",
+     "date": "2026-12-17",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/alvaro-cagnani-pede-informacoes-sobre-melhorias-em-praca-da-vila-cruz"
     }
    ],
    "method": "rss",
-   "what": "notícias do site da Câmara (feed RSS)",
-   "stale": true
+   "what": "notícias do site da Câmara (feed RSS)"
   },
   "culture": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "counts": {
     "agente_cultural": 60,
     "outro": 1,
@@ -1787,33 +1789,94 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Sim, por instrumento legal"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9703"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Cultura"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Saúde"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9706"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9702"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Sim"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com previsão de tombamento de patrimônio material"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com previsão de tombamento de patrimônio imaterial"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9705"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "links": [
     {
      "status": "official: resultado preliminar da habilitação (edital de oportunidades)",
@@ -1832,7 +1895,7 @@
    "checked": "2026-12-05"
   },
   "osm": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "areas": [
     {
      "name": "Parque Grande",
@@ -1879,7 +1942,7 @@
    "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
   },
   "wikisections": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "História",
@@ -1985,7 +2048,7 @@
    "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
   },
   "ibge": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "population": {
     "value": 163742,
     "year": 2022
@@ -2004,11 +2067,10 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
-   "stale": true
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
   },
   "heritage": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "Tombamentos: bens tombados no município",
@@ -2028,7 +2090,7 @@
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
   "geopark": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "intro_pt": "O município fica sobre o Maciço Alcalino de Poços de Caldas. O artigo não atribui cada geossítio a um município; os abaixo estão no maciço.",
    "intro_en": "The municipality sits on the Poços de Caldas Alkaline Massif. The paper does not assign each geosite to a municipality; those below are in the massif.",
    "facts": [
@@ -2171,7 +2233,7 @@
    }
   },
   "osmplaces": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "see": [
     {
      "name": "Balneário Doutor Mário Mourão",
@@ -2744,11 +2806,10 @@
    "source": "OpenStreetMap",
    "license": "ODbL",
    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos.",
-   "stale": true
+   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
   },
   "falls": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "name": "Cachoeira",
@@ -2891,7 +2952,7 @@
    "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
   },
   "gmapsplaces": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "name": "Arte Ziriguidum",
@@ -3118,7 +3179,7 @@
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   },
   "visit": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "kind": "guia",
@@ -3161,7 +3222,7 @@
    "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
   },
   "cnuc": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "name": "PARQUE NATURAL MUNICIPAL DA SERRA DE SÃO DOMINGOS",
@@ -3176,11 +3237,10 @@
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
    "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
    "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576,
-   "stale": true
+   "total_in_cnuc": 3576
   },
   "news": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "Previsão do tempo hoje para Poços de Caldas (MG): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
@@ -3197,10 +3257,10 @@
      "collected": false
     },
     {
-     "title": "Lucas Arruda pede informações sobre represas e prevenção de alagamentos",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/lucas-arruda-pede-informacoes-sobre-represas-e-prevencao-de-alagamentos",
-     "source": "Câmara Municipal de Poços de Caldas",
-     "date": "2026-12-23",
+     "title": "Vereador questiona gestão das comportas de represas e alerta para alagamentos na zona oeste",
+     "url": "https://pocosja.com.br/noticia/politica/2026/12/24/vereador-questiona-gestao-das-comportas-de-represas-e-alerta-para-alagamentos-na-zona-oeste/",
+     "source": "Poços Já",
+     "date": "2026-12-24",
      "collected": false
     },
     {
@@ -3211,10 +3271,10 @@
      "collected": false
     },
     {
-     "title": "Vereadores do PL destacam trabalho legislativo realizado em 2026",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/vereadores-do-pl-destacam-trabalho-legislativo-realizado-em-2026",
+     "title": "Lucas Arruda pede informações sobre represas e prevenção de alagamentos",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/lucas-arruda-pede-informacoes-sobre-represas-e-prevencao-de-alagamentos",
      "source": "Câmara Municipal de Poços de Caldas",
-     "date": "2026-12-22",
+     "date": "2026-12-23",
      "collected": false
     },
     {
@@ -3232,6 +3292,20 @@
      "collected": false
     },
     {
+     "title": "Vereadores do PL destacam trabalho legislativo realizado em 2026",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/vereadores-do-pl-destacam-trabalho-legislativo-realizado-em-2026",
+     "source": "Câmara Municipal de Poços de Caldas",
+     "date": "2026-12-22",
+     "collected": false
+    },
+    {
+     "title": "Câmara de Poços participa do V Seminário da Rede Equidade",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/camara-de-pocos-participa-do-v-seminario-da-rede-equidade",
+     "source": "Câmara Municipal de Poços de Caldas",
+     "date": "2026-12-21",
+     "collected": false
+    },
+    {
      "title": "Câmara Municipal realiza última sessão de 2026 e encerra ano legislativo",
      "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/camara-municipal-realiza-ultima-sessao-de-2026-e-encerra-ano-legislativo",
      "source": "Câmara Municipal de Poços de Caldas",
@@ -3242,13 +3316,6 @@
      "title": "Verão começa com previsão de calor e pancadas de chuva",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcGN4dnNHbGpGckhfMzcyTURmQ2VjVTctM0lvNzRIYTduWTlfdmlzSnRVUzRVOUtwQ2I1QzA1Y3FNcVRmRDg4VmNoMkhISDdrLW5rMDlkUnZvajVtVjdUNkpNUXdIODlLekNsWHVIelBmQktPRVFTU0k3bHVjSFdUeWl6UUJ6bWhoTDhXUXF4akR6NV9PNnlBS2k5Nzg?oc=5",
      "source": "Prefeitura de Poços de Caldas",
-     "date": "2026-12-21",
-     "collected": false
-    },
-    {
-     "title": "Câmara de Poços participa do V Seminário da Rede Equidade",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/camara-de-pocos-participa-do-v-seminario-da-rede-equidade",
-     "source": "Câmara Municipal de Poços de Caldas",
      "date": "2026-12-21",
      "collected": false
     },
@@ -3270,13 +3337,6 @@
      "title": "Terras raras: TJMG rejeita pedido de liminar da Viridis e mantém suspensão do licenciamento",
      "url": "https://pocosja.com.br/noticia/cidade/2026/12/19/tjmg-nega-liminar-viridis-colossus/",
      "source": "Poços Já",
-     "date": "2026-12-19",
-     "collected": false
-    },
-    {
-     "title": "Gasolina em Poços de Caldas (MG) subiu ou caiu nesta semana? Veja preço",
-     "url": "https://economia.uol.com.br/noticias/redacao/2026/12/19/gasolina-em-pocos-de-caldas-mg-subiu-ou-caiu-nesta-semana-veja-preco.ghtm",
-     "source": "UOL Economia",
      "date": "2026-12-19",
      "collected": false
     },
@@ -3323,13 +3383,6 @@
      "collected": false
     },
     {
-     "title": "TCE suspende projetos de mineração de terras raras em duas cidades do Sul de Minas após apontar riscos de contaminação radioativa",
-     "url": "https://www.varginhaonline.com.br/regional/tce-suspende-projetos-terras-raras-pocos-de-caldas-caldas/",
-     "source": "Varginha Online",
-     "date": "2026-12-16",
-     "collected": false
-    },
-    {
      "title": "Previsão do tempo hoje para Poços de Caldas (MG): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPdl9NRi1YdFBWZG5jdmM1ZC1LMnhkUlFRa3dBUjNENXZaMjV0dU5fOUl4LWt1NEFfZzZHUzhmVFAtNDg2RzEzLUhYVGluRWl6cUp1M1VDazFBelJmRFRIUkJpYl9JTWlYWUhnMDFwRGVXdVZPNmtHM3gtRXgtNlFfdEpFcW5WbWdENmpUNGdGZWFkUlprZjdhSFBnR21ManBwYjdWNmlybVVYVGtueTNRNlk2WGs0M3lLSHZVMGdwelJWSUlKa2kyelZSekYzb0NPdDZ2Zl9hbDVTTzJKX0pxYW5Wa1VKMk5HSGlJZjRfMGFmRm9RN0hjZUdsNEcxc2hXVF90MExPTWstc3h4a0wza1RVQ016cWVCcDQ5NmkzRdIBrgJBVV95cUxPbUt4bm9FVkRCb1lEUnpYTmpkRFJUdVYzSmVSZ1NjcGxqaW1RdFN5bE9seDhpaV9nMUZkU0d5UUZwVXRwcl90aFg2alA5X0VyLVViSmRvUnZkY1J2M0pMS0duZUs5MDAxY3AyWVA1cmdkRFJFYmFCUk1uczM0d2Rob2dLeE5VUnhvY2hwYjFCTHJOenQzZjVSbGxKaEZMV0RrUlREcVJ1TndkNUw4RHVWRlVtTWJyZmJDUC1jbkM3SVhuaEFFa2h4dklOSDlZc01ZS1E3elRjUUpXZnVqZXJGY0hhdm82bmI0OHhIalh5bjlwR0NuYTFFeEVfVzE3T09JTmpTbmR1UDJJZTVrSE1MVlJDaVYwQmFHVnFFcXNCeGFaTEktYVUzejdCNDJrUQ?oc=5",
      "source": "G1",
@@ -3337,10 +3390,10 @@
      "collected": false
     },
     {
-     "title": "Audiência debate propostas sobre precatórios e novo REFIS em Poços de Caldas",
-     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/audiencia-debate-propostas-sobre-precatorios-e-novo-refis-em-pocos-de-caldas",
-     "source": "Câmara Municipal de Poços de Caldas",
-     "date": "2026-12-15",
+     "title": "TCE suspende projetos de mineração de terras raras em duas cidades do Sul de Minas após apontar riscos de contaminação radioativa",
+     "url": "https://www.varginhaonline.com.br/regional/tce-suspende-projetos-terras-raras-pocos-de-caldas-caldas/",
+     "source": "Varginha Online",
+     "date": "2026-12-16",
      "collected": false
     },
     {
@@ -3354,6 +3407,13 @@
      "title": "Artista plástico transforma terras raras em obras de arte em Poços de Caldas",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRmxDM3RDeXVoYVNsLUVERXdFdEx0aF9nTlptaVpxb2NwNUNXWFJ6VHY0NndWTWczb3ljYmpPM3A0RGpuOGlPd0dvcm9SamVaWmJNMi0zU1FMTFZiZW5YSzBSMzZ5cC11Q3lqR3FmQXByblZlVlVnNnZ6NFZfSkRzRlVzLTBTdEVrTWdSOGFwWDdDVUVRSXJvd19PaWZMTFgzMnpYeG4xc2J0UHZ5aENnNGZjOHpPeENfRkVENkVNRGFHdFFoQTdCQ1YtLS1Fc0tHRktSU3JBeFpIS21ZZlQtNTJReFRRdFh2U2VqOUU4WjNUcHI1S2xGM9IBhwJBVV95cUxQUjUyZUx2R3VYSThRdjRrNVBqanVJZUtkdko1TUFPSmJsdG9OdWh6TS13cklEdGJTUkVwcWgwSWU2dVNKYl82VDhyRXV0TzZSbEZrX0F3TEd0dkctaXV5Q2xyMVFRQUNzcDNMWDBFZXFZckk0blJQSmFYRXJBRFdYbVNMdlJaTnpJYno3ZS1JZTRZVGR3RXFsYXlXM2VhVVJfV3JXbWYtRmdGWWtIc3JoaU56S29SYjV5cU9va0piSGp5Q19ISTN4eDM2Z1FxVU5pUEVnVTJBQk9LakVJaGszQ1dZMDB5R0h6eW0xR011VzQzcUtCN0U1NTdldzl4VzloY0RBWXA5QQ?oc=5",
      "source": "G1",
+     "date": "2026-12-15",
+     "collected": false
+    },
+    {
+     "title": "Audiência debate propostas sobre precatórios e novo REFIS em Poços de Caldas",
+     "url": "https://www.pocosdecaldas.mg.leg.br/institucional/noticias/audiencia-debate-propostas-sobre-precatorios-e-novo-refis-em-pocos-de-caldas",
+     "source": "Câmara Municipal de Poços de Caldas",
      "date": "2026-12-15",
      "collected": false
     },
@@ -3393,13 +3453,6 @@
      "collected": false
     },
     {
-     "title": "TCEMG suspende licenças de instalação de dois projetos de terras raras em Poços de Caldas e Caldas",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRWFWNWo3M1lSR25LbTRwTExuXzdsOUh3ZnlKOVFCR3NPdFRkTGcyMEhkdlNUc1VhY3NmMEZxdE9QNGxDSW84R2ZGaC10d0J0dllMcTVRRUJFeUF3S1VBcXpjR0I4N3FlYzNPZEFqRFhRcll1OGtFRnVZNUpJb2VrVXBWQm5ZZm1UcV9ZYlROZ3lpRjlvcW9vYXdZQVFqdWJfaGNESVlZcUJoY1ZWMHFvTW1ydFlRM0sxMHlYMnpmeXJtOGFOMWZSdC0wVWdZZEVkdWppQQ?oc=5",
-     "source": "Rádio Itatiaia",
-     "date": "2026-12-12",
-     "collected": false
-    },
-    {
      "title": "TCE-MG interrompe licenciamento de projetos de terras raras em Poços de Caldas e Caldas",
      "url": "https://bh24horas.com.br/minas-gerais/tce-mg-interrompe-licenciamento-de-projetos-de-terras-raras-em-pocos-de-caldas-e-caldas/",
      "source": "BH 24 Horas",
@@ -3407,8 +3460,36 @@
      "collected": false
     },
     {
-     "title": "Terras raras: Prefeitura esclarece limites de sua atuação e apresenta ações de fiscalização e proteção ambiental",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMnFJSFY4cnBaQnpSRGh6ZVJoelI1NEhFR1lRcFJ1ZExnOVg4RUtFM3RQMmxnVS1vdVR0TV9IOHNQN2lfNW11dU5xNzRkazBabW5fYThJR09yUzVKZ283TzNFY0cwdEQ2WFNwY1NmVjNQVFE3TGY1WXV1YXBEc240a0xZVjNtbGJrd2RiYXFPbF9lQldFSHlGQzhveUdaTGNnU2xQWGtkZVd4TE5RYXdNZjBtQTlNd1BmcXFydGVJUHpiY19LQlNmV2Z0Vmlnb0lyd29UUDVGWjlOQnNsSTdvSGc0THo2ajBR?oc=5",
+     "title": "TCEMG suspende licenças de instalação de dois projetos de terras raras em Poços de Caldas e Caldas",
+     "url": "https://www.itatiaia.com.br/suldeminas/tcemg-suspende-licencas-de-instalacao-de-dois-projetos-de-terras-raras-em-pocos-de-caldas-e-caldas/",
+     "source": "Rádio Itatiaia",
+     "date": "2026-12-12",
+     "collected": false
+    },
+    {
+     "title": "Governo de Minas reconhece situação de emergência em Poços de Caldas após tempestade",
+     "url": "https://www.itatiaia.com.br/suldeminas/governo-de-minas-reconhece-situacao-de-emergencia-em-pocos-de-caldas-apos-tempestade/",
+     "source": "Rádio Itatiaia",
+     "date": "2026-12-11",
+     "collected": false
+    },
+    {
+     "title": "Moradores cobram transparência sobre mineração de terras raras em Poços de Caldas",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYlZEX2IweG1OMnZJX2VtTlQ0SXZSRFh5dWFweG9sRVpiSm83YlN1N1BHLVFJUUdMVlZrdEV5VnRQcU1aUTIxX1JscDdxczZybEc1RGZoeEt6TEFUMXgxZkpCMC11QjBtWHI4QUU1WWpjSmRnaEZ5Qkw3ZngzNjcwX0NvTUtGYU9WdHBVazVBQm9OQllsenJkbEw2dzZvU1JlaWhtcTF4YjZsUjFYRUlldkZUTUlkLXhjYno2dmppcXNVX3FhMGtKTlNYUTZGRklONVdUZDN30gHkAUFVX3lxTFBlMDdibnJMa2lLdzJ6ajNZczZNbmlOZGpIQ3RycWl6eGNhTE1CY1Btc19EQ0RXYVY5VFB4V2hlUE9hcHRmWUlNd25qQWxzeFp0dFd5bnlYNGhXMjNYU1ZSNG1mSUVJQmREZklGSVV2RVBtbWV3ZEh6Rmh1UW84Uk9OR2Fhb2RzcWM4TktkRXlZaHF3WDc2TUpwTzNnM1dKUlBSOFdGY0xqelNwNHp6M21NUm1nZWN5WnJUVlZ5Z2h6aUltM052QlRGNEpMZnRyREdDOVluc3JFR1V6VHdURm5jc3lQaA?oc=5",
+     "source": "G1",
+     "date": "2026-12-11",
+     "collected": false
+    },
+    {
+     "title": "Moradores cobram transparência sobre projetos de mineração de terras raras em Poços de Caldas, MG",
+     "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/moradores-cobram-transparencia-sobre-projetos-de-mineracao-de-terras-raras-em-pocos-de-caldas-mg.ghtml",
+     "source": "globo",
+     "date": "2026-12-11",
+     "collected": false
+    },
+    {
+     "title": "Poços não está entre as áreas com risco moderado de deslizamentos, mas previsão indica chuva e tempestades no fim de semana",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUUdTY2tkZVhYZHVCMlJNbjNGYW5yOXdJV21kYy13bEY1WUtiV0p6Y2Q2ZkMyR3RmREJtVGVBU253Q0JMdmR0TGNlZ2VIRngwOTI4by1CYlZEMUNKS293ZDFMbkI0TFloWThjRkpGaWc3R2ItTzl6VGhvTWY0RXZIUUxjMUNoMjhBVFFFZDQ1bXhWNVFCNUlGZ1p1dFMzTzd6N0xhWk95VVBiRkhzVVZFeEF1QnFfTzZXMFdnZTBrRkIyaDdoZF9KcUZHbVJOSmphcTRDcTFEMmNjZGwtRmFmM0pHejJoSEdDeFB0aUFBaldQUHJKRnBF?oc=5",
      "source": "Prefeitura de Poços de Caldas",
      "date": "2026-12-11",
      "collected": false
@@ -3421,20 +3502,6 @@
      "collected": false
     },
     {
-     "title": "Moradores cobram transparência sobre projetos de mineração de terras raras em Poços de Caldas, MG",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdEIzT1pMRUVXVllVT2FjOUZzVE1TV05SemtPT2NWNXBEYjIyTnpBUjBKMjJrR3cyd0gxdk10Q045NE9lQmMwVms2Y2pJSnY3ZVFkZ2FFUHA5am5saFV5aFNQOTFVRFFOS1RLMF9OX3Y3ZldZUVBwMmVRMndSemphR0ZLLVVwWnFBVkZhZ3hOZWcwd2F2OU1jNzZqV2dOX0NhMnUxQXZjSEF5M3ZGdUc5TUcxVTJiWXhhNzlYS0tjcWxhdnpUR0VyZl91czZkT1JOb3FsQjdzNEhOdXN4V2hhZ2c2aWtnRVpqQkR1QU90a9IB_gFBVV95cUxOX3JrdUh2NWVzSE9pejBucG1sXzR6amRCQ0FnVzBzNFc5STdaM0xMeHFlYlhGZTg0Y09JUFRXdmUtSjE0M2tnSG82S3VOWnFIaFRLYUktX0xpcXpfZUNZeXJYSVFzbUlVTGljYXlaUEdoYmx4bklJYUc3XzU2UWNBbjZCMGhLT25UTW4yenFNRmgxYjhXcG9mQkJnc0JpdXJYbUxnQ2p6ZHd4LTZOTDdfRnhBRFZ3SDhPck1adE9qS0NQWHN5TC0zaXdGM0hqOFlCQ3ZNWi1GeWtxdV9OMGcwVGhXREdwdWpXSnF3VTJHaUd0anA1cldGYVpWRXdNZw?oc=5",
-     "source": "G1",
-     "date": "2026-12-11",
-     "collected": false
-    },
-    {
-     "title": "Moradores cobram transparência sobre mineração de terras raras em Poços de Caldas",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYlZEX2IweG1OMnZJX2VtTlQ0SXZSRFh5dWFweG9sRVpiSm83YlN1N1BHLVFJUUdMVlZrdEV5VnRQcU1aUTIxX1JscDdxczZybEc1RGZoeEt6TEFUMXgxZkpCMC11QjBtWHI4QUU1WWpjSmRnaEZ5Qkw3ZngzNjcwX0NvTUtGYU9WdHBVazVBQm9OQllsenJkbEw2dzZvU1JlaWhtcTF4YjZsUjFYRUlldkZUTUlkLXhjYno2dmppcXNVX3FhMGtKTlNYUTZGRklONVdUZDN30gHkAUFVX3lxTFBlMDdibnJMa2lLdzJ6ajNZczZNbmlOZGpIQ3RycWl6eGNhTE1CY1Btc19EQ0RXYVY5VFB4V2hlUE9hcHRmWUlNd25qQWxzeFp0dFd5bnlYNGhXMjNYU1ZSNG1mSUVJQmREZklGSVV2RVBtbWV3ZEh6Rmh1UW84Uk9OR2Fhb2RzcWM4TktkRXlZaHF3WDc2TUpwTzNnM1dKUlBSOFdGY0xqelNwNHp6M21NUm1nZWN5WnJUVlZ5Z2h6aUltM052QlRGNEpMZnRyREdDOVluc3JFR1V6VHdURm5jc3lQaA?oc=5",
-     "source": "G1",
-     "date": "2026-12-11",
-     "collected": false
-    },
-    {
      "title": "TCE-MG pauta análise de liminar que barrou projetos de terras raras em Poços de Caldas e Caldas",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS1VSaFZiUURsTUNSd0ZLMmQ4Q1FYNktEa3p5dUFmdUdydzFydkNOcHBwTThPYWFScFlzU2RUbkpPZU1vbGF3dXlLM2hXQlpiWWRzLXRoeDFSUUJxQTliMmpVcGVzUm5hVGtlcGNnSHpJam45cVJHVTZuTHRrd1dPNWIxazhBc0dWVko3X0Fid2xkWGtuWU96TWZOMHJacjlBQ29nNWNDb2U0RTNONXB4MlNBTTQ4Q29JS2kzaUhyRWw4VWlO?oc=5",
      "source": "Rede Cidade Live",
@@ -3442,16 +3509,9 @@
      "collected": false
     },
     {
-     "title": "Poços não está entre as áreas com risco moderado de deslizamentos, mas previsão indica chuva e tempestades no fim de semana",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUUdTY2tkZVhYZHVCMlJNbjNGYW5yOXdJV21kYy13bEY1WUtiV0p6Y2Q2ZkMyR3RmREJtVGVBU253Q0JMdmR0TGNlZ2VIRngwOTI4by1CYlZEMUNKS293ZDFMbkI0TFloWThjRkpGaWc3R2ItTzl6VGhvTWY0RXZIUUxjMUNoMjhBVFFFZDQ1bXhWNVFCNUlGZ1p1dFMzTzd6N0xhWk95VVBiRkhzVVZFeEF1QnFfTzZXMFdnZTBrRkIyaDdoZF9KcUZHbVJOSmphcTRDcTFEMmNjZGwtRmFmM0pHejJoSEdDeFB0aUFBaldQUHJKRnBF?oc=5",
+     "title": "Terras raras: Prefeitura esclarece limites de sua atuação e apresenta ações de fiscalização e proteção ambiental",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMnFJSFY4cnBaQnpSRGh6ZVJoelI1NEhFR1lRcFJ1ZExnOVg4RUtFM3RQMmxnVS1vdVR0TV9IOHNQN2lfNW11dU5xNzRkazBabW5fYThJR09yUzVKZ283TzNFY0cwdEQ2WFNwY1NmVjNQVFE3TGY1WXV1YXBEc240a0xZVjNtbGJrd2RiYXFPbF9lQldFSHlGQzhveUdaTGNnU2xQWGtkZVd4TE5RYXdNZjBtQTlNd1BmcXFydGVJUHpiY19LQlNmV2Z0Vmlnb0lyd29UUDVGWjlOQnNsSTdvSGc0THo2ajBR?oc=5",
      "source": "Prefeitura de Poços de Caldas",
-     "date": "2026-12-11",
-     "collected": false
-    },
-    {
-     "title": "Governo de Minas reconhece situação de emergência em Poços de Caldas após tempestade",
-     "url": "https://www.itatiaia.com.br/suldeminas/governo-de-minas-reconhece-situacao-de-emergencia-em-pocos-de-caldas-apos-tempestade/",
-     "source": "Rádio Itatiaia",
      "date": "2026-12-11",
      "collected": false
     },
@@ -3484,9 +3544,7 @@
   },
   {
    "id": "camara",
-   "ok": false,
-   "error": "fetch failed https://www.pocosdecaldas.mg.leg.br/RSS",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "culture",
@@ -3510,9 +3568,7 @@
   },
   {
    "id": "ibge",
-   "ok": false,
-   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3151800/v/all/p/last",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "heritage",
@@ -3529,9 +3585,7 @@
   },
   {
    "id": "osmplaces",
-   "ok": false,
-   "error": "osmplaces: overpass unavailable",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "falls",
@@ -3547,9 +3601,7 @@
   },
   {
    "id": "cnuc",
-   "ok": false,
-   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "news",

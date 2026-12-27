@@ -5,10 +5,10 @@
  "ibge": 3550803,
  "lat": -21.7108,
  "lon": -46.8208,
- "generated_at": "2026-12-27T13:16:57.421Z",
+ "generated_at": "2026-12-27T14:19:03.924Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "title": "São Sebastião da Grama",
    "description": "município brasileiro do estado de São Paulo",
    "extract": "São Sebastião da Grama é um município brasileiro do estado de São Paulo. Sua população estimada em 2026 era de 10.484 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "qid": "Q1648307",
    "url": "https://www.wikidata.org/wiki/Q1648307",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "ISS006-E-38286 - View of Brazil.jpg",
@@ -56,7 +56,7 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-21.7108,-46.8208"
   },
   "inat": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "place_id": 25316,
    "place": "São Sebastião da Grama, SP, BR",
    "url": "https://www.inaturalist.org/observations?place_id=25316&quality_grade=research",
@@ -188,7 +188,7 @@
    "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
   },
   "camara": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "name": "Câmara Municipal de São Sebastião da Grama",
    "site": "https://www.camarassgrama.sp.gov.br/",
    "items": [],
@@ -196,7 +196,7 @@
    "what": "sem coleta automática: o site da Câmara não oferece feed nem API aberta"
   },
   "culture": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "counts": {
     "agente_cultural": 1
    },
@@ -219,33 +219,80 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9703"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Sem Fundo Municipal de Cultura"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Saúde"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9706"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9702"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9705"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "links": [],
    "snc": {
     "name": "Sistema Nacional de Cultura, adesão do município",
@@ -254,8 +301,21 @@
    "note": "Links oficiais e de imprensa levantados por cidade. O \"status\" diz o que cada link é. Valores e prazos devem ser lidos na fonte.",
    "checked": "2026-12-05"
   },
+  "osm": {
+   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "areas": [],
+   "rivers": [],
+   "springs": [],
+   "places_springs": [],
+   "waterways": 11,
+   "water_bodies": 12,
+   "springs_total": 0,
+   "license": "ODbL, © colaboradores do OpenStreetMap",
+   "url": "https://www.openstreetmap.org/relation/298006",
+   "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
+  },
   "wikisections": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "História",
@@ -291,7 +351,7 @@
    "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
   },
   "ibge": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "population": {
     "value": 10441,
     "year": 2022
@@ -310,16 +370,15 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
-   "stale": true
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
   },
   "heritage": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [],
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
   "osmplaces": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "see": [
     {
      "name": "Museu Prefeito Araken Cruz",
@@ -344,7 +403,7 @@
    "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
   },
   "falls": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "name": "Cachoeira do Fartura",
@@ -362,7 +421,7 @@
    "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
   },
   "gmapsplaces": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "name": "Centro Cultural",
@@ -409,7 +468,7 @@
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   },
   "visit": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "kind": "guia",
@@ -452,17 +511,16 @@
    "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
   },
   "cnuc": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [],
    "extra": [],
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
    "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
    "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576,
-   "stale": true
+   "total_in_cnuc": 3576
   },
   "news": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "Previsão do tempo hoje para São Sebastião da Grama (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
@@ -472,15 +530,22 @@
      "collected": false
     },
     {
-     "title": "Cultura",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Q3lGN2JwY1JhSU0waEtaZzhFMUhtODN4STFPMzJjLVA4ZWQ2Tkc2R1dFd0RtMDNnZzk2QlNlOUZ6TkJqODB2Zjk1NzhiX19oNm9VWXZJRDU1YVdRNXIyZHpVdTVtQzlSVFJCRVRCNXZ0SjJsTm1iajdRTEJmcDA?oc=5",
-     "source": "Prefeitura de São Sebastião da Grama",
-     "date": "2026-11-24",
+     "title": "Previsão do tempo hoje para São Sebastião da Grama (SP): Sol com muitas nuvens a nublado com chuva de manhã; tarde e noite com temporal",
+     "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQNGdQc3F1ZTBrM0Z6ZXowUDA2VnZ5RWpBMWp3QnlKMlVBSE43dUktTm1mNlA3SG5MQmdncURWVGRNc2NsanJQYkwydW9EOVo4aXNLUHppMWZCXzJOWG1JZTZHNWpSWGpNZHpZYlB3NG5iV19EdXBJalEtdVozeGdQLUVFakFmcllfcmxsdTFueERkZ2RSLUFlaTR0RVI0N2VqaEZmWmdYR2JINGdVWGxBVFhkNVpfN1lteXBKT3NXMXBfVWxscjM4Nks3ZmIxdVlKUkwwN1V1Q0dyRjU2SjJrMkY3X2FDV1d1MmFmYWlWNGozbGJrUDA3cm8wa2szZm92cHVOeUt1bGZRM3FsUEQzVExNX0lLVkE0SElQUDRkMmNUeTgxQ1Y2MTlXMloxeE3SAb4CQVVfeXFMUE5uUkt1eWJ1YkpJZEhxcy1naFk4R19fTjFCUU16TFhlSDRTdkgtQmVWTGlScjEtYlV4bTh4OENjbU9sNkh5ZkZwWG85WVh3U3RqUEQxcG1zZFZZQTlpQWhuLWR0Nm5rN0ZRTFZTdlJlVDktb01qOWdXVi1aZ21SUXZDeWFtQjJwTm1nSWdyMldRUkl5NHp1UU1HLWk4Q19NTFRUb09QNFhrdHNGbk5ET3Nuc2hNenpRaFFFU1Q3enl6QkV3TXV6ZjVUZFNCOG5kd3JDbTNPaXZSTzVwZkh4ZXp4Vlg1S1B0RFQ0TGpGYjd4dTBpUTNjVGYyYTdEZ0JTVUhpN1ZoLWJ2LXp2NjNpbWZzTFVSb2FvMnBFell0UXVwdFE5N2tTbHh6RGpiSDN6bVp4VFdqTThId29MVTJB?oc=5",
+     "source": "G1",
+     "date": "2026-12-16",
      "collected": false
     },
     {
      "title": "Administração do Cemitério",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWHN2MmNHaXpCcGxXZUJMeHVheGRLRnlrTEJ2VDNDem1YLWp2WEI5LXlwVFo2cldlOWpGOGI2LXVrUUdTcU9pTE8ybzR0ZGJ0eF90RWl2MUpDRzdwOXpCLVM2SWVNZTRhN2JOdVNBMW10R1Yzam1Wc3NkYUVHTFJxN0tUQS1FTDVwN0V0QjVKVFk4OGdRSmVOUw?oc=5",
+     "source": "Prefeitura de São Sebastião da Grama",
+     "date": "2026-11-24",
+     "collected": false
+    },
+    {
+     "title": "Cultura",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Q3lGN2JwY1JhSU0waEtaZzhFMUhtODN4STFPMzJjLVA4ZWQ2Tkc2R1dFd0RtMDNnZzk2QlNlOUZ6TkJqODB2Zjk1NzhiX19oNm9VWXZJRDU1YVdRNXIyZHpVdTVtQzlSVFJCRVRCNXZ0SjJsTm1iajdRTEJmcDA?oc=5",
      "source": "Prefeitura de São Sebastião da Grama",
      "date": "2026-11-24",
      "collected": false
@@ -537,9 +602,7 @@
   },
   {
    "id": "osm",
-   "ok": false,
-   "error": "overpass: unavailable (skipped after earlier failure in this run)",
-   "kept_previous": false
+   "ok": true
   },
   {
    "id": "wikisections",
@@ -547,9 +610,7 @@
   },
   {
    "id": "ibge",
-   "ok": false,
-   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3550803/v/all/p/last",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "heritage",
@@ -583,9 +644,7 @@
   },
   {
    "id": "cnuc",
-   "ok": false,
-   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "news",

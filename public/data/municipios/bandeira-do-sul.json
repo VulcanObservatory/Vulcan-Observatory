@@ -5,10 +5,10 @@
  "ibge": 3105301,
  "lat": -21.7278,
  "lon": -46.3858,
- "generated_at": "2026-12-27T13:16:57.421Z",
+ "generated_at": "2026-12-27T14:19:03.924Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "title": "Bandeira do Sul",
    "description": "município brasileiro do estado de Minas Gerais",
    "extract": "Bandeira do Sul é um município brasileiro do estado de Minas Gerais situado inteiramente dentro do bioma da Mata Atlântica. O estabelecimento e a ocupação do território estão diretamente correlacionados à expansão agrícola do Sul de Minas Gerais, confrontando ao norte com Botelhos, ao sul com Caldas, a leste com Campestre e a oeste com Poços de Caldas, a uma latitude 21º 43' 40\" sul e uma longitude 46° 23′ 9″ oeste, estando a uma altitude de 951 metros e possuindo uma área de 46,917km². Sua população estimada pelo IBGE em 2018 é de 5 713 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "qid": "Q1756203",
    "url": "https://www.wikidata.org/wiki/Q1756203",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "Bandeira do Sul - MG, Brazil - panoramio.jpg",
@@ -196,7 +196,7 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-21.7278,-46.3858"
   },
   "camara": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "name": "Câmara Municipal de Bandeira do Sul",
    "site": "https://sapl.bandeiradosul.mg.leg.br/",
    "items": [
@@ -216,11 +216,10 @@
     }
    ],
    "method": "sapl",
-   "what": "matérias legislativas mais recentes (SAPL, API aberta da Câmara)",
-   "stale": true
+   "what": "matérias legislativas mais recentes (SAPL, API aberta da Câmara)"
   },
   "culture": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "counts": {},
    "total": 0,
    "items": [],
@@ -228,33 +227,87 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9703"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Cultura"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Saúde"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9706"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9702"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Sim"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com previsão de tombamento de patrimônio material"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9705"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "links": [],
    "snc": {
     "name": "Sistema Nacional de Cultura, adesão do município",
@@ -263,8 +316,26 @@
    "note": "Links oficiais e de imprensa levantados por cidade. O \"status\" diz o que cada link é. Valores e prazos devem ser lidos na fonte.",
    "checked": "2026-12-05"
   },
+  "osm": {
+   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "areas": [],
+   "rivers": [
+    {
+     "name": "Rio Pardo",
+     "url": "https://www.openstreetmap.org/way/297642535"
+    }
+   ],
+   "springs": [],
+   "places_springs": [],
+   "waterways": 1,
+   "water_bodies": 1,
+   "springs_total": 0,
+   "license": "ODbL, © colaboradores do OpenStreetMap",
+   "url": "https://www.openstreetmap.org/relation/314978",
+   "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
+  },
   "wikisections": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "História",
@@ -316,7 +387,7 @@
    "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
   },
   "ibge": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "population": {
     "value": 5943,
     "year": 2022
@@ -335,16 +406,15 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
-   "stale": true
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
   },
   "heritage": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [],
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
   "osmplaces": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "see": [],
    "stay": [],
    "source": "OpenStreetMap",
@@ -353,7 +423,7 @@
    "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
   },
   "falls": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "name": "Cachoeira do Rio Pardo",
@@ -371,7 +441,7 @@
    "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
   },
   "gmapsplaces": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "name": "Biblioteca Municipal \"Jaqueline de Melo Reis\"",
@@ -408,7 +478,7 @@
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   },
   "visit": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "kind": "mapa",
@@ -443,17 +513,16 @@
    "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
   },
   "cnuc": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [],
    "extra": [],
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
    "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
    "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576,
-   "stale": true
+   "total_in_cnuc": 3576
   },
   "news": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "Previsão do tempo hoje para Bandeira do Sul (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
@@ -507,9 +576,7 @@
   },
   {
    "id": "camara",
-   "ok": false,
-   "error": "fetch failed https://sapl.bandeiradosul.mg.leg.br/api/materia/materialegislativa/?o=-data_apresentacao&page_size=40",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "culture",
@@ -525,9 +592,7 @@
   },
   {
    "id": "osm",
-   "ok": false,
-   "error": "overpass: unavailable (skipped after earlier failure in this run)",
-   "kept_previous": false
+   "ok": true
   },
   {
    "id": "wikisections",
@@ -535,9 +600,7 @@
   },
   {
    "id": "ibge",
-   "ok": false,
-   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3105301/v/all/p/last",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "heritage",
@@ -571,9 +634,7 @@
   },
   {
    "id": "cnuc",
-   "ok": false,
-   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "news",

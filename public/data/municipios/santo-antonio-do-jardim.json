@@ -5,10 +5,10 @@
  "ibge": 3548104,
  "lat": -22.1158,
  "lon": -46.68,
- "generated_at": "2026-12-27T13:16:57.421Z",
+ "generated_at": "2026-12-27T14:19:03.924Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "title": "Santo Antônio do Jardim",
    "description": "município brasileiro no estado de São Paulo",
    "extract": "Santo Antônio do Jardim é um município brasileiro do estado de São Paulo. Sua população estimada em 2025 pelo IBGE era de 6.243 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "qid": "Q1658504",
    "url": "https://www.wikidata.org/wiki/Q1658504",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "Próximo a Andradas - panoramio.jpg",
@@ -76,7 +76,7 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-22.1158,-46.68"
   },
   "camara": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "name": "Câmara Municipal de Santo Antônio do Jardim",
    "site": "https://www.cmstojardim.sp.gov.br/",
    "items": [
@@ -115,7 +115,7 @@
    "what": "notícias do site da Câmara (leitura da página de notícias, sem feed disponível)"
   },
   "culture": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "counts": {
     "agente_cultural": 1
    },
@@ -138,33 +138,87 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Em elaboração"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Na fase de tramitação no Poder Executivo"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9703"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Sem Fundo Municipal de Cultura"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Saúde"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9706"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9702"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9705"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "links": [],
    "snc": {
     "name": "Sistema Nacional de Cultura, adesão do município",
@@ -173,8 +227,21 @@
    "note": "Links oficiais e de imprensa levantados por cidade. O \"status\" diz o que cada link é. Valores e prazos devem ser lidos na fonte.",
    "checked": "2026-12-05"
   },
+  "osm": {
+   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "areas": [],
+   "rivers": [],
+   "springs": [],
+   "places_springs": [],
+   "waterways": 2,
+   "water_bodies": 198,
+   "springs_total": 0,
+   "license": "ODbL, © colaboradores do OpenStreetMap",
+   "url": "https://www.openstreetmap.org/relation/298484",
+   "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
+  },
   "wikisections": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "Formação territorial-administrativa",
@@ -256,7 +323,7 @@
    "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
   },
   "ibge": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "population": {
     "value": 6126,
     "year": 2022
@@ -275,16 +342,42 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
-   "stale": true
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
   },
   "heritage": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [],
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
+  "osmplaces": {
+   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "see": [],
+   "stay": [],
+   "source": "OpenStreetMap",
+   "license": "ODbL",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
+  },
+  "falls": {
+   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "items": [
+    {
+     "name": "Cachoeira Santo Antonio do Jardim",
+     "category": "Cachoeira",
+     "url": "https://www.google.com/maps/search/?api=1&query=Cachoeira+Santo+Antonio+Do+Jardim&query_place_id=ChIJe_lNN6OwyZQRrb7kPp11NbM",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -22.0939238,
+     "lon": -46.6827529,
+     "place_id": "ChIJe_lNN6OwyZQRrb7kPp11NbM"
+    }
+   ],
+   "source": "OpenStreetMap (ODbL), Google Maps e lugares aprovados no mapa do Vulcan",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
+  },
   "gmapsplaces": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "name": "Área Visita \"T\" Leite, Hortifrutigranjeiros, Café",
@@ -361,7 +454,7 @@
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   },
   "visit": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "kind": "guia",
@@ -404,7 +497,7 @@
    "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
   },
   "cnuc": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "name": "RESERVA PARTICULAR DO PATRIMÔNIO NATURAL PARAÍSO",
@@ -419,11 +512,10 @@
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
    "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
    "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576,
-   "stale": true
+   "total_in_cnuc": 3576
   },
   "news": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "Previsão do tempo hoje para Santo Antônio do Jardim (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
@@ -475,15 +567,15 @@
      "collected": false
     },
     {
-     "title": "Prefeitura Municipalde Santo Antônio do Jardim",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSEtvek81bktBOVRIUVNNTGxPd1pnQ2JHeXpfeWlGNHJtWDRCaGQ5WkU0b2RRQ19jdE4ydFZ3N2g2OW9sUXVnQktjNFhqejVKUTBCb1NOZWZSTkNGa2lHamFad1puWTJTYldDR0JnVzFWQjBOWWJiY3Q3WGV2M1B3WWpzUU9qaWlSazRYckNzbkhVT0VIakMtWU9EbDRhLThMVGFpamdBMlI0d29hZHFfU0xhNmRSWWpiT2w0a1Vsdl9fQWV4QUVaZnNFQnhJTHJkVDRCaDZHUVhmejc5aUpwSlN1MHVwV0wwT2tocklYWTJCbXdVWE5BaTlRYlFkaGd3YmpLVg?oc=5",
+     "title": "Legislação - Decreto nº 5.186, de 25 de junho de 2026“Dispoõe sobre a aprovação do Manual de Procedimentos par...",
+     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQV0toZ1U1U0RPNUxhdkhydUVveGV5Nm5jWHdxdDRpTGkxUEdLOFZtaHBIZmppQl8xcFQ1WG9LeG5wZms0UF81QU9XMGcwZHY2M2lTTEtkT2VfQ3NlV1FFTHNiaUVJWXhsSmdiWHFVWnltYktMOE9wM1FOQ3dEVllqejk0SEJMNzBBb1BiZHpwWHc4ZGpXTzVmX2hNX0gzLTVGdG1PbDE1SGxQZHV6OGhwYmtfSlgtcjdUcTBHUVZKenZJRVZsNEVxaldfc3AwVDlRaW14eXdvcXR0THlFTklGZjZZNEZkc192ekpOSFlVeVRDSDA3RnBydTRqdVlpVWh5aktNUzUwdlNWb253RmpCcDBsM2NlSFZ2Q1J1NTRpbGlGQ3VEMWtiU05FR1U3Wjh2UTVDM1lZODJwRVlBeFdpOGlGX1JQN19YSHZpS0lnNU41c281Y1Q2LU83cFM5QkFSdmtpb3lfbUlVdXdvcWZKUUliekZlSzlqRzBiYnlpSFN0TmFCRHpudUhxRW5VZFUzd2ozMEVra1oydzE1dkY4U1FIZHFlb3lpT1RmYll3R2l5bjhzTXFUbDNJcmNnclM0M05pZlRtcHFfRFJoZ1NVNzVSLXYyWHlKOWpN?oc=5",
      "source": "Prefeitura de Santo Antônio do Jardim",
      "date": "2026-07-01",
      "collected": false
     },
     {
-     "title": "Legislação - Decreto nº 5.186, de 25 de junho de 2026“Dispoõe sobre a aprovação do Manual de Procedimentos par...",
-     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQV0toZ1U1U0RPNUxhdkhydUVveGV5Nm5jWHdxdDRpTGkxUEdLOFZtaHBIZmppQl8xcFQ1WG9LeG5wZms0UF81QU9XMGcwZHY2M2lTTEtkT2VfQ3NlV1FFTHNiaUVJWXhsSmdiWHFVWnltYktMOE9wM1FOQ3dEVllqejk0SEJMNzBBb1BiZHpwWHc4ZGpXTzVmX2hNX0gzLTVGdG1PbDE1SGxQZHV6OGhwYmtfSlgtcjdUcTBHUVZKenZJRVZsNEVxaldfc3AwVDlRaW14eXdvcXR0THlFTklGZjZZNEZkc192ekpOSFlVeVRDSDA3RnBydTRqdVlpVWh5aktNUzUwdlNWb253RmpCcDBsM2NlSFZ2Q1J1NTRpbGlGQ3VEMWtiU05FR1U3Wjh2UTVDM1lZODJwRVlBeFdpOGlGX1JQN19YSHZpS0lnNU41c281Y1Q2LU83cFM5QkFSdmtpb3lfbUlVdXdvcWZKUUliekZlSzlqRzBiYnlpSFN0TmFCRHpudUhxRW5VZFUzd2ozMEVra1oydzE1dkY4U1FIZHFlb3lpT1RmYll3R2l5bjhzTXFUbDNJcmNnclM0M05pZlRtcHFfRFJoZ1NVNzVSLXYyWHlKOWpN?oc=5",
+     "title": "Prefeitura Municipalde Santo Antônio do Jardim",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSEtvek81bktBOVRIUVNNTGxPd1pnQ2JHeXpfeWlGNHJtWDRCaGQ5WkU0b2RRQ19jdE4ydFZ3N2g2OW9sUXVnQktjNFhqejVKUTBCb1NOZWZSTkNGa2lHamFad1puWTJTYldDR0JnVzFWQjBOWWJiY3Q3WGV2M1B3WWpzUU9qaWlSazRYckNzbkhVT0VIakMtWU9EbDRhLThMVGFpamdBMlI0d29hZHFfU0xhNmRSWWpiT2w0a1Vsdl9fQWV4QUVaZnNFQnhJTHJkVDRCaDZHUVhmejc5aUpwSlN1MHVwV0wwT2tocklYWTJCbXdVWE5BaTlRYlFkaGd3YmpLVg?oc=5",
      "source": "Prefeitura de Santo Antônio do Jardim",
      "date": "2026-07-01",
      "collected": false
@@ -556,9 +648,7 @@
   },
   {
    "id": "osm",
-   "ok": false,
-   "error": "overpass: unavailable (skipped after earlier failure in this run)",
-   "kept_previous": false
+   "ok": true
   },
   {
    "id": "wikisections",
@@ -566,9 +656,7 @@
   },
   {
    "id": "ibge",
-   "ok": false,
-   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3548104/v/all/p/last",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "heritage",
@@ -586,15 +674,11 @@
   },
   {
    "id": "osmplaces",
-   "ok": false,
-   "error": "osmplaces: overpass unavailable",
-   "kept_previous": false
+   "ok": true
   },
   {
    "id": "falls",
-   "ok": false,
-   "error": "falls: overpass unavailable",
-   "kept_previous": false
+   "ok": true
   },
   {
    "id": "gmapsplaces",
@@ -606,9 +690,7 @@
   },
   {
    "id": "cnuc",
-   "ok": false,
-   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "news",

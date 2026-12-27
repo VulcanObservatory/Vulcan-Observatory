@@ -5,10 +5,10 @@
  "ibge": 3556404,
  "lat": -21.8319,
  "lon": -46.8939,
- "generated_at": "2026-12-27T13:16:57.421Z",
+ "generated_at": "2026-12-27T14:19:03.924Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "title": "Vargem Grande do Sul",
    "description": "município brasileiro do estado de São Paulo",
    "extract": "Vargem Grande do Sul é um município brasileiro do Estado de São Paulo. Sua população estimada em 2024 pelo IBGE era de 41.226 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "qid": "Q767854",
    "url": "https://www.wikidata.org/wiki/Q767854",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "inat": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "place_id": 25381,
    "place": "Vargem Grande do Sul, SP, BR",
    "url": "https://www.inaturalist.org/observations?place_id=25381&quality_grade=research",
@@ -180,7 +180,7 @@
    "stale": true
   },
   "culture": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "counts": {},
    "total": 0,
    "items": [],
@@ -188,33 +188,87 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Em elaboração"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Na fase de discussão com a sociedade"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9703"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Cultura"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Saúde"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9706"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9702"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9705"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "links": [],
    "snc": {
     "name": "Sistema Nacional de Cultura, adesão do município",
@@ -223,8 +277,26 @@
    "note": "Links oficiais e de imprensa levantados por cidade. O \"status\" diz o que cada link é. Valores e prazos devem ser lidos na fonte.",
    "checked": "2026-12-05"
   },
+  "osm": {
+   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "areas": [],
+   "rivers": [
+    {
+     "name": "Rio Verde",
+     "url": "https://www.openstreetmap.org/way/603487185"
+    }
+   ],
+   "springs": [],
+   "places_springs": [],
+   "waterways": 31,
+   "water_bodies": 229,
+   "springs_total": 0,
+   "license": "ODbL, © colaboradores do OpenStreetMap",
+   "url": "https://www.openstreetmap.org/relation/297971",
+   "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
+  },
   "wikisections": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "História",
@@ -312,7 +384,7 @@
    "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
   },
   "ibge": {
-   "fetched_at": "2026-12-09T13:20:27.374Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "population": {
     "value": 40133,
     "year": 2022
@@ -331,23 +403,61 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
-   "stale": true
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
   },
   "heritage": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [],
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
+  "osmplaces": {
+   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "see": [
+    {
+     "name": "Barragem Eduíno Sbardellini",
+     "category": "atração",
+     "url": "https://www.openstreetmap.org/relation/7609169",
+     "lat": -21.8244344,
+     "lon": -46.8811954
+    },
+    {
+     "name": "Paróquia de Sant'Ana",
+     "category": "atração",
+     "url": "https://www.openstreetmap.org/way/547989667",
+     "lat": -21.8318298,
+     "lon": -46.8938519
+    },
+    {
+     "name": "Parque de Exposições",
+     "category": "parque temático",
+     "url": "https://www.openstreetmap.org/way/603158834",
+     "lat": -21.8351671,
+     "lon": -46.9280076
+    }
+   ],
+   "stay": [
+    {
+     "name": "Pousada da Dona Cidinha",
+     "category": "hotel",
+     "url": "https://www.openstreetmap.org/node/4705929489",
+     "lat": -21.8349006,
+     "lon": -46.8055612
+    }
+   ],
+   "source": "OpenStreetMap",
+   "license": "ODbL",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
+  },
   "falls": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [],
    "source": "OpenStreetMap (ODbL), Google Maps e lugares aprovados no mapa do Vulcan",
    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
    "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
   },
   "gmapsplaces": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "name": "Bosque Municipal",
@@ -464,7 +574,7 @@
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   },
   "visit": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "kind": "guia",
@@ -507,17 +617,16 @@
    "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
   },
   "cnuc": {
-   "fetched_at": "2026-12-09T13:20:27.374Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [],
    "extra": [],
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
    "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
    "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576,
-   "stale": true
+   "total_in_cnuc": 3576
   },
   "news": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "Previsão do tempo hoje para Vargem Grande do Sul (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
@@ -545,6 +654,13 @@
      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOazlXZmRCRzlNck9XbUlaQl9UR3ZOb0Nobm5lb2xkcXo3bjloR2Z1WHBRZDVHemF0ejVDd0lvQkdUb2IxT2lzZVI2OGJZaGVjdHc1LVVaOTF3QnhrbUhnVzBNYkN5dE9EQ25HMU43UXNDYl9WekVGMUpUZFp6bkNsM1ozeU5rUjZ0dWFSbnhKX1hwbWozWGRFcFNDYmZlTEJKYXFiWHJpR2c2SEVKaUV2SWl6b2h3RmVtT3ltXzlTczdSYWF0TUV2UWZFekVNY0sxTFlsakxFZU00TlMzY3dha0JHWmFfa3JkLVI0S2o1QWFWYlozcjBMdmJIMWp3b2hxQU5JUkdTU0Q4bzFmaU1wNlE3bGp3Q3lXbXRvN0tUTVFqUdIBsAJBVV95cUxNdDN6Y3NOUUlOSnRBVHBrZWpOc1J4bGJXWG5LQWZpb3d5MElFalV4aW8xYjdPRW9TTk9wVWRSRlBhMFoxblM0Q0ZOckUxb1JxZ1VWbXZqcW5TLS1DdXdsaGpmN1dtcjdYN1h3WHEwWGNyZ0NHVWlqM2VEY05QVVg4SVJpXzB2S1l1NUR3SEVtUG1zaVlDX0V3Z0RzQXFZcDhsYnZKdFFydlJEc0o3dm5xX1NXeE1GeFJzaDFxcXdFMnZhczR2S0EyT2xfeFV0cHpkRG1aVTVNeThrcmhEa2puR0NmNzZHYzNwcm11X2JxSHlTNE9FREdPUS1sa0drTEVsd3l1SEZ1ZldvNzI5LTBqbTNuQlhyaDkxNHMxSW9hRTlQSGJTOXc4c3FpVDhtbVdt?oc=5",
      "source": "G1",
      "date": "2026-12-16",
+     "collected": false
+    },
+    {
+     "title": "Ipem/SP verifica radares em Analândia, Aguaí e Vargem Grande do Sul",
+     "url": "https://jornalpp.com.br/noticias/cidades/ipem-sp-verifica-radares-em-analandia-aguai-e-vargem-grande-do-sul/",
+     "source": "Jornal Primeira Página",
+     "date": "2026-12-13",
      "collected": false
     },
     {
@@ -631,9 +747,7 @@
   },
   {
    "id": "osm",
-   "ok": false,
-   "error": "overpass: unavailable (skipped after earlier failure in this run)",
-   "kept_previous": false
+   "ok": true
   },
   {
    "id": "wikisections",
@@ -641,9 +755,7 @@
   },
   {
    "id": "ibge",
-   "ok": false,
-   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3556404/v/all/p/last",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "heritage",
@@ -661,9 +773,7 @@
   },
   {
    "id": "osmplaces",
-   "ok": false,
-   "error": "osmplaces: overpass unavailable",
-   "kept_previous": false
+   "ok": true
   },
   {
    "id": "falls",
@@ -679,9 +789,7 @@
   },
   {
    "id": "cnuc",
-   "ok": false,
-   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "news",

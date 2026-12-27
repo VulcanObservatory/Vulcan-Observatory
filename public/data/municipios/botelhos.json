@@ -5,10 +5,10 @@
  "ibge": 3108404,
  "lat": -21.6424,
  "lon": -46.3937,
- "generated_at": "2026-12-27T13:16:57.421Z",
+ "generated_at": "2026-12-27T14:19:03.924Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "title": "Botelhos",
    "description": "município brasileiro do estado de Minas Gerais",
    "extract": "Botelhos é um município brasileiro do sul do estado de Minas Gerais, na Região Sudeste do país. Localiza-se a oeste da capital do estado, distando, desta, cerca de 455 km. Ocupa uma área de 333.666 km² e sua população em 2022 era de 14 828 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "qid": "Q1756413",
    "url": "https://www.wikidata.org/wiki/Q1756413",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "Fórum de Botelhos 01.jpg",
@@ -196,7 +196,7 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-21.6424,-46.3937"
   },
   "inat": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "place_id": 21734,
    "place": "Botelhos, MG, BR",
    "url": "https://www.inaturalist.org/observations?place_id=21734&quality_grade=research",
@@ -328,16 +328,93 @@
    "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
   },
   "camara": {
-   "fetched_at": "2026-12-09T13:20:27.356Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "name": "Câmara Municipal de Botelhos",
    "site": "https://www.botelhos.mg.leg.br/",
-   "items": [],
-   "method": "link",
-   "what": "sem coleta automática: o site da Câmara não oferece feed nem API aberta",
-   "stale": true
+   "items": [
+    {
+     "title": "84° Reunião Ordinária | Câmara municipal de Botelhos 14/12/2026",
+     "date": "2026-12-16",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/84deg-reuniao-ordinaria-camara-municipal-de-botelhos-14-12-2026"
+    },
+    {
+     "title": "Sessão Ordinária 14 de dezembro de 2026",
+     "date": "2026-12-16",
+     "url": "https://www.botelhos.mg.leg.br/processo-legislativo/sessoes-plenarias/sessao-ordinaria-14-de-dezembro-de-2026"
+    },
+    {
+     "title": "CÂMARA MUNICIPAL DE BOTELHOS ELEGE NOVA MESA DIRETORA PARA O BIÊNIO 2027/2028",
+     "text": "Durante a 84ª Sessão Ordinária, realizada nesta segunda-feira (14), a Câmara Municipal de Botelhos elegeu a nova composição da Mesa Diretora para o biênio 2027/2028.",
+     "date": "2026-12-16",
+     "url": "https://www.botelhos.mg.leg.br/institucional/noticias/camara-municipal-de-botelhos-elege-nova-mesa-diretora-para-o-bienio-2027-2028"
+    },
+    {
+     "title": "83° Reunião Ordinária | Câmara municipal de Botelhos 30/11/2026",
+     "date": "2026-12-01",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/83deg-reuniao-ordinaria-camara-municipal-de-botelhos-30-11-2026"
+    },
+    {
+     "title": "Sessão Ordinária 23 de novembro de 2026",
+     "date": "2026-11-25",
+     "url": "https://www.botelhos.mg.leg.br/processo-legislativo/sessoes-plenarias/sessao-ordinaria-23-de-novembro-de-2026"
+    },
+    {
+     "title": "82° Reunião Ordinária | Câmara municipal de Botelhos 23/11/2026",
+     "date": "2026-11-25",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/82deg-reuniao-ordinaria-camara-municipal-de-botelhos-23-11-2026"
+    },
+    {
+     "title": "81° Reunião Ordinária | Câmara municipal de Botelhos 16/11/2026",
+     "date": "2026-11-18",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/81deg-reuniao-ordinaria-camara-municipal-de-botelhos-16-11-2026"
+    },
+    {
+     "title": "80° Reunião Ordinária | Câmara municipal de Botelhos 09/11/2026",
+     "date": "2026-11-18",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/80deg-reuniao-ordinaria-camara-municipal-de-botelhos-09-11-2026"
+    },
+    {
+     "title": "Sessão Ordinária 16 de novembro de 2026",
+     "date": "2026-11-18",
+     "url": "https://www.botelhos.mg.leg.br/processo-legislativo/sessoes-plenarias/sessao-ordinaria-16-de-novembro-de-2026"
+    },
+    {
+     "title": "Sessão Ordinária 09 de novembro de 2026",
+     "date": "2026-11-10",
+     "url": "https://www.botelhos.mg.leg.br/processo-legislativo/sessoes-plenarias/sessao-ordinaria-09-de-novembro-de-2026"
+    },
+    {
+     "title": "Sessão Ordinária 26 de outubro de 2026",
+     "date": "2026-11-10",
+     "url": "https://www.botelhos.mg.leg.br/processo-legislativo/sessoes-plenarias/sessao-ordinaria-26-de-outubro-de-2026"
+    },
+    {
+     "title": "79° Reunião Ordinária | Câmara municipal de Botelhos 26/10/2026",
+     "date": "2026-11-05",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/79deg-reuniao-ordinaria-camara-municipal-de-botelhos-26-10-2026"
+    },
+    {
+     "title": "Câmara Municipal de Botelhos realiza 1ª Gincana do Saber da Câmara Mirim",
+     "text": "A Câmara Municipal de Botelhos realizou a 1ª Gincana do Saber da Câmara Mirim, iniciativa promovida pela Escola do Legislativo que reuniu estudantes dos 8º e 9º anos de escolas do município em uma atividade de aprendizado, integração e ince",
+     "date": "2026-11-04",
+     "url": "https://www.botelhos.mg.leg.br/institucional/noticias/camara-municipal-de-botelhos-realiza-1a-gincana-do-saber-da-camara-mirim"
+    },
+    {
+     "title": "AVISODEDIVULGAÇÃODOSVALORESINDIVIDUAISRESERVADOSPARA EMENDASPARLAMENTARESIMPOSITIVAS–LOA2027",
+     "date": "2026-10-23",
+     "url": "https://www.botelhos.mg.leg.br/institucional/noticias/avisodedivulgacaodosvaloresindividuaisreservadospara-emendasparlamentaresimpositivas2013loa2027"
+    },
+    {
+     "title": "78° Reunião Ordinária | Câmara municipal de Botelhos 19/10/2026",
+     "date": "2026-10-20",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/78deg-reuniao-ordinaria-camara-municipal-de-botelhos-19-10-2026-1"
+    }
+   ],
+   "method": "rss",
+   "what": "notícias do site da Câmara (feed RSS)"
   },
   "culture": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "counts": {
     "agente_cultural": 3
    },
@@ -384,33 +461,101 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Em elaboração"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Na fase de discussão com a sociedade"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9703"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Sem Fundo Municipal de Cultura"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Saúde"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9706"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9702"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Sim"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com previsão de tombamento de patrimônio material"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com previsão de tombamento de patrimônio imaterial"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9705"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "links": [],
    "snc": {
     "name": "Sistema Nacional de Cultura, adesão do município",
@@ -419,8 +564,26 @@
    "note": "Links oficiais e de imprensa levantados por cidade. O \"status\" diz o que cada link é. Valores e prazos devem ser lidos na fonte.",
    "checked": "2026-12-05"
   },
+  "osm": {
+   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "areas": [],
+   "rivers": [
+    {
+     "name": "Rio do Peixe",
+     "url": "https://www.openstreetmap.org/way/448989635"
+    }
+   ],
+   "springs": [],
+   "places_springs": [],
+   "waterways": 39,
+   "water_bodies": 9,
+   "springs_total": 0,
+   "license": "ODbL, © colaboradores do OpenStreetMap",
+   "url": "https://www.openstreetmap.org/relation/314894",
+   "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
+  },
   "wikisections": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "História",
@@ -466,7 +629,7 @@
    "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
   },
   "ibge": {
-   "fetched_at": "2026-12-09T13:20:27.356Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "population": {
     "value": 14828,
     "year": 2022
@@ -485,16 +648,15 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
-   "stale": true
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
   },
   "heritage": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [],
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
   "osmplaces": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "see": [
     {
      "name": "Cascata",
@@ -554,14 +716,14 @@
    "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
   },
   "falls": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [],
    "source": "OpenStreetMap (ODbL), Google Maps e lugares aprovados no mapa do Vulcan",
    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
    "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
   },
   "gmapsplaces": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "name": "Bambuzeiro amarelo",
@@ -618,7 +780,7 @@
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   },
   "visit": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "kind": "mapa",
@@ -653,17 +815,16 @@
    "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
   },
   "cnuc": {
-   "fetched_at": "2026-12-09T13:20:27.356Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [],
    "extra": [],
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
    "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
    "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576,
-   "stale": true
+   "total_in_cnuc": 3576
   },
   "news": {
-   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "fetched_at": "2026-12-27T14:19:03.924Z",
    "items": [
     {
      "title": "Explosão em padaria em Botelhos deixa funcionário gravemente ferido",
@@ -687,8 +848,8 @@
      "collected": false
     },
     {
-     "title": "PROCESSO LICITATÓRIO 023/2006 – PREGÃO 016/2006-06-30",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sbVlwY3pJR1BXQThveG9HbkNOcWpIeU04X18zdzZFUGNvMWMyRnZlWDN5Wi1haHZ4b3M5VF8zandwXzZVbnByN25nekY0YlNGd0l0TjhndjA1VjRoQThSWXVMX1p1SnhqbWNnVlFtdnZXdTVlMGg4?oc=5",
+     "title": "ESTADO DE MINAS GERAIS PREFEITURA MUNICIPAL DE BOTELHOS",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52TlVvdDd3QlRJU2RaLVBvaDRDbzl5RjVHdV9mbVFIN1RtU1VZRFNrNTdmcGw4R3ZBd1J3ZVNYU0VUOXNtZWF3bEVvSnpuVnVDcU9BVXFjRXlmWkxhVnNYVTBoT1A4OXRQXzNXMQ?oc=5",
      "source": "Prefeitura de Botelhos",
      "date": "2026-12-20",
      "collected": false
@@ -708,8 +869,8 @@
      "collected": false
     },
     {
-     "title": "ESTADO DE MINAS GERAIS PREFEITURA MUNICIPAL DE BOTELHOS",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52TlVvdDd3QlRJU2RaLVBvaDRDbzl5RjVHdV9mbVFIN1RtU1VZRFNrNTdmcGw4R3ZBd1J3ZVNYU0VUOXNtZWF3bEVvSnpuVnVDcU9BVXFjRXlmWkxhVnNYVTBoT1A4OXRQXzNXMQ?oc=5",
+     "title": "PROCESSO LICITATÓRIO 023/2006 – PREGÃO 016/2006-06-30",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sbVlwY3pJR1BXQThveG9HbkNOcWpIeU04X18zdzZFUGNvMWMyRnZlWDN5Wi1haHZ4b3M5VF8zandwXzZVbnByN25nekY0YlNGd0l0TjhndjA1VjRoQThSWXVMX1p1SnhqbWNnVlFtdnZXdTVlMGg4?oc=5",
      "source": "Prefeitura de Botelhos",
      "date": "2026-12-20",
      "collected": false
@@ -736,15 +897,15 @@
      "collected": false
     },
     {
-     "title": "Decretos",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxcFQybzl1MTB3MmhTV2pCQjctVWxwSkQ2NmxVOWxXeXFVakJMZkUxRUI3MHFzN2JDYV8zcTE1UW4yNUl6cTFXd0pDdGNWTlUycldLcDI2UFZrZDR3WXpn?oc=5",
+     "title": "Cultura, Esporte e Lazer",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JNUQ1Tmg1X01scVBNQW1YN193XzFNTHotb1p2azFvbW93d0hia0ppZTlQN0xWRUdkRmhrZl9zaWUxMHRPXzFIazBiYmNqY3ZiX2NBVnhqVV9GZXFqMzZaNllrazBia2J3SzZNdjlNV3M?oc=5",
      "source": "Prefeitura de Botelhos",
      "date": "2026-12-16",
      "collected": false
     },
     {
-     "title": "Cultura, Esporte e Lazer",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JNUQ1Tmg1X01scVBNQW1YN193XzFNTHotb1p2azFvbW93d0hia0ppZTlQN0xWRUdkRmhrZl9zaWUxMHRPXzFIazBiYmNqY3ZiX2NBVnhqVV9GZXFqMzZaNllrazBia2J3SzZNdjlNV3M?oc=5",
+     "title": "Decretos",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxcFQybzl1MTB3MmhTV2pCQjctVWxwSkQ2NmxVOWxXeXFVakJMZkUxRUI3MHFzN2JDYV8zcTE1UW4yNUl6cTFXd0pDdGNWTlUycldLcDI2UFZrZDR3WXpn?oc=5",
      "source": "Prefeitura de Botelhos",
      "date": "2026-12-16",
      "collected": false
@@ -813,9 +974,7 @@
   },
   {
    "id": "camara",
-   "ok": false,
-   "error": "fetch failed https://www.botelhos.mg.leg.br/RSS",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "culture",
@@ -831,9 +990,7 @@
   },
   {
    "id": "osm",
-   "ok": false,
-   "error": "overpass: unavailable (skipped after earlier failure in this run)",
-   "kept_previous": false
+   "ok": true
   },
   {
    "id": "wikisections",
@@ -841,9 +998,7 @@
   },
   {
    "id": "ibge",
-   "ok": false,
-   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3108404/v/all/p/last",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "heritage",
@@ -877,9 +1032,7 @@
   },
   {
    "id": "cnuc",
-   "ok": false,
-   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "kept_previous": true
+   "ok": true
   },
   {
    "id": "news",
