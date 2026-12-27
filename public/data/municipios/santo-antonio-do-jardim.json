@@ -5,10 +5,10 @@
  "ibge": 3548104,
  "lat": -22.1158,
  "lon": -46.68,
- "generated_at": "2026-12-27T14:19:03.924Z",
+ "generated_at": "2026-12-27T14:42:47.719Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "title": "Santo Antônio do Jardim",
    "description": "município brasileiro no estado de São Paulo",
    "extract": "Santo Antônio do Jardim é um município brasileiro do estado de São Paulo. Sua população estimada em 2025 pelo IBGE era de 6.243 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "qid": "Q1658504",
    "url": "https://www.wikidata.org/wiki/Q1658504",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "Próximo a Andradas - panoramio.jpg",
@@ -75,8 +75,147 @@
    "license_note": "Wikimedia Commons: cada foto com autoria e licença própria",
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-22.1158,-46.68"
   },
+  "inat": {
+   "fetched_at": "2026-12-27T14:42:47.719Z",
+   "place_id": null,
+   "box": {
+    "swlat": -22.2658,
+    "swlng": -46.83,
+    "nelat": -21.9658,
+    "nelng": -46.53
+   },
+   "place": "Santo Antônio do Jardim (caixa em volta do centro)",
+   "area_note": "iNaturalist nao tem registro de municipio para Santo Antônio do Jardim: os numeros cobrem uma caixa de 0.3 grau em volta do centro (-22.2658 a -21.9658, -46.83 a -46.53), que inclui area fora do municipio.",
+   "url": "https://www.inaturalist.org/observations?swlat=-22.2658&swlng=-46.83&nelat=-21.9658&nelng=-46.53&quality_grade=research",
+   "species_url": "https://www.inaturalist.org/observations?swlat=-22.2658&swlng=-46.83&nelat=-21.9658&nelng=-46.53&quality_grade=research&view=species",
+   "species_total": 455,
+   "observations_total": 1168,
+   "by_group": {
+    "Aves": 148,
+    "Mammalia": 14,
+    "Reptilia": 15,
+    "Amphibia": 7,
+    "Insecta": 184,
+    "Plantae": 47,
+    "Fungi": 5,
+    "Arachnida": 32,
+    "Actinopterygii": 1
+   },
+   "quality": "grau pesquisa (identificação confirmada pela comunidade)",
+   "top": [
+    {
+     "name": "Sicalis flaveola",
+     "common": "Canário-da-terra",
+     "count": 24,
+     "url": "https://www.inaturalist.org/taxa/9864",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/220765971/square.jpg",
+     "photo_credit": "(c) Alejandro  Bayer Tamayo, some rights reserved (CC BY-SA)",
+     "photo_license": "cc-by-sa"
+    },
+    {
+     "name": "Latrodectus geometricus",
+     "common": "Viúva-marrom",
+     "count": 17,
+     "url": "https://www.inaturalist.org/taxa/47383",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/29119102/square.jpg",
+     "photo_credit": "(c) Wayne Fidler, some rights reserved (CC BY-NC), uploaded by Wayne Fidler",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Ramphastos toco",
+     "common": "Tucano-toco",
+     "count": 15,
+     "url": "https://www.inaturalist.org/taxa/18793",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/63281117/square.jpg",
+     "photo_credit": "(c) Paul Steeves, some rights reserved (CC BY-NC), uploaded by Paul Steeves",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Cariama cristata",
+     "common": "Seriema",
+     "count": 13,
+     "url": "https://www.inaturalist.org/taxa/14",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/467050157/square.jpg",
+     "photo_credit": "(c) Mauricio Silvera, some rights reserved (CC BY-NC), uploaded by Mauricio Silvera",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Tyrannus savana",
+     "common": "Tesourinha",
+     "count": 12,
+     "url": "https://www.inaturalist.org/taxa/16793",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/596460001/square.jpg",
+     "photo_credit": "(c) Guilherme Cameis Freda, some rights reserved (CC BY-SA), uploaded by Guilherme Cameis Freda",
+     "photo_license": "cc-by-sa"
+    },
+    {
+     "name": "Psittacara leucophthalmus",
+     "common": "Periquitão",
+     "count": 12,
+     "url": "https://www.inaturalist.org/taxa/367573",
+     "photo": "https://static.inaturalist.org/photos/246857985/square.jpg",
+     "photo_credit": "(c) Gabriel Bonfa, all rights reserved, uploaded by Gabriel Bonfa",
+     "photo_license": null
+    },
+    {
+     "name": "Caracara plancus",
+     "common": "Carcará",
+     "count": 11,
+     "url": "https://www.inaturalist.org/taxa/4715",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/229340308/square.jpg",
+     "photo_credit": "(c) jachatata, some rights reserved (CC BY-NC), uploaded by jachatata",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Menemerus bivittatus",
+     "common": "Aranha-saltadora-cinza-de-parede",
+     "count": 11,
+     "url": "https://www.inaturalist.org/taxa/68062",
+     "photo": "https://static.inaturalist.org/photos/12039324/square.jpg",
+     "photo_credit": "(c) Kim Moore, all rights reserved, uploaded by Kim Moore",
+     "photo_license": null
+    },
+    {
+     "name": "Theristicus caudatus",
+     "common": "Curicaca",
+     "count": 10,
+     "url": "https://www.inaturalist.org/taxa/3766",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/145008568/square.jpg",
+     "photo_credit": "(c) Paul Donahue, some rights reserved (CC BY-NC), uploaded by Paul Donahue",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Vanellus chilensis",
+     "common": "Quero-quero",
+     "count": 10,
+     "url": "https://www.inaturalist.org/taxa/4867",
+     "photo": "https://static.inaturalist.org/photos/601222938/square.jpg",
+     "photo_credit": "(c) Robin James, all rights reserved, uploaded by Robin James",
+     "photo_license": null
+    },
+    {
+     "name": "Nycticorax nycticorax",
+     "common": "Savacu",
+     "count": 10,
+     "url": "https://www.inaturalist.org/taxa/4981",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/49357930/square.jpg",
+     "photo_credit": "no rights reserved, uploaded by Kyle Nessen",
+     "photo_license": "cc0"
+    },
+    {
+     "name": "Mimus saturninus",
+     "common": "Sabiá-do-campo",
+     "count": 10,
+     "url": "https://www.inaturalist.org/taxa/14878",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/197389027/square.jpg",
+     "photo_credit": "(c) Quentin Vandemoortele, some rights reserved (CC BY-NC), uploaded by Quentin Vandemoortele",
+     "photo_license": "cc-by-nc"
+    }
+   ],
+   "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
+  },
   "camara": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "name": "Câmara Municipal de Santo Antônio do Jardim",
    "site": "https://www.cmstojardim.sp.gov.br/",
    "items": [
@@ -115,7 +254,7 @@
    "what": "notícias do site da Câmara (leitura da página de notícias, sem feed disponível)"
   },
   "culture": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "counts": {
     "agente_cultural": 1
    },
@@ -138,7 +277,7 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
@@ -218,7 +357,7 @@
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "links": [],
    "snc": {
     "name": "Sistema Nacional de Cultura, adesão do município",
@@ -228,7 +367,7 @@
    "checked": "2026-12-05"
   },
   "osm": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "areas": [],
    "rivers": [],
    "springs": [],
@@ -241,7 +380,7 @@
    "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
   },
   "wikisections": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "Formação territorial-administrativa",
@@ -323,7 +462,7 @@
    "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
   },
   "ibge": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "population": {
     "value": 6126,
     "year": 2022
@@ -345,12 +484,12 @@
    "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
   },
   "heritage": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [],
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
   "osmplaces": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "see": [],
    "stay": [],
    "source": "OpenStreetMap",
@@ -359,7 +498,7 @@
    "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
   },
   "falls": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "name": "Cachoeira Santo Antonio do Jardim",
@@ -377,7 +516,7 @@
    "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
   },
   "gmapsplaces": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "name": "Área Visita \"T\" Leite, Hortifrutigranjeiros, Café",
@@ -454,7 +593,7 @@
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   },
   "visit": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "kind": "guia",
@@ -497,7 +636,7 @@
    "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
   },
   "cnuc": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "name": "RESERVA PARTICULAR DO PATRIMÔNIO NATURAL PARAÍSO",
@@ -515,7 +654,7 @@
    "total_in_cnuc": 3576
   },
   "news": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "Previsão do tempo hoje para Santo Antônio do Jardim (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
@@ -626,9 +765,7 @@
   },
   {
    "id": "inat",
-   "ok": false,
-   "error": "inaturalist: municipality place not found",
-   "kept_previous": false
+   "ok": true
   },
   {
    "id": "camara",

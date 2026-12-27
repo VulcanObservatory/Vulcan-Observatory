@@ -5,10 +5,10 @@
  "ibge": 3151800,
  "lat": -21.7878,
  "lon": -46.5619,
- "generated_at": "2026-12-27T14:19:03.924Z",
+ "generated_at": "2026-12-27T14:42:47.719Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "title": "Poços de Caldas",
    "description": "município brasileiro do estado de Minas Gerais",
    "extract": "Poços de Caldas é um município brasileiro do estado de Minas Gerais, na Região Sudeste do país. Está localizado na Região Imediata de Poços de Caldas e na Região Geográfica Intermediária de Pouso Alegre. Segundo a estimativa do IBGE para 2024, possui 171 533 habitantes, sendo o 15º município mais populoso do estado e o mais populoso do Sul de Minas.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "qid": "Q817216",
    "url": "https://www.wikidata.org/wiki/Q817216",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "POÇOS DE CALDAS,M.G. DO ALTO DO BONDINHO - panoramio.jpg",
@@ -226,7 +226,7 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-21.7878,-46.5619"
   },
   "inat": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "place_id": 22254,
    "place": "Poços de Caldas, MG, BR",
    "url": "https://www.inaturalist.org/observations?place_id=22254&quality_grade=research",
@@ -358,7 +358,7 @@
    "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
   },
   "camara": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "name": "Câmara Municipal de Poços de Caldas",
    "site": "https://www.pocosdecaldas.mg.leg.br/",
    "items": [
@@ -455,7 +455,7 @@
    "what": "notícias do site da Câmara (feed RSS)"
   },
   "culture": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "counts": {
     "agente_cultural": 60,
     "outro": 1,
@@ -1789,7 +1789,7 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
@@ -1876,7 +1876,7 @@
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "links": [
     {
      "status": "official: resultado preliminar da habilitação (edital de oportunidades)",
@@ -1895,7 +1895,7 @@
    "checked": "2026-12-05"
   },
   "osm": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "areas": [
     {
      "name": "Parque Grande",
@@ -1942,7 +1942,7 @@
    "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
   },
   "wikisections": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "História",
@@ -2048,7 +2048,7 @@
    "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
   },
   "ibge": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "population": {
     "value": 163742,
     "year": 2022
@@ -2070,7 +2070,7 @@
    "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
   },
   "heritage": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "Tombamentos: bens tombados no município",
@@ -2090,7 +2090,7 @@
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
   "geopark": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "intro_pt": "O município fica sobre o Maciço Alcalino de Poços de Caldas. O artigo não atribui cada geossítio a um município; os abaixo estão no maciço.",
    "intro_en": "The municipality sits on the Poços de Caldas Alkaline Massif. The paper does not assign each geosite to a municipality; those below are in the massif.",
    "facts": [
@@ -2233,7 +2233,7 @@
    }
   },
   "osmplaces": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "see": [
     {
      "name": "Balneário Doutor Mário Mourão",
@@ -2809,7 +2809,7 @@
    "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
   },
   "falls": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "name": "Cachoeira",
@@ -2952,7 +2952,7 @@
    "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
   },
   "gmapsplaces": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "name": "Arte Ziriguidum",
@@ -3179,7 +3179,7 @@
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   },
   "visit": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "kind": "guia",
@@ -3222,7 +3222,7 @@
    "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
   },
   "cnuc": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "name": "PARQUE NATURAL MUNICIPAL DA SERRA DE SÃO DOMINGOS",
@@ -3240,7 +3240,7 @@
    "total_in_cnuc": 3576
   },
   "news": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "Previsão do tempo hoje para Poços de Caldas (MG): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
@@ -3253,13 +3253,6 @@
      "title": "Previsão do tempo hoje para Poços de Caldas (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNMTRCNEY5Yms3R3RVN1RrbzhhVVNKd1owZkRtNXB5ZDhDeWlycVU4dEtFT1YwU0ZWYmJwSWZxOXFNbl8yYXFSQ0dDaDFhSGZLRG1qLWVkbjJHeDNnLWlaUkZUQUNGNktQUGVYNk1YQ1J4Q1FJVzlLLTk5aDdSc3pGa3ZjYlkzc2daMk03ZnJraG5BYV9EeVl6TWhTSWNXbUpROFNLanVQOEx3X3Q2NGxvOWtSYmhCcUp2WHE0WllETHJLNEtsc3RjSzdLM0x1dDR3UVpHZUVfZXBkWlF2SWNLX0RJUmhLVWRqMlhQSENtRXQ1UHR6RGlybS1mQ3hyaHZveFVmR0M0QVNTb095ckY4WTE2dUxvN2I3aG1XSlNWWUlCRUdzS1lLenlR0gG4AkFVX3lxTE1vNFNXLTVnYzd6T1c2dDhhNWFYcGU2Zm00eE1naDBSaExHNHN0R3VRS2tCSjBEcGZ0WlFBNkYwYkdBZU5pMHlDdkNON241dlA3aUJvNkJQdXJDUV91UlJUY3Zwd1dVMGwzaEtsWWR4RXE4eEFENmh5TWhBZkpaVENCMnpXdUdDVWZLT2d6Mmp4ZTVuaS1GaVRmSlVZOWtWMllPVVpOa3JCcWxZdWtkbjRQR0VDcGxPZjYtSlNYZDh4UGl3ZGdUVEFFUENzQjF0WGdLdlExQ1BRNGQ5cnFEZFNwLV95LXB5Q080WEN1d2VjVmg5aVl6dUg3WmZRNUMxdDhmRjhvSHdfLVJ3UkFwX1lRVFFrTElXakpPM3JCTTVFZEpVQlJERlFaa3NURUpWT1BSR1lvWVd6Qg?oc=5",
      "source": "G1",
-     "date": "2026-12-24",
-     "collected": false
-    },
-    {
-     "title": "Vereador questiona gestão das comportas de represas e alerta para alagamentos na zona oeste",
-     "url": "https://pocosja.com.br/noticia/politica/2026/12/24/vereador-questiona-gestao-das-comportas-de-represas-e-alerta-para-alagamentos-na-zona-oeste/",
-     "source": "Poços Já",
      "date": "2026-12-24",
      "collected": false
     },
@@ -3484,6 +3477,13 @@
      "title": "Moradores cobram transparência sobre projetos de mineração de terras raras em Poços de Caldas, MG",
      "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/moradores-cobram-transparencia-sobre-projetos-de-mineracao-de-terras-raras-em-pocos-de-caldas-mg.ghtml",
      "source": "globo",
+     "date": "2026-12-11",
+     "collected": false
+    },
+    {
+     "title": "Poços de Caldas não tem recursos para recuperar áreas atingidas por temporal, diz Prefeitura",
+     "url": "https://www.varginhaonline.com.br/regional/pocos-de-caldas-situacao-de-emergencia-temporal/",
+     "source": "Varginha Online",
      "date": "2026-12-11",
      "collected": false
     },

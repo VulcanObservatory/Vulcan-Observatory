@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:19:03.924Z",
+ "generated_at": "2026-12-27T14:42:47.719Z",
  "cities": [
   {
    "slug": "caldas",
@@ -38,7 +38,7 @@
    "name": "Águas da Prata",
    "uf": "SP",
    "counts": {
-    "news": 16,
+    "news": 20,
     "camara": 6,
     "photos": 18,
     "species": 298,
@@ -121,15 +121,13 @@
     "news": 4,
     "camara": 2,
     "photos": 15,
-    "species": 0,
+    "species": 130,
     "culture": 0,
     "pnab_links": 0,
     "ucs": 0,
     "osm_areas": 0
    },
-   "failed": [
-    "inat"
-   ]
+   "failed": []
   },
   {
    "slug": "divinolandia",
@@ -155,15 +153,13 @@
     "news": 13,
     "camara": 6,
     "photos": 3,
-    "species": 0,
+    "species": 455,
     "culture": 1,
     "pnab_links": 0,
     "ucs": 1,
     "osm_areas": 0
    },
-   "failed": [
-    "inat"
-   ]
+   "failed": []
   },
   {
    "slug": "botelhos",
@@ -212,7 +208,6 @@
     "osm_areas": 0
    },
    "failed": [
-    "photos",
     "camara"
    ]
   }

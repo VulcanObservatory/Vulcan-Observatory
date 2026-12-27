@@ -5,10 +5,10 @@
  "ibge": 3102605,
  "lat": -22.0711,
  "lon": -46.5703,
- "generated_at": "2026-12-27T14:19:03.924Z",
+ "generated_at": "2026-12-27T14:42:47.719Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "title": "Andradas",
    "description": "município brasileiro do estado de Minas Gerais",
    "extract": "Andradas é um município brasileiro do estado de Minas Gerais, situado na microrregião de Poços de Caldas. Sua população recenseada em 2022 era de 40 553 habitantes. A área municipal é de 469,396 km² e a densidade demográfica, 86,39 habitantes por quilômetro quadrado. É a Capital Mineira do Vinho desde setembro de 2025.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "qid": "Q1754887",
    "url": "https://www.wikidata.org/wiki/Q1754887",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "Andradas - MG - panoramio.jpg",
@@ -226,7 +226,7 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-22.0711,-46.5703"
   },
   "inat": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "place_id": 21674,
    "place": "Andradas, MG, BR",
    "url": "https://www.inaturalist.org/observations?place_id=21674&quality_grade=research",
@@ -358,7 +358,7 @@
    "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
   },
   "camara": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "name": "Câmara Municipal de Andradas",
    "site": "https://www.andradas.mg.leg.br/",
    "items": [
@@ -472,7 +472,7 @@
    "what": "matérias legislativas mais recentes (SAPL, API aberta da Câmara)"
   },
   "culture": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "counts": {
     "agente_cultural": 6,
     "ponto_turistico": 2
@@ -580,7 +580,7 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
@@ -667,7 +667,7 @@
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "links": [
     {
      "status": "official: editais PNAB Andradas, resultado preliminar",
@@ -686,7 +686,7 @@
    "checked": "2026-12-05"
   },
   "osm": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "areas": [],
    "rivers": [
     {
@@ -704,7 +704,7 @@
    "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
   },
   "wikisections": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "História",
@@ -802,7 +802,7 @@
    "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
   },
   "ibge": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "population": {
     "value": 40553,
     "year": 2022
@@ -824,7 +824,7 @@
    "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
   },
   "heritage": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "Patrimônio histórico de Andradas",
@@ -844,7 +844,7 @@
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
   "osmplaces": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "see": [
     {
      "name": "Parque Municipal Ricardo Sasseron",
@@ -974,7 +974,7 @@
    "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
   },
   "falls": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "name": "Cachoeira da Aldeia",
@@ -1049,7 +1049,7 @@
    "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
   },
   "gmapsplaces": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "name": "Área de Lazer Delmiro Bassi",
@@ -1146,7 +1146,7 @@
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   },
   "visit": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "kind": "guia",
@@ -1189,7 +1189,7 @@
    "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
   },
   "cnuc": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [],
    "extra": [],
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
@@ -1198,7 +1198,7 @@
    "total_in_cnuc": 3576
   },
   "news": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "Disputa judicial impede nova concessionária de assumir saneamento em Andradas, MG",
@@ -1210,6 +1210,20 @@
     {
      "title": "Notícia - Prefeitura conclui recuperação da ponte do Bairro Cafundó e busca recursos para viabilizar obra n...",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRFFoV1V2eDJxYWI1MEZ2RFR3TWZ4T1JOVmkzbERmMm1tNlk1TlBkajRuOGdOMy1lWTFFYU9meUtBME5xaHU0Z0FpQmxueEhhMXFPNmxGQi1mWFRNYzd2NTRLbjBQaUlQei1SRnlxRWNab211V0lXbDE4VUJCRTNJazNJejhMMmlCY05HM3kyZXpNUW9vX3FRUjdQLS1ZbjNyZzc3OVFsZjN6RldmZ0V3MzBwb2FqWkRLcE5samthdTVVaW8tVlNaUmlmazczT2lwNDF3TEF0Z1Z1U0RrLV9vVUR3cFltMGhtNHNKQg?oc=5",
+     "source": "Prefeitura de Andradas",
+     "date": "2026-12-23",
+     "collected": false
+    },
+    {
+     "title": "PREFEITURA DE ANDRADAS ENTREGA A QUADRA DO JARDIM RIO BRA...",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXg0NWg5S3JPRFdaQ3ZsUV9acnE0dlR5YzdKNEZNUk9NOVJ1a0Q5bUNyTUpDWkdLUTBqQzEzbmlEaHJ1ZnhQRDRtamxIb3M0aTFzTEVoa0hrV3BTNU1fOEUzTFhqYWs1NzR0cUpXeUt3Qm1fSmhvVkVtcHozSHJvT1hoZlRSeXB6RnBZcWIxeUFuc1lmYl9pbE9LeDVXQVFzNU9ab3haV3F6aTlsSGY4WjlFT0N0MHlOczRIZ0F0NzBYaFJGZ2R6NFRidVc1VjdubjdKSw?oc=5",
+     "source": "Prefeitura de Andradas",
+     "date": "2026-12-23",
+     "collected": false
+    },
+    {
+     "title": "PREFEITURA DE ANDRADAS PROMOVE MELHORIAS NA ESTRADA DE AC...",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMzJNTzkza256ZW1lS3ZVRVQ3Zk1VQlJEOXMxeWlSVlpBSjZ5Sk5tQkVNb3JxNW1YTXFrVmdLdGVSSllSQ216Y0k2a1UtNjZRblh4RDlwRzNaNjlqWlN1c1NHNU9EUzRLdHhpOEZVS3o3YlZaelZsSDUxNnItSWdzM3BYeElMS0VVdWxTWV9LNHF3ZXV2ckwyZXFFU1RHN3lDOWhXMGE3SExDYV9DU1YybTJpUlYtbFFsNDlUcw?oc=5",
      "source": "Prefeitura de Andradas",
      "date": "2026-12-23",
      "collected": false
@@ -1233,6 +1247,20 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRjVtRmtuUEdMUjNhNGp3YXpOVHROQ1ZUWlhZMktIWGpzX0lmSnJ4YldTUnZyV2hTTWRISkd3aVdYUDlFa3dLMFdJWWhIdmEwWS0ySWlXeWVuZlhSbU9JcC1Ba2Z0R3puTWhPbGtnVTRhR3N1d2FicHVUWWZHNWJSUmNnQjhlQXZiTHVvNEd2c0lDaXg5VHJOb2U5QlBodGpTclQ1d2pNYVdFb1FFUlp4QVJGNA?oc=5",
      "source": "Prefeitura de Andradas",
      "date": "2026-12-22",
+     "collected": false
+    },
+    {
+     "title": "Prefeitura de Andradas assina contrato com Santa Casa de Poços de Caldas para nova gestão do hospital",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcU1id1QtNkFMclVlRjhhbHdibFU4SkxyZHdGMjF3WkZZbXU3Z0c5eVNMTTlDVF9HWV9ScUdsWW5iNU8tTU9wUnhuVzBtcnkwb3dLUTYyTldMM21yRXdIZ0tFYkVOcWF1R3h4RnJSOXQ0cXZnLVFnem5SbU5oc01DZXRfQ21YREhrTmRLNWVqcG5mR1lLQ3I1ZnlnQzl3cXNNS0k3WDRQRmt5Q1dnejFsdHhEaWxic1BPU3F6WkFGZlZyRDlySml3a0llUV9QT0d2MmYtUWFGUE1hZw?oc=5",
+     "source": "Prefeitura de Andradas",
+     "date": "2026-12-21",
+     "collected": false
+    },
+    {
+     "title": "PREFEITURA DE ANDRADAS PROMOVE A ENTREGA DAS APOSTILAS PA...",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdGNKbU9NbUJhNFozcnlEcV93eFREcWVxZTBURFlKdmpWSTB0WV9YT0pZcTlZTXpTZ0ZRaDY2cllsLTBQU043UUlTLXp0QkZFVzUtd0ZOTjl4czNtbms3WklNVmdEcmRxWlBuZ09zV19QSkRZVk00WHNtWEktclBoRkZsb1RpSS1GdEx1QlZRZl82aWQ2YWVLNDVSMV9FSGdENzluczIyTWx4UE9FR1FaNmpwSmxfRWVENGVETVE1bXVTa0VFb1V4RGtvcHFScWR6blBEdQ?oc=5",
+     "source": "Prefeitura de Andradas",
+     "date": "2026-12-21",
      "collected": false
     },
     {
@@ -1376,7 +1404,7 @@
      "collected": false
     },
     {
-     "title": "Prefeitura abre sondagem de mercado para atrair investido...",
+     "title": "Prefeitura abre sondagem de mercado para atrair investidores interessados na Adega Izidro",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV1ZkWHdXUjRSMlRaVVZPZUpFWlBscGs2SzRwckV1eGJFU0hNQU1IZkFQaWhjTVlHdXBwZ1UteTJNYTU2aW9HaGpKcmNHQ2UxY2NDRy14TnZpVjhfQlRGalBxQWpqVzNuTFdENHVhOE5DWWsydXFkcjFtWFE1Ylp2c29vU3phcHNQaDFoYzZHa2lVWWtrRVVSbFpSM1IwQk14cG5PRnVlUy12aWpteE1PcGF4djI3SllBWVRDLWgxVW56SFVqc0pQMEJmNEFLSHM?oc=5",
      "source": "Prefeitura de Andradas",
      "date": "2026-11-23",
@@ -1404,7 +1432,7 @@
      "collected": false
     },
     {
-     "title": "Notícia - Andradas premia cafés de qualidade e coroa Rainha e Princesa do Café 2026",
+     "title": "Andradas premia cafés de qualidade e coroa Rainha e Princ...",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ04zelNodGNQeEd5LTRHc2RpUFBwTEdER09NQ0FSYlpnYzBzamFVcEtUWDAyNjRxLXNNcDkyY0l0YU9ldjJEY2J0c0NLZFBSdFhWNjNKWUR0TGlwQnlJSWxzRVh6RVozU21qOHZOVXFjN0s3WlNZZHpqQmtrT0lPdEU2SFZ4N0ZreDFqWWY2bEJGSzNnSFRKRURERmxTNjlnOVZ2Szh1MTBjX1dHTEhsZ1dBMkRxbjRlOXc?oc=5",
      "source": "Prefeitura de Andradas",
      "date": "2026-10-22",
@@ -1450,34 +1478,6 @@
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQT0plaS1ieVFrLTEyRnZpeVA4a0E1TWZNejFqYTFWczB0eUVib0pUQ0VoTWtSN09aTG9Gd3hFS0p0NVk0LXJhd29FRkNOaVFvQUZEV3gybWVQQXdtU05sbkZFRkkxVWx5YmJSY1ZzdkVuZHAxbnpVeDFqRE0tUkFsZF9ERzJNWDdXX2RuZmU3VmpweEtRY2ZQSDVCalE5d3FTZnRxVWJrN1JXZWJwcWZqRXZHOFc2OFBFaU5jNndIZGFSdmxYdGlEQUZMemFmdUgwRjNHdHl3VVZCcjRfbnhHMmNRWndmXzBlYjlkN2MzWXhaYWtGYngw?oc=5",
      "source": "Prefeitura de Andradas",
      "date": "2026-09-03",
-     "collected": false
-    },
-    {
-     "title": "Prefeitura de Andradas entrega revitalização do Poliesportivo Risoleta Tolentino Neves",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeWQtUGNfemFWVm1ERmdlU1lMcERfejV3d2RBUXRrV0Y2UllVNlBPd29VTXZNa2FhMVBYSUVmU2FmLTQ0eXVMQ3VmVTJKdjBzQnhiRktYZ20xX1JtMUhkcWlERlJiUWY5WlBkMkVfQklKMHZybjFXT1U4a3pQdV9vN3ZndkR1a1RLTkVoV1BGSUlaTG1jQUhVZzduZlI3bG5iYWRBVVNESW1LSU5ZZktkVDBWajFWelZrUnlEMkxLQ2hXQ0ZJNXBUVDE4eXJVMk9vdXZsZXZ4U0xTQjN2R1E?oc=5",
-     "source": "Prefeitura de Andradas",
-     "date": "2026-08-28",
-     "collected": false
-    },
-    {
-     "title": "Águas de Andradas S.P.E. S.A.",
-     "url": "https://atlaspublico.com.br/empresa/68352778000101",
-     "source": "atlaspublico",
-     "date": "2026-08-02",
-     "collected": false
-    },
-    {
-     "title": "Andradas conquista nova ambulância de suporte avançado e amplia atendimento de urgência e emergência",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdTh0d1NxalVOeTRiQkE4d0daTDZvYmxEbHk1eFVvQVktN0EtYzRMZzA2SG5idEFhOTFGYXcwZ1NQSEx4UEVkZmxSNGkyY1lYR3VFU2hMei01a19NNE1sNkszLTVSeTg4dG14WmhjQXRlY2VuTlhSTkFXcWRqWmVoVlRhTzRUdmo3b2g4cG5KWmlkcTQwTHNHZC1ha19ITmpka1Vzd2lheVAtZjgxT2tUUDRhdzJmQjBvazNWMjNhNUhEcVJyUm96UGNsdkw1Q1ByeHFzX1poQzZOZDNXVm81bElYQUNoazN4bDRhNlcwd0FQQQ?oc=5",
-     "source": "Prefeitura de Andradas",
-     "date": "2026-07-03",
-     "collected": false
-    },
-    {
-     "title": "Concessão de saneamento em Andradas tem ágio de 130%",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95dlhsYW9fNUVpbENBcUlpVml1aE1xOFgtdWJKU1dXbWxiNmRfdW9WYUpEcEo2X2MtVUp6VEFSMEVRME1Genc0cGhWOVdndDE1c1hsSV9FNGU5TjlfOUZTRE0zWGVxa1A1NlZkTXJvZGpYZw?oc=5",
-     "source": "Revista O Empreiteiro",
-     "date": "2026-06-17",
      "collected": false
     }
    ]

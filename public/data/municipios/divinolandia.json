@@ -5,10 +5,10 @@
  "ibge": 3513900,
  "lat": -21.6614,
  "lon": -46.7392,
- "generated_at": "2026-12-27T14:19:03.924Z",
+ "generated_at": "2026-12-27T14:42:47.719Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "title": "Divinolândia",
    "description": "município brasileiro do estado de São Paulo",
    "extract": "Divinolândia é um município brasileiro do estado de São Paulo. Sua população estimada em 2024 era de 11.314 habitantes. O município é formado pela sede, pelo distrito de Campestrinho e pelo povoado de Ribeirão do Santo Antônio.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "qid": "Q588987",
    "url": "https://www.wikidata.org/wiki/Q588987",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "Divinolândia-SP - panoramio.jpg",
@@ -56,7 +56,7 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-21.6614,-46.7392"
   },
   "inat": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "place_id": 24902,
    "place": "Divinolândia, SP, BR",
    "url": "https://www.inaturalist.org/observations?place_id=24902&quality_grade=research",
@@ -188,7 +188,7 @@
    "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
   },
   "camara": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "name": "Câmara Municipal de Divinolândia",
    "site": "https://camaradivinolandia.sp.gov.br/",
    "items": [],
@@ -196,7 +196,7 @@
    "what": "sem coleta automática: o site da Câmara não oferece feed nem API aberta"
   },
   "culture": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "counts": {},
    "total": 0,
    "items": [],
@@ -204,7 +204,7 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
@@ -277,7 +277,7 @@
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "links": [],
    "snc": {
     "name": "Sistema Nacional de Cultura, adesão do município",
@@ -287,7 +287,7 @@
    "checked": "2026-12-05"
   },
   "osm": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "areas": [],
    "rivers": [
     {
@@ -305,7 +305,7 @@
    "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
   },
   "wikisections": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "História",
@@ -379,7 +379,7 @@
    "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
   },
   "ibge": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "population": {
     "value": 11158,
     "year": 2022
@@ -401,12 +401,12 @@
    "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
   },
   "heritage": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [],
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
   "osmplaces": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "see": [],
    "stay": [],
    "source": "OpenStreetMap",
@@ -415,7 +415,7 @@
    "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
   },
   "falls": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "name": "Cachoeira do Campo Redondo",
@@ -443,7 +443,7 @@
    "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
   },
   "gmapsplaces": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "name": "Bosque",
@@ -530,7 +530,7 @@
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   },
   "visit": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "kind": "guia",
@@ -573,7 +573,7 @@
    "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
   },
   "cnuc": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [],
    "extra": [],
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
@@ -582,7 +582,7 @@
    "total_in_cnuc": 3576
   },
   "news": {
-   "fetched_at": "2026-12-27T14:19:03.924Z",
+   "fetched_at": "2026-12-27T14:42:47.719Z",
    "items": [
     {
      "title": "Previsão do tempo hoje para Divinolândia (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
@@ -613,15 +613,15 @@
      "collected": false
     },
     {
-     "title": "Chuva alaga base do Samu e interdita rodovia SP-344 em Divinolândia",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU2JDSFdQb3RWTFZ4TVJQN1BXMkJYQS16QnJzZUJwaFdjb3RtaTQwZ1RESkstWm8zNzdKaUxHczdicW5RUFRBaUJXOFJsT0VkR3J5RDJyUGFKME5DSjhuakZwMVJTMnpVaW9oLXRhZjhOTHNTS1BoeDhQRlo3ZndBRlhmUVJuZGVUU0lKMnc5V2ZvbTByaG0tS2RIQllYM0NKdlJjVmRYQm0wX1BWMGRmd0xRN0w3R3NDcnk0QlV1c1NUdFpFTFhtYUNxSWp6UktyUFVlcDc3LUpJU2g2NzJacjExb0dpT3fSAfYBQVVfeXFMTm5pdHRpRlBJTWNvUWtEeHlNdzFOVmdOQWlCRlZLRVJfVnVEMFJaWmZkam9xMS1fd2tZQklVNks5bl9NOWhZQTVoWUJFTHN3T1ZHejZMaHBxZXRRck1yVkRfWHN5NUxMaGFzdTc1Tm9pbXVkRXg0S1p2b3RDenZDRE1TY2E4V2dBQUg3MWxZaFhnQ3lhVGw0cVEyME9kdkppS0FPNUktaFJuRGNwOExScXBQYzFmNWhlWW15QlhKUV9ab0QzZzl3YUFrTUgzLXZTNGtsb0c0bU4wbm1pQ0xMeWNJUlZzV3pKc25CRXR4UEJNZERtc1RR?oc=5",
+     "title": "Previsão do tempo hoje para Divinolândia (SP): Sol com muitas nuvens a nublado com chuva de manhã; tarde e noite com temporal",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOM1ZrTTAzcmU5anRtVGhVS292YlRUZ2RTWlFzYnc5dkF1SjNOT3dSMnZYMFpfLVh6TThjeUtOclhxWHUzblVIUjlTTjVoZGpMSzVlTS15MFZMWS13eExKOExoWkRIU19mMjFCRWVXV2FmM2JSdlF0ekdpdnR3VmhCX2VKbWw4T1MwQ1JfNzAycHhSQ2pXZGNPQ1lrQU4zcW9wS1F2dmtxSElwanFNZm1yZFpGYS0zSS1mRmNqYVFEX2hKOTc0MEZQOEYzOEVzTDF1ckk5VTIyN2w0UFhsaTVkQ3lhWGgtaEtYNkhlWWJCRERmY2luX2paVWpMUGU0OUFsaWUyaTZscW9WWWY0a2pOZ1FNVlR1VTFsamlWQjkwYmM3Z9IBsAJBVV95cUxNLWx2VmRlYXlpSDNEdzhZNTBsMTh5ekpZSktqOThrYUk1OXhMOXpjQS03LTZSWW5mVUxvUkVSOHZKNzBQTjN6UFh0MnpDYnV1QzNkY2Y0Z0xXd1RGbWFyNGFmNTJ5QVkzenNmY1hhTWUzUWhBbUxocTlaa1RjM1NUVUxaZGhkZl9LR3hfLXNkQ1ZYOUI2aE9BOG91VUhfSDF6OVh4RjZmVGtnZks0bTlCQUVSUDgyZnk4ZnpQdzQ2ODJ2c1hDVHB2Y2ROdTRpQTNPd2ZPMFRfZnhzODhRQ2tYX29qeVBVaVB3b09ZajZOWVBXRFhicENYb0VndjhhZTB0RkRxVl92VkZScXJFUURKTllGRmVUSEt3akRjV0FBM0txTnFfUTMweVZaazk1OExC?oc=5",
      "source": "G1",
-     "date": "2026-11-30",
+     "date": "2026-12-16",
      "collected": false
     },
     {
-     "title": "Forte chuva causou alagamento e deixou famílias desabrigadas em Divinolândia",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcXlMdUhNZlFKeTBvbTBySlVFa2t5NVZ4VjgtZkdfcDJ6bWVtTUxnVkl4ajJaalVhYUQtbEl1NkluY2VobXJ0S3QzZXNwNWVvWUFra3QxNW5nUE9KV1RlUDFOWGRndEg5OXp1bW16ekF1MnJxRF9IV0JMT1A4ZmlZRWdLbk5IUUNYcThiOThuZ2ZlOUxsbDVFQ1Q2NTdNWFcyOGN5Y3FQdkUxdkdiQWlOTng3cUVnMWQ0VXhwcHR5d2tXSW8tY1Ezd3pwbmtXZFhLQzk4eVoteHp0b1paQ05mUE5OSEJ3YVpaRW0tY0ZGX19HdldfNDNTVDdLa09XTWPSAY4CQVVfeXFMUEJuaTkwVWtuaFpBN0JiOENsUDN2bnAzYU9pSjdiR3lybXowR09FcjhJNks4SmlNMzVIb0VLQmhQOWhWT0JQNkhvaGRBU2xWMnZOR2FBYVJSM3p3LTg5ZEZWMUs1eUMwM2NOTEZ6azVGRW8tNnBwOHM4RUd3emlxQjJ4YlhINllHZ0t2ZVEtNFZUVUVjTzlnNnZoWXhOamtKVWRNN29zeDFPZjdZME1PZTVEdVpHZkpHUEJySWN1UFJ1YV9TQ3hpVUdGS3BxbTVOUU9zMW4yaGM3djRpYU1fbFgzNmNsWkltUmk1MW5HSWdWS19ZRlBlbHZUQTc5NU9rdnpubzJ1anVxZ3BZTDdB?oc=5",
+     "title": "Chuva alaga base do Samu e interdita rodovia SP-344 em Divinolândia",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU2JDSFdQb3RWTFZ4TVJQN1BXMkJYQS16QnJzZUJwaFdjb3RtaTQwZ1RESkstWm8zNzdKaUxHczdicW5RUFRBaUJXOFJsT0VkR3J5RDJyUGFKME5DSjhuakZwMVJTMnpVaW9oLXRhZjhOTHNTS1BoeDhQRlo3ZndBRlhmUVJuZGVUU0lKMnc5V2ZvbTByaG0tS2RIQllYM0NKdlJjVmRYQm0wX1BWMGRmd0xRN0w3R3NDcnk0QlV1c1NUdFpFTFhtYUNxSWp6UktyUFVlcDc3LUpJU2g2NzJacjExb0dpT3fSAfYBQVVfeXFMTm5pdHRpRlBJTWNvUWtEeHlNdzFOVmdOQWlCRlZLRVJfVnVEMFJaWmZkam9xMS1fd2tZQklVNks5bl9NOWhZQTVoWUJFTHN3T1ZHejZMaHBxZXRRck1yVkRfWHN5NUxMaGFzdTc1Tm9pbXVkRXg0S1p2b3RDenZDRE1TY2E4V2dBQUg3MWxZaFhnQ3lhVGw0cVEyME9kdkppS0FPNUktaFJuRGNwOExScXBQYzFmNWhlWW15QlhKUV9ab0QzZzl3YUFrTUgzLXZTNGtsb0c0bU4wbm1pQ0xMeWNJUlZzV3pKc25CRXR4UEJNZERtc1RR?oc=5",
      "source": "G1",
      "date": "2026-11-30",
      "collected": false
