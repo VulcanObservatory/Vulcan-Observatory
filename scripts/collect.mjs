@@ -4,6 +4,7 @@ import { collectOsm } from './collect-osm.mjs'
 import { collectNews } from './collect-news.mjs'
 import { collectEg } from './collect-eg.mjs'
 import { collectDam } from './collect-dam.mjs'
+import { collectAlerts } from './collect-alerts.mjs'
 
 mkdirSync('public/data', { recursive: true })
 const prev = existsSync('public/data/entities.json') ? JSON.parse(readFileSync('public/data/entities.json', 'utf8')).entities : []
@@ -24,6 +25,9 @@ try {
 // ANM dam bulletin: on failure the previous file stays.
 try { const d = await collectDam(); writeFileSync('public/data/dam-board.json', JSON.stringify(d)); health.push({ id: 'anm-barragens', name: 'ANM, boletim mensal de barragens', url: d.source.url, kind: 'dado oficial', status: 'ok', items: d.region_dams.length }) }
 catch (e) { console.error('anm-barragens:', e.message); health.push({ id: 'anm-barragens', name: 'ANM, boletim mensal de barragens', url: 'https://www.gov.br/anm/pt-br/assuntos/barragens/boletim-de-barragens-de-mineracao', kind: 'dado oficial', status: 'falhou, mantendo dados anteriores', items: 0, note: String(e.message ?? e) }) }
+// INMET severe-weather warnings covering our municipalities: on failure the previous file stays.
+try { const al = await collectAlerts(); writeFileSync('public/data/alerts.json', JSON.stringify(al)); health.push({ id: 'inmet-avisos', name: 'INMET, avisos meteorologicos', url: 'https://portal.inmet.gov.br/avisos', kind: 'dado oficial', status: 'ok', items: al.active.length + al.upcoming.length }) }
+catch (e) { console.error('inmet-avisos:', e.message); health.push({ id: 'inmet-avisos', name: 'INMET, avisos meteorologicos', url: 'https://portal.inmet.gov.br/avisos', kind: 'dado oficial', status: 'falhou, mantendo dados anteriores', items: 0, note: String(e.message ?? e) }) }
 // Keep older headlines of a feed that failed today.
 const failed = new Set(r.health.filter((h) => h.status === 'falhou').map((h) => h.name))
 rss.push(...prev.filter((x) => x.type === 'noticia' && failed.has(x.source.name)))
