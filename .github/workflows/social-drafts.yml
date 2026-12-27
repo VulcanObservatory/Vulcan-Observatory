@@ -35,6 +35,13 @@ jobs:
           [ -n "${{ github.event.inputs.limit }}" ] && ARGS="$ARGS --limit ${{ github.event.inputs.limit }}"
           python3 scripts/social/generate-posts.py $ARGS
         env: { CHROME_BIN: google-chrome }
+      - name: Enviar para a fila
+        # Falha da fila não derruba a geração dos rascunhos.
+        continue-on-error: true
+        run: node scripts/social/drafts-queue.mjs --push
+        env:
+          SOCIAL_DRAFTS_API_URL: ${{ secrets.SOCIAL_DRAFTS_API_URL }}
+          SOCIAL_DRAFTS_TOKEN: ${{ secrets.SOCIAL_DRAFTS_TOKEN }}
       - name: Guardar índice
         if: always()
         uses: actions/cache/save@v4
