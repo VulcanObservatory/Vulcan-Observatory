@@ -4,6 +4,7 @@ import { collectOsm } from './collect-osm.mjs'
 import { collectNews } from './collect-news.mjs'
 import { collectEg } from './collect-eg.mjs'
 import { collectDam } from './collect-dam.mjs'
+import { collectDamRegistry } from './collect-dam-registry.mjs'
 import { collectAlerts } from './collect-alerts.mjs'
 
 mkdirSync('public/data', { recursive: true })
@@ -22,6 +23,9 @@ try {
   writeFileSync('public/data/eg-summary.json', JSON.stringify(eg.summary))
   health.push({ id: 'eg-maps', name: 'EG-Maps (Mapa Cultura, Floresta Ativista, ANM)', url: 'https://guardioesdaterra.github.io/EG-Maps/vulcan-observatory/', kind: 'dados da organização', status: 'ok', items: eg.agents.length + eg.claims.features.length })
 } catch (e) { health.push({ id: 'eg-maps', name: 'EG-Maps (Mapa Cultura, Floresta Ativista, ANM)', url: 'https://guardioesdaterra.github.io/EG-Maps/vulcan-observatory/', kind: 'dados da organização', status: 'falhou, mantendo dados anteriores', items: 0, note: String(e.message ?? e) }) }
+// ANM SIGBM open data: the full registry of mining dams (region + 150 km radius).
+try { const r = await collectDamRegistry(); writeFileSync('public/data/dam-registry.json', JSON.stringify(r)); health.push({ id: 'anm-sigbm', name: r.source.name, url: r.source.url, kind: 'dado oficial', status: 'ok', items: r.region.dams.length }) }
+catch (e) { console.error('anm-sigbm:', e.message); health.push({ id: 'anm-sigbm', name: 'ANM, SIGBM barragens', url: 'https://dadosabertos.anm.gov.br/SIGBM/', kind: 'dado oficial', status: 'falhou, mantendo dados anteriores', items: 0, note: String(e.message ?? e) }) }
 // ANM dam bulletin: on failure the previous file stays.
 try { const d = await collectDam(); writeFileSync('public/data/dam-board.json', JSON.stringify(d)); health.push({ id: 'anm-barragens', name: 'ANM, boletim mensal de barragens', url: d.source.url, kind: 'dado oficial', status: 'ok', items: d.region_dams.length }) }
 catch (e) { console.error('anm-barragens:', e.message); health.push({ id: 'anm-barragens', name: 'ANM, boletim mensal de barragens', url: 'https://www.gov.br/anm/pt-br/assuntos/barragens/boletim-de-barragens-de-mineracao', kind: 'dado oficial', status: 'falhou, mantendo dados anteriores', items: 0, note: String(e.message ?? e) }) }
