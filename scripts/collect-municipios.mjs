@@ -18,6 +18,10 @@ const only = argv.filter((a) => !a.startsWith('--'))
 mkdirSync(OUT, { recursive: true })
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
+// Two cities now collect at the same time, so consecutive Overpass queries rotate through the mirrors instead
+// of every city starting on the same host. Overpass allows two slots per IP; this keeps us inside that.
+let osmHostCursor = 0
+const pickHost = (hosts) => hosts[osmHostCursor++ % hosts.length]
 async function get(url, { as = 'json', headers = {}, timeout = 40000, tries = 2 } = {}) {
   let err
   for (let i = 0; i < tries; i++) {
@@ -362,7 +366,7 @@ async function osmplaces(c) {
   const hosts = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter']
   let j = null
   for (let i = 0; i < 4 && !j; i++) {
-    try { const r = await fetch(hosts[i % 3], { method: 'POST', headers: { 'user-agent': UA, 'content-type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(60000) }); if (r.ok) { const x = await r.json(); if (!/runtime error/.test(x.remark ?? '')) j = x } } catch {}
+    try { const r = await fetch(pickHost(hosts), { method: 'POST', headers: { 'user-agent': UA, 'content-type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(60000) }); if (r.ok) { const x = await r.json(); if (!/runtime error/.test(x.remark ?? '')) j = x } } catch {}
     if (!j) await sleep(3000 * 2 ** i)
   }
   if (!j) throw new Error('osmplaces: overpass unavailable')
@@ -387,7 +391,7 @@ async function falls(c, ctx) {
   const hosts = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter']
   let j = null
   for (let i = 0; i < 6 && !j; i++) {
-    try { const r = await fetch(hosts[i % hosts.length], { method: 'POST', headers: { 'user-agent': UA, 'content-type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(60000) }); if (r.ok) { const x = await r.json(); if (Array.isArray(x.elements) && !/runtime error/.test(x.remark ?? '')) j = x } } catch {}
+    try { const r = await fetch(pickHost(hosts), { method: 'POST', headers: { 'user-agent': UA, 'content-type': 'application/x-www-form-urlencoded' }, body: 'data=' + encodeURIComponent(q), signal: AbortSignal.timeout(60000) }); if (r.ok) { const x = await r.json(); if (Array.isArray(x.elements) && !/runtime error/.test(x.remark ?? '')) j = x } } catch {}
     if (!j) await sleep(3000 * 2 ** i)
   }
   if (!j) throw new Error('falls: overpass unavailable')
@@ -448,8 +452,15 @@ for (const f of ['public/data/news.json', 'public/data/noticias.json']) if (exis
 const BLOCKS = [['wikipedia', wikipedia], ['wikidata', wikidata], ['photos', photos], ['inat', inat], ['camara', camara], ['culture', culture], ['munic', munic], ['pnab', pnab], ['osm', overpass], ['wikisections', wikisections], ['ibge', ibge], ['heritage', heritage], ['spots', spots], ['geopark', geopark], ['osmplaces', osmplaces], ['falls', falls], ['gmapsplaces', gmapsplaces], ['visit', visit], ['cnuc', cnuc], ['news', news]]
 const index = { generated_at: now, cities: [] }
 let failed = 0
-for (const c of CITIES) {
-  if (only.length && !only.includes(c.slug)) continue
+// Cities used to run one after the other: 13 cities x 20 blocks with a 250 ms pause between blocks, and a slow
+// Overpass turned that into a 30 minute run. Two cities at a time keeps the run short without hammering the
+// sources: Overpass allows two slots per IP, and the host rotation below already spreads the queries.
+const CONCURRENCY = Math.max(1, Math.min(4, Number(process.env.MUNICIPIOS_CONCURRENCY || 2)))
+const queue = CITIES.filter((c) => !only.length || only.includes(c.slug))
+const results = new Map()
+
+async function collectCity(c) {
+  const t0 = Date.now()
   const file = `${OUT}/${c.slug}.json`
   const prev = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { blocks: {} }
   const doc = { slug: c.slug, name: c.name, uf: c.uf, ibge: c.ibge, lat: c.lat, lon: c.lon, generated_at: now, blocks: {}, status: [] }
@@ -463,8 +474,16 @@ for (const c of CITIES) {
   writeFileSync(file, JSON.stringify(doc, null, 1))
   const b = doc.blocks
   const counts = { news: b.news?.items?.length ?? 0, camara: b.camara?.items?.length ?? 0, photos: b.photos?.items?.length ?? 0, species: b.inat?.species_total ?? 0, culture: b.culture?.total ?? 0, pnab_links: b.pnab?.links?.length ?? 0, ucs: b.cnuc?.items?.length ?? 0, osm_areas: b.osm?.areas?.length ?? 0 }
-  index.cities.push({ slug: c.slug, name: c.name, uf: c.uf, counts, failed: doc.status.filter((s) => !s.ok).map((s) => s.id) })
-  console.log(c.slug, JSON.stringify(counts))
+  const failedBlocks = doc.status.filter((s) => !s.ok).map((s) => s.id)
+  console.log(c.slug, JSON.stringify(counts), `${((Date.now() - t0) / 1000).toFixed(1)}s`)
+  results.set(c.slug, { counts, failed: failedBlocks })
 }
+
+const t0 = Date.now()
+await Promise.all(Array.from({ length: Math.min(CONCURRENCY, queue.length) }, async () => {
+  while (queue.length) { const c = queue.shift(); await collectCity(c) }
+}))
+for (const c of CITIES) { const r = results.get(c.slug); if (r) index.cities.push({ slug: c.slug, name: c.name, uf: c.uf, counts: r.counts, failed: r.failed }) }
+if (queue.length === 0) console.log(`cidades ${results.size} em ${((Date.now() - t0) / 1000).toFixed(1)}s (concorrencia ${CONCURRENCY})`)
 if (!only.length) writeFileSync(`${OUT}/index.json`, JSON.stringify(index, null, 1))
 if (failed) console.error(`${failed} block(s) failed (previous data kept where it existed)`)
