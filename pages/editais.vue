@@ -1,6 +1,6 @@
 <template>
-  <main class="ed-page">
-    <PageHead kicker="Rede do Vulcão / Fomento" title="Editais" lede="Chamadas para cultura, território e meio ambiente. Encontre oportunidades na região do Vulcão, em Minas e São Paulo e em todo o Brasil." />
+  <main class="ed-page" lang="pt-BR">
+    <PageHead kicker="Rede do Vulcão / Fomento" title="Editais" lede="Fomento para cultura, território e meio ambiente, do entorno do Vulcão ao Brasil." />
     <section class="summary" aria-label="Resumo do painel">
       <div class="stats">
         <div><strong>{{ count('aberto') }}</strong><span>com inscrições abertas</span></div>
@@ -33,7 +33,7 @@
             <div v-if="item.valor"><dt>Valor</dt><dd><span v-if="valueLabel(item.valor)">{{ valueLabel(item.valor) }}</span><span v-if="item.valor.condicao" class="condition">{{ item.valor.condicao }}</span></dd></div>
           </dl>
           <footer class="source">
-            <a :href="item.url_oficial" target="_blank" rel="noopener noreferrer" :aria-label="`Fonte oficial: ${item.titulo} (abre em nova aba)`">Fonte oficial <span aria-hidden="true">↗</span></a>
+            <a :href="item.url_oficial" target="_blank" rel="noopener noreferrer" :aria-label="`Fonte oficial: ${item.titulo} (abre em nova aba)`">Fonte oficial</a>
             <span>Verificado em <time :datetime="item.verificado_em">{{ formatEditalDate(item.verificado_em) }}</time></span>
           </footer>
         </li>
@@ -120,7 +120,7 @@ useSeoMeta({ title: 'Editais | Observatório do Vulcão', description: 'Editais 
 .ed-page :is(a, button, select, input):focus-visible { outline: 2px solid var(--acc-t); outline-offset: 3px; }
 .count { font-size: .78rem; margin: 1rem 0; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; padding: 0; margin: 0; list-style: none; }
-.card { min-width: 0; overflow-wrap: anywhere; display: flex; flex-direction: column; gap: .85rem; padding: 1rem; border: 1px solid var(--hair); border-radius: 1rem; background: var(--surface); }
+.card { min-width: 0; scroll-margin-top: 4.75rem; overflow-wrap: anywhere; display: flex; flex-direction: column; gap: .85rem; padding: 1rem; border: 1px solid var(--hair); border-radius: 1rem; background: var(--surface); }
 .card[data-status="aberto"] { border-top: 3px solid var(--acc-t); }
 .badges { display: flex; flex-wrap: wrap; gap: .45rem .75rem; align-items: center; font-size: .72rem; }
 .state { border: 1px solid var(--hair); border-radius: 2rem; padding: .24rem .5rem; font-weight: 700; }
