@@ -27,6 +27,7 @@
           <li v-if="B.wikidata?.elevation_m"><b class="display">{{ n(Math.round(B.wikidata.elevation_m)) }} m</b><p>{{ t('altitude registrada') }} <a :href="B.wikidata.url" target="_blank" rel="noopener" class="mono">Wikidata</a></p></li>
           <li v-if="B.inat"><b class="display">{{ n(B.inat.species_total) }}</b><p>{{ t('espécies com registro confirmado no iNaturalist') }} <a :href="B.inat.species_url" target="_blank" rel="noopener" class="mono">iNaturalist</a></p></li>
         </ul>
+        <InmetAlerts variant="city" :city="doc.name" />
         <template v-if="B.wikipedia">
           <p class="mp-extract">{{ locale === 'en' && B.wikipedia.en ? B.wikipedia.en.extract : B.wikipedia.extract }}</p>
           <p class="mono mp-src">{{ t('Fonte') }}: <a :href="locale === 'en' && B.wikipedia.en ? B.wikipedia.en.url : B.wikipedia.url" target="_blank" rel="noopener">Wikipédia</a> · {{ B.wikipedia.license }} · {{ t('última edição do artigo') }} {{ d(B.wikipedia.revised) }} · {{ t('coletado em') }} {{ d(B.wikipedia.fetched_at) }}</p>
