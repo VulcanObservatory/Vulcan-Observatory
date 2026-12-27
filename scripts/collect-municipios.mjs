@@ -72,16 +72,24 @@ async function photos(c) {
   const q = `https://commons.wikimedia.org/w/api.php?action=query&generator=geosearch&ggscoord=${c.lat}|${c.lon}&ggsradius=10000&ggslimit=40&ggsnamespace=6&prop=imageinfo&iiprop=url|extmetadata|mime&iiurlwidth=800&format=json&formatversion=2`
   const j = await get(q)
   const pages = j.query?.pages ?? []
+  // Commons has nothing near some cities at all (Vargem Grande do Sul has no photo within 25 km). That is the
+  // source being empty, not a broken collector, so the block is skipped and the page shows nothing.
+  if (!pages.length) return null
   const items = pages.map((p) => { const ii = p.imageinfo?.[0]; if (!ii || !/^image\/(jpeg|png|webp)/.test(ii.mime)) return null; const m = ii.extmetadata
     return { title: p.title.replace(/^File:/, ''), url: ii.thumburl || ii.url, page: ii.descriptionurl, author: meta(m, 'Artist') || null, license: meta(m, 'LicenseShortName') || null, license_url: m?.LicenseUrl?.value ?? null, date: meta(m, 'DateTimeOriginal').slice(0, 40) || null, description: meta(m, 'ImageDescription').slice(0, 220) || null } }).filter((x) => x && x.license && x.author)
   if (!items.length) throw new Error('commons: no licensed images with author near the city')
   return { items: items.slice(0, 18), license_note: 'Wikimedia Commons: cada foto com autoria e licença própria', url: `https://commons.wikimedia.org/wiki/Special:NearBy#/coord/${c.lat},${c.lon}` }
 }
 async function inat(c) {
+  // Some municipalities have no place record on iNaturalist (Bandeira do Sul and Santo Antonio do Jardim, for
+  // example). Instead of losing the block, fall back to a box around the city centre and say so in the note.
   const pl = await get(`https://api.inaturalist.org/v1/places/autocomplete?q=${encodeURIComponent(c.name)}`)
   const p = pl.results.find((x) => x.admin_level === 20 && new RegExp(`, ${c.uf}, BR$`).test(x.display_name) && norm(x.name) === norm(c.name))
-  if (!p) throw new Error('inaturalist: municipality place not found')
-  const base = `https://api.inaturalist.org/v1/observations/species_counts?place_id=${p.id}&quality_grade=research&locale=pt-BR`
+  const D = 0.15
+  const box = { swlat: +(c.lat - D).toFixed(4), swlng: +(c.lon - D).toFixed(4), nelat: +(c.lat + D).toFixed(4), nelng: +(c.lon + D).toFixed(4) }
+  const boxQuery = `swlat=${box.swlat}&swlng=${box.swlng}&nelat=${box.nelat}&nelng=${box.nelng}`
+  const area = p ? `place_id=${p.id}` : boxQuery
+  const base = `https://api.inaturalist.org/v1/observations/species_counts?${area}&quality_grade=research&locale=pt-BR`
   const top = await get(`${base}&per_page=12&rank=species`)
   await sleep(700)
   const iconic = await get(`${base}&per_page=0&hrank=species`).catch(() => null)
@@ -90,9 +98,11 @@ async function inat(c) {
     await sleep(500)
     const r = await get(`${base}&per_page=0&iconic_taxa=${k}`).catch(() => null); if (r) grp[k] = r.total_results
   }
-  const obs = await get(`https://api.inaturalist.org/v1/observations?place_id=${p.id}&quality_grade=research&per_page=0`).catch(() => null)
+  const obs = await get(`https://api.inaturalist.org/v1/observations?${area}&quality_grade=research&per_page=0`).catch(() => null)
+  const areaNote = p ? undefined : `iNaturalist nao tem registro de municipio para ${c.name}: os numeros cobrem uma caixa de ${(D * 2).toFixed(1)} grau em volta do centro (${box.swlat} a ${box.nelat}, ${box.swlng} a ${box.nelng}), que inclui area fora do municipio.`
   return {
-    place_id: p.id, place: p.display_name, url: `https://www.inaturalist.org/observations?place_id=${p.id}&quality_grade=research`, species_url: `https://www.inaturalist.org/observations?place_id=${p.id}&quality_grade=research&view=species`,
+    place_id: p?.id ?? null, box: p ? undefined : box, place: p?.display_name ?? `${c.name} (caixa em volta do centro)`, area_note: areaNote,
+    url: `https://www.inaturalist.org/observations?${area}&quality_grade=research`, species_url: `https://www.inaturalist.org/observations?${area}&quality_grade=research&view=species`,
     species_total: top.total_results, observations_total: obs?.total_results ?? null, by_group: grp, quality: 'grau pesquisa (identificação confirmada pela comunidade)',
     top: top.results.map((r) => ({ name: r.taxon.name, common: r.taxon.preferred_common_name ?? null, count: r.count, url: `https://www.inaturalist.org/taxa/${r.taxon.id}`, photo: r.taxon.default_photo?.square_url ?? null, photo_credit: r.taxon.default_photo?.attribution ?? null, photo_license: r.taxon.default_photo?.license_code ?? null })),
     license: 'dados CC0/CC BY-NC por observador; fotos conforme crédito', iconic_ignored: iconic ? undefined : undefined,
@@ -154,6 +164,7 @@ async function listNews(k, max = 8) {
   }
   return items
 }
+const BOTPAGE = /<title>\s*Bot Verification|cf-browser-verification|Just a moment\.\.\.|Verificando se voce e humano/i
 async function camara(c) {
   const k = c.camara
   const out = { name: k.name, site: k.site, items: [], method: k.kind }
@@ -181,7 +192,15 @@ async function camara(c) {
     out.what = 'notícias do site da Câmara (leitura da página de notícias, sem feed disponível)'
   } else if (k.kind === 'link') { out.what = 'sem coleta automática: o site da Câmara não oferece feed nem API aberta'; return out
   } else throw new Error('camara: unknown collector')
-  if (!out.items.length) throw new Error('camara: nothing parsed')
+  if (!out.items.length) {
+    // Tell "the site blocks robots" apart from "the page layout changed": they need different fixes.
+    const probe = await get(k.site, { as: 'text' }).catch(() => '')
+    if (BOTPAGE.test(probe)) {
+      const title = ((probe.match(/<title>([^<]*)/) || [])[1] || 'pagina de bloqueio').trim()
+      throw new Error(`camara: o site responde com verificacao de robo ("${title}"), sem HTML publico para leitura automatica`)
+    }
+    throw new Error('camara: nothing parsed')
+  }
   return out
 }
 async function culture(c, ctx) {

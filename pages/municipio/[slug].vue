@@ -377,7 +377,7 @@ const nf = new Intl.NumberFormat('pt-BR')
 const n = (v: number) => nf.format(v)
 // iNaturalist species: the stored top 12 render first; "Ver mais" loads the next species live (species_counts, research grade, 12 per page) and keeps them for the session.
 const SP_PAGE = 12
-const spCache: Map<number, any[]> = ((globalThis as any).__spCache ??= new Map())
+const spCache: Map<string, any[]> = ((globalThis as any).__spCache ??= new Map())
 const spExtra = ref<any[]>([])
 const spPage = ref(1)
 const spBusy = ref(false)
@@ -389,10 +389,12 @@ const spTotal = computed(() => B.value.inat?.species_total ?? 0)
 const spCan = computed(() => !!B.value.inat && (spShownN.value < spList.value.length || (spList.value.length < spTotal.value && !spTotalCap.value)))
 const spNorm = (r: any) => ({ name: r.taxon.name, common: r.taxon.preferred_common_name ?? null, count: r.count, url: `https://www.inaturalist.org/taxa/${r.taxon.id}`, photo: r.taxon.default_photo?.square_url ?? null, photo_credit: r.taxon.default_photo?.attribution ?? null })
 async function spFetch() {
-  const pid = B.value.inat.place_id as number
-  const key = pid * 1000 + spPage.value + 1
+  // Some municipalities have no place record on iNaturalist; the collector then sends a box around the centre.
+  const it = B.value.inat
+  const area = it.place_id ? `place_id=${it.place_id}` : `swlat=${it.box?.swlat}&swlng=${it.box?.swlng}&nelat=${it.box?.nelat}&nelng=${it.box?.nelng}`
+  const key = `${it.place_id ?? `box:${it.box?.swlat},${it.box?.swlng}`}:${spPage.value + 1}`
   const hit = spCache.get(key)
-  const rows = hit ?? (await $fetch<any>(`https://api.inaturalist.org/v1/observations/species_counts?place_id=${pid}&quality_grade=research&locale=pt-BR&rank=species&per_page=${SP_PAGE}&page=${spPage.value + 1}`, { timeout: 15000 })).results.map(spNorm)
+  const rows = hit ?? (await $fetch<any>(`https://api.inaturalist.org/v1/observations/species_counts?${area}&quality_grade=research&locale=pt-BR&rank=species&per_page=${SP_PAGE}&page=${spPage.value + 1}`, { timeout: 15000 })).results.map(spNorm)
   if (!hit) spCache.set(key, rows)
   const seen = new Set(spList.value.map((x: any) => x.name))
   spExtra.value = [...spExtra.value, ...rows.filter((x: any) => !seen.has(x.name))]
