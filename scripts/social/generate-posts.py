@@ -2097,6 +2097,10 @@ def main(argv=None):
             "images": [x[0] for x in shots],
             "jpegs": [x[3] for x in shots if x[3]],
             "caption_file": f"{post_id}.txt", "caption": text,
+            # números com o rótulo colado em cada um: quem consome o índice (painel, fila, outro agente)
+            # não tem como confundir o total do país com o recorte da região.
+            "numbers": [{"value": str(v), "label": l} for v, l in (ev.get("numbers") or [])],
+            "facts": [{"label": a, "value": b} for a, b in (ev.get("facts") or [])],
             "source": ev["source"], "size": list(shots[0][1]), "layout": layout,
             "photo": (photo["credit"] if photo else ""), "status": "draft",
             "created_at": datetime.now(BRT).isoformat(timespec="seconds"),
