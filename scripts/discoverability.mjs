@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url'
 const origin = 'https://vulcao.org'
 const core = [
   '/', '/agua-em-numeros/', '/boatos/', '/boletim/', '/cameras/', '/contribuir/',
-  '/evento-12-dez/', '/explorar/', '/fontes/', '/isso-me-afeta/', '/jornal/',
+  '/editais/', '/evento-12-dez/', '/explorar/', '/fontes/', '/isso-me-afeta/', '/jornal/',
   '/leitor/', '/links/', '/mapa/', '/oportunidades/', '/perguntas/', '/pessoas/',
   '/posts/', '/privacidade/', '/projetos/', '/quem-bebe/', '/radio/', '/sobre/',
   '/soberania/', '/superficie-exposta/', '/termos/', '/videos/', '/videos/10.12/',
