@@ -42,15 +42,49 @@ async function fetchAvisos() {
   throw new Error(`INMET: ${last}`)
 }
 
+// CEMADEN (Centro Nacional de Monitoramento e Alertas de Desastres Naturais): the alerts panel reads its table from
+// this JSON endpoint, with the IBGE code of each municipality, so the filter is exact like the INMET one.
+const CEMADEN = 'https://painelalertas.cemaden.gov.br/wsAlertas2'
+const CEM_LEVEL = { 'Muito Alto': 3, 'Alto': 2, 'Moderado': 1 }
+
+export async function collectCemaden() {
+  let j = null, last = 'sem resposta'
+  for (let i = 0; i < 3 && !j; i++) {
+    try {
+      const r = await fetch(CEMADEN, { headers: { 'user-agent': UA, accept: 'application/json' }, signal: AbortSignal.timeout(45000) })
+      if (!r.ok) { last = `HTTP ${r.status}`; continue }
+      j = await r.json()
+    } catch (e) { last = String(e.message ?? e) }
+    if (!j && i < 2) await new Promise((ok) => setTimeout(ok, 2000 * (i + 1)))
+  }
+  if (!j) throw new Error(`CEMADEN: ${last}`)
+  const alerts = (j.alertas ?? [])
+    .filter((a) => byCode.has(String(a.codibge)))
+    .map((a) => ({
+      id: a.cod_alerta, city: byCode.get(String(a.codibge)), uf: a.uf, event: a.evento, level: a.nivel,
+      level_rank: CEM_LEVEL[a.nivel] ?? 1, created: (a.datahoracriacao ?? '').slice(0, 16), updated: (a.ult_atualizacao ?? '').slice(0, 16),
+      lat: a.latitude, lon: a.longitude,
+    }))
+  return {
+    updated: j.atualizado ?? null,
+    source: { name: 'CEMADEN, painel de alertas', url: 'https://painelalertas.cemaden.gov.br/', api: CEMADEN },
+    alerts,
+    note: 'Alertas do CEMADEN filtrados pelo codigo IBGE dos municipios do observatorio. Lista vazia significa que nenhum dos nossos municipios tem alerta agora.',
+  }
+}
+
 export async function collectAlerts() {
   const j = await fetchAvisos()
   const active = pick(j.hoje, 'em vigor')
   const upcoming = pick(j.futuro, 'previsto')
+  // CEMADEN failing must not lose the INMET warnings: the block simply comes out empty with a note.
+  const cem = await collectCemaden().catch((e) => ({ updated: null, source: { name: 'CEMADEN, painel de alertas', url: 'https://painelalertas.cemaden.gov.br/', api: CEMADEN }, alerts: [], error: String(e.message ?? e) }))
   return {
     generated_at: new Date().toISOString(),
     source: { name: 'INMET, avisos meteorologicos ativos', url: 'https://portal.inmet.gov.br/avisos', api: API },
     municipalities: cities.length,
     active, upcoming,
+    cemaden: cem,
     note: 'Avisos do INMET filtrados pelos codigos IBGE dos municipios do observatorio. Um aviso pode cobrir centenas de municipios; aqui aparecem apenas os que incluem os nossos.',
   }
 }
