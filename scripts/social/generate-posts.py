@@ -1498,7 +1498,14 @@ def page_dams_detail(ev, label, photo, total, no=2):
     rej = [x for x in dams if (x.get("structure") or "").lower().startswith("rejeito")]
     mid = []
     if len(owners) == 1:
-        mid.append("Todas são da " + owners.pop() + ":")
+        one = owners.pop()
+        # "Industrias Nucleares do Brasil S.A - INB" vira "a INB (Indústrias Nucleares do Brasil S.A)",
+        # senão a frase sai com dois artigos e concordância errada.
+        m = re.match(r"^(.*?)\s+-\s+([A-Z0-9.]{2,10})$", one)
+        if m:
+            mid.append(f"Todas são da {m.group(2)} ({m.group(1)}):")
+        else:
+            mid.append("Todas são da empresa " + one + ":")
     parts = []
     if sed:
         parts.append(f"{len(sed)} guarda{'m' if len(sed) > 1 else ''} sedimentos")
@@ -2011,8 +2018,8 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=8,
                     help="máximo de posts nesta rodada (0 = todos; padrão: 8, os de maior prioridade)")
     ap.add_argument("--match", help="só eventos cuja manchete contenha este texto")
-    ap.add_argument("--max-age", type=int, default=3,
-                    help="idade máxima da manchete, em dias (padrão: 3; use 21 para revisar o acervo)")
+    ap.add_argument("--max-age", type=int, default=1,
+                    help="idade máxima da manchete, em dias (padrão: 1 = hoje e ontem; use 21 para revisar o acervo)")
     ap.add_argument("--force", action="store_true", help="refaz mesmo que o evento já esteja no índice")
     ap.add_argument("--list", action="store_true", help="só lista os eventos publicáveis")
     ap.add_argument("--keep-html", action="store_true", help="mantém o HTML de cada post para depurar")
