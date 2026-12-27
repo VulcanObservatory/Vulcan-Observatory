@@ -26,10 +26,24 @@ function pick(list, when) {
   return out.sort((x, y) => (x.start ?? '').localeCompare(y.start ?? '') || String(x.severity).localeCompare(String(y.severity)))
 }
 
+// The runner failed once with a bare "fetch failed" while the API answered fine from a browser and from here,
+// so try again with backoff and, as a last resort, over plain http. The payload is public JSON either way.
+async function fetchAvisos() {
+  const tries = [API, API, API.replace('https://', 'http://')]
+  let last = 'sem resposta'
+  for (let i = 0; i < tries.length; i++) {
+    try {
+      const r = await fetch(tries[i], { headers: { 'user-agent': UA, accept: 'application/json', connection: 'close' }, signal: AbortSignal.timeout(45000) })
+      if (!r.ok) { last = `HTTP ${r.status}`; continue }
+      return await r.json()
+    } catch (e) { last = String(e.message ?? e) }
+    if (i < tries.length - 1) await new Promise((ok) => setTimeout(ok, 2000 * (i + 1)))
+  }
+  throw new Error(`INMET: ${last}`)
+}
+
 export async function collectAlerts() {
-  const r = await fetch(API, { headers: { 'user-agent': UA, accept: 'application/json' }, signal: AbortSignal.timeout(40000) })
-  if (!r.ok) throw new Error(`INMET HTTP ${r.status}`)
-  const j = await r.json()
+  const j = await fetchAvisos()
   const active = pick(j.hoje, 'em vigor')
   const upcoming = pick(j.futuro, 'previsto')
   return {
