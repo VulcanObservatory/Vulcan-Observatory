@@ -5,10 +5,10 @@
  "ibge": 3110301,
  "lat": -21.9167,
  "lon": -46.3833,
- "generated_at": "2026-12-08T20:39:27.092Z",
+ "generated_at": "2026-12-27T13:16:57.421Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "title": "Caldas",
    "description": "município brasileiro do estado de Minas Gerais",
    "extract": "Caldas é um município brasileiro do interior do estado de Minas Gerais, localizado na Região Geográfica Imediata de Poços de Caldas, no Sul de Minas. De acordo com o censo realizado pelo Instituto Brasileiro de Geografia e Estatística (IBGE) em 2022, sua população é de 14 217 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "qid": "-1",
    "url": "https://www.wikidata.org/wiki/-1",
    "population": null,
@@ -36,7 +36,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "Pocinhos do Rio Verde - MG - panoramio.jpg",
@@ -223,13 +223,13 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-21.9167,-46.3833"
   },
   "inat": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "place_id": 21758,
    "place": "Caldas, MG, BR",
    "url": "https://www.inaturalist.org/observations?place_id=21758&quality_grade=research",
    "species_url": "https://www.inaturalist.org/observations?place_id=21758&quality_grade=research&view=species",
    "species_total": 93,
-   "observations_total": 113,
+   "observations_total": 114,
    "by_group": {
     "Aves": 18,
     "Mammalia": 8,
@@ -277,6 +277,15 @@
      "url": "https://www.inaturalist.org/taxa/14",
      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/467050157/square.jpg",
      "photo_credit": "(c) Mauricio Silvera, some rights reserved (CC BY-NC), uploaded by Mauricio Silvera",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Caracara plancus",
+     "common": "Carcará",
+     "count": 2,
+     "url": "https://www.inaturalist.org/taxa/4715",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/229340308/square.jpg",
+     "photo_credit": "(c) jachatata, some rights reserved (CC BY-NC), uploaded by jachatata",
      "photo_license": "cc-by-nc"
     },
     {
@@ -341,29 +350,41 @@
      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/69166143/square.jpg",
      "photo_credit": "(c) Reuber Brandão, some rights reserved (CC BY-NC), uploaded by Reuber Brandão",
      "photo_license": "cc-by-nc"
-    },
-    {
-     "name": "Mesembrinibis cayennensis",
-     "common": "Coró-coró",
-     "count": 1,
-     "url": "https://www.inaturalist.org/taxa/3770",
-     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/739170999/square.jpg",
-     "photo_credit": "(c) Matt Blue, some rights reserved (CC BY-NC), uploaded by Matt Blue",
-     "photo_license": "cc-by-nc"
     }
    ],
    "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
   },
   "camara": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "name": "Câmara Municipal de Caldas",
    "site": "https://camaracaldas.mg.gov.br/",
-   "items": [],
-   "method": "link",
-   "what": "sem coleta automática: o site da Câmara não oferece feed nem API aberta"
+   "items": [
+    {
+     "title": "Vereadores de Caldas participam de encontro com o governador Romeu Zema",
+     "date": "2026-03-18",
+     "url": "https://camaracaldas.mg.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ&id=199"
+    },
+    {
+     "title": "Câmara Municipal recebe formatura do curso Saúde com a Gente.",
+     "date": "2026-03-13",
+     "url": "https://camaracaldas.mg.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ&id=213"
+    },
+    {
+     "title": "Concurso da Viticultura de Caldas reforça articulação institucional e...",
+     "date": "2026-01-31",
+     "url": "https://camaracaldas.mg.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ&id=212"
+    },
+    {
+     "title": "Formatura da Escola Estadual Vicente Landi Júnior na Câmara Municipal",
+     "date": "2025-12-22",
+     "url": "https://camaracaldas.mg.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ&id=210"
+    }
+   ],
+   "method": "list",
+   "what": "notícias do site da Câmara (leitura da página de notícias, sem feed disponível)"
   },
   "culture": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "counts": {
     "agente_cultural": 4
    },
@@ -422,94 +443,33 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9703"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Sem Fundo Municipal de Cultura"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com Fundo Municipal de Saúde"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9706"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9702"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Sim"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com previsão de tombamento de patrimônio material"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com previsão de tombamento de patrimônio imaterial"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9705"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "links": [
     {
      "status": "news: 33 projetos contemplados, termos assinados",
@@ -524,7 +484,7 @@
    "checked": "2026-12-05"
   },
   "osm": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "areas": [],
    "rivers": [
     {
@@ -554,7 +514,7 @@
    "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
   },
   "wikisections": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "História",
@@ -625,10 +585,11 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
+   "stale": true
   },
   "heritage": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "Descubra Caldas: pontos de visita do município",
@@ -641,7 +602,7 @@
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
   "geopark": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "intro_pt": "O artigo trata de um geossítio descrito com o nome Pedra Branca, e cita uma tese sobre a Pedra Branca em Caldas (MG).",
    "intro_en": "The paper covers a geosite named Pedra Branca and cites a thesis on Pedra Branca in Caldas (MG).",
    "facts": [
@@ -759,10 +720,156 @@
    "source": "OpenStreetMap",
    "license": "ODbL",
    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
+   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos.",
+   "stale": true
+  },
+  "falls": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "name": "Cachoeira Antônio Monteiro",
+     "category": "Cachoeira",
+     "url": "https://www.google.com/maps/search/?api=1&query=Cachoeira+Ant%C3%B4nio+Monteiro&query_place_id=ChIJgZUN7wuTyZQRaip0m3DUDRQ",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.948038,
+     "lon": -46.415969999999994,
+     "place_id": "ChIJgZUN7wuTyZQRaip0m3DUDRQ"
+    },
+    {
+     "name": "Cachoeira Baciao",
+     "category": "Cachoeira",
+     "url": "https://www.google.com/maps/search/?api=1&query=Cachoeira+Baciao&query_place_id=ChIJD1PWAUmTyZQRcI7bzTosFBo",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.923354999999997,
+     "lon": -46.4226649,
+     "place_id": "ChIJD1PWAUmTyZQRcI7bzTosFBo"
+    },
+    {
+     "name": "Cachoeira dos Duendes",
+     "category": "Cachoeira",
+     "url": "https://www.google.com/maps/search/?api=1&query=Cachoeira+Dos+Duendes+-+Caldas+MG&query_place_id=ChIJm-z8zCaSyZQRCSSVuK6Cv98",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.9771468,
+     "lon": -46.3865857,
+     "place_id": "ChIJm-z8zCaSyZQRCSSVuK6Cv98"
+    },
+    {
+     "name": "Cachoeira dos Peregrinos",
+     "category": "Cachoeira",
+     "url": "https://www.google.com/maps/search/?api=1&query=Cachoeira+dos+Peregrinos&query_place_id=ChIJgW4-cgDzyZQRE87bB46sEVI",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.8427474,
+     "lon": -46.341288299999995,
+     "place_id": "ChIJgW4-cgDzyZQRE87bB46sEVI"
+    },
+    {
+     "name": "Cachoeira proibida",
+     "category": "Cachoeira",
+     "url": "https://www.google.com/maps/search/?api=1&query=cachoeira+proibida&query_place_id=ChIJuZyLFQCTyZQRlvj_lyK52wQ",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.9518251,
+     "lon": -46.4129777,
+     "place_id": "ChIJuZyLFQCTyZQRlvj_lyK52wQ"
+    }
+   ],
+   "source": "OpenStreetMap (ODbL), Google Maps e lugares aprovados no mapa do Vulcan",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
+  },
+  "gmapsplaces": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "name": "Aldeia Ibiramã Kiriri",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Aldeia+Ibiram%C3%A3+Kiriri%2C+Caldas+-+MG&query_place_id=ChIJPR1n3JvtyZQRB4iKipWic7s",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.8924818,
+     "lon": -46.409816199999995,
+     "place_id": "ChIJPR1n3JvtyZQRB4iKipWic7s"
+    },
+    {
+     "name": "Casa da Cultura de Caldas",
+     "category": "Espaço cultural",
+     "url": "https://www.google.com/maps/search/?api=1&query=Casa+da+Cultura+de+Caldas&query_place_id=ChIJLe_u_tySyZQRlBMbp-ngZ_c",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.9231719,
+     "lon": -46.3890032,
+     "place_id": "ChIJLe_u_tySyZQRlBMbp-ngZ_c"
+    },
+    {
+     "name": "Morro do Galo",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Morro+do+Galo&query_place_id=ChIJ23dCAACTyZQRzaxM65l4_QU",
+     "source": "Google Maps",
+     "collected_at": "2026-12-15",
+     "lat": -21.9349515,
+     "lon": -46.4228324,
+     "place_id": "ChIJ23dCAACTyZQRzaxM65l4_QU"
+    },
+    {
+     "name": "Pedra coração",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Pedra+cora%C3%A7%C3%A3o+Caldas+-+MG&query_place_id=ChIJM1YGW7mTyZQRzUusVguDsqo",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.9324859,
+     "lon": -46.3940268,
+     "place_id": "ChIJM1YGW7mTyZQRzUusVguDsqo"
+    },
+    {
+     "name": "Pedra do Frade",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Pedra+do+Frade&query_place_id=ChIJFUGiOO6TyZQRJ5ctRpdammI",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.9461019,
+     "lon": -46.3750438,
+     "place_id": "ChIJFUGiOO6TyZQRJ5ctRpdammI"
+    },
+    {
+     "name": "Pórtico de Caldas",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=P%C3%B3rtico+de+Caldas-MG&query_place_id=ChIJ32lT-5CTyZQRt5UP7NVdOmQ",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.9131416,
+     "lon": -46.3816481,
+     "place_id": "ChIJ32lT-5CTyZQRt5UP7NVdOmQ"
+    },
+    {
+     "name": "Rampa do PAZ - Rampa de Vôo Livre",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Rampa+do+PAZ+-+Rampa+de+V%C3%B4o+Livre&query_place_id=ChIJEdvXxkaTyZQRO_33zvu5Mrk",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.9323108,
+     "lon": -46.3948441,
+     "place_id": "ChIJEdvXxkaTyZQRO_33zvu5Mrk"
+    },
+    {
+     "name": "Reserva Biológica da Pedra Branca",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=RESERVA+BIOL%C3%93GICA+DA+PEDRA+BRANCA&query_place_id=ChIJeW-0mveRyZQR1gZM3AdRUCo",
+     "source": "Google Maps",
+     "collected_at": "2026-12-08",
+     "lat": -21.9775129,
+     "lon": -46.3726784,
+     "place_id": "ChIJeW-0mveRyZQR1gZM3AdRUCo"
+    }
+   ],
+   "source": "Google Maps",
+   "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   },
   "visit": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "kind": "guia",
@@ -830,21 +937,64 @@
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
    "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
    "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576
+   "total_in_cnuc": 3576,
+   "stale": true
   },
   "news": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
-     "title": "Unidade da INB em Caldas (MG) recebe Ibama e ANSN em nova vistoria",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc1BFYkE1WGs4dlJIZXRoQWpVRmJGdVE3ZDcwMzY2cm90NWd3YUFiOVVtbkw4VWc4bnl0QTBDeWJkTl9lNzJLUDVJMENRV1pWcm5WVnpyMVBCR3BCQ1VQVHVEWjh0YnI5cEEzM1BpeDFnMmM4SlZJdUFlUlE4U3RmeTBiYlQ4THpHYjF5elZlX2JQVi01UmtOYllHWjlNUDVLNnM3TjM1a2tfbmlJSllZV2dQM3p0UQ?oc=5",
+     "title": "Previsão do tempo hoje para Caldas (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOOFdXSG04b2pnajFGQjlJazFrUkJzVkRodzd6RXBuRDdoWDZfdXZKQXZUbjFIaUxSbWRyM2s2a0FXTWszYlJnTjlxUDd6N0FUOTRDRFRiQ2x5anJaM3VaZUxtUXo2NFNqemdENjVmYW5zY09oa3Z4NUJtZjFNeEIwQXVoTFVFbG9aeWpROHZ2b0pBam9mWFltSGhDWHRXMDhWZG9qMXdrRWFrdVdkeUdIWFFYelAxbjRUTldhNUNFXzJnUktfUlZzZUV1VWRTSVBLaUlSNDlPaGp3TWpoNUo3elNqc3lLcnNBdWZ6Rzl0MjFYUHJieEdaRW1HV0Z4TDVOdW85cWR1N3Y5OGdWVjYwR1pjeGdFRFZLRzF3aUNB0gGsAkFVX3lxTE1NV3hwV3pTbDRzUTBwcHgyZTVEUzBvbUEtWmFRRm5uNVhSZTM5QmdBODlzbG1yS19VWVRHeHU2eFpfR2FHdEZCcGVSSldGa0NlRUxfb0Fpdkt2SE03SllzcUhzNnhBcHNXUUd6UDZzbERZNUxwS3JvWkFQU0tuMkt0dnpqbTFuTk8xRkFrNWYzTFdScU5wWFZyczJTSnVGcnNxcEN1VHN6NjgtQThZNTJHVTJGdllCWTdxMm1PaEU1clRleVowVGlGZjNROUtNYnJCMzR6TFo5OElKRE9aTWY5VlRRdjUteU14QTREZEdMYTYzS2RyaHZwNGVGY1RkVDRNMzhJcWQzZmNHM3JVVFhkUzFuV2lYdUVpNjBTWGVabmxBWWVUa2ZRU21kTQ?oc=5",
+     "source": "G1",
+     "date": "2026-12-24",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Engenheiro Caldas (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNbzNick9wRkxUdmdTQXB6X1dtNkQxZEdpaVJVWmstZDZzSjBZTURSRktqX2NtYXVzbHVRa1VVWERidEdJaGhZVVpMZkk1bVJqdnFHelJXbV9xYTNzNXhlQUtMM1RLczd3a25kY0JnUzM0clV2OFdnQlgwTGJTNXZnZ21td0p5eDF3TTVwX2tZMUNSNnFBX21mMTZkSGZMMDVLSGhybENKTkFZQjJQNnNackI4dE1wLWZRUC1MLWR5NlZRMVJiVlpzc3RjMnRXQW9tdFpSQ0FuY1dXU1dydkZIY3NsS3gzZHdpM0ZJV3VFQTlKTzRXZUIxd2dJU1lSTjk5RkQ2Qm9iYkZBbXljeEF4Vm84RnNmeUdxcFV0R1ZqX3pvNzV5cXZmNkw3WTc1dGow0gG_AkFVX3lxTE1OME1GNERWd3Jzay12QU5FZXpQbkJOdGpoSkx2eEJkQnVBMW42V0dXN0wteFZvTDdXaFdLbFRjbVZvRVZPbndNUE03OUlSVFdsX2p0MXBMd0FRS1BtT3RKZzBQZkNEeERyS1BZaFJFUTJJdHlkbjZOcDJoY2o2b1lfeTBWb1k3T3JFbmZ3YVB3QjFCV0JheDFXaHpJaWJiaUFEUl9rZHE1OEpWamRERk13SWVmRlFpLW9kMGFFbmVPODl5VkgxRUsyaGl6cGFlcVphSnRnMU03NXBFbTVhcUsyYzY4b1BxOG9nTXJ0WFZnak5NUDNqNmpsNTlidVI4Rm5SLVZ0UU5yQW5EQ211TE80LWRGalliYktFUGExSFpUSVB0TjRFaldMeDhxcXlxc2hjTUVBRDhDSXZTQ1RaYUk?oc=5",
+     "source": "G1",
+     "date": "2026-12-19",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Caldas (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb2UydFJDQ3JmNEtQVDZiZFNrWWMwS3hIOGl0LUxnYnlKZVFVQjNKMlZtVHctWE1CV1RXTFNzc3ZMak1hdjZ3cXV0NG5sMm9UTWdHR2JqWlNzRGZPRzNGeVlZdnNOaUtwTE90eDA3SFdmV3QzeGZLQjUtckZPb0kwdXJDdFAwNldRS2tBVE9ERWRsNU1UOXh4cGJjWG5zYnZwU3BRME9xUHVoUEh5TmJFNy01M0NyREc2UFVIXzJmajQ4Q2d5LWVGdmlKX2Z6bjUyckdRWlF0MGwyVHh0QzVKT0ZFUmpyYmI5UTZERGZEYWNIaVd1dkFjY1hFZ3lya1lubm5TZHJKb3DSAZcCQVVfeXFMT3JfaENmVXQ1VjVtdHFNMUdjVTAxazZqM0RDaHhmUHdueE05QnhZQXFFVHJ5eGxnYzVUR3hLZ1lGMjZESzhMQlpzQ3ZoTV9aTjhmNk5hcW5nMVZKMm1PcmIzQXQtYmpmMmQ5N1c0NkU0RnZvQlR6emdYbk40dmwyYUpPMHl6ZG5iRWxqQ0pwRkVvNWY0NG1CM2JGNGpxdHJYODUyZlRvdWxtOGFYaHRLN0tUTzNWRlpVbzZ1akJCb2pWaXNzb1BzYk5nV0ZKLWk2WkRSNGhXT0lybFRQSlR1aWdfdm9GNm5zeUkzVW1haU9nT2t2dl9tdzB3cXJ4eEp5WlhOMjBleU1va1pucFdtTkJSNUg4a25N?oc=5",
+     "source": "G1",
+     "date": "2026-12-19",
+     "collected": false
+    },
+    {
+     "title": "Meteoric obtém liminar para retomar análise de licença ambiental de projeto de terras raras em Minas",
+     "url": "https://diariodocomercio.com.br/legislacao/tjmg-libera-licenca-projeto-terras-raras-mg/",
+     "source": "Diário do Comércio",
+     "date": "2026-12-18",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Engenheiro Caldas (MG): Chuva forte de manhã; aberturas de sol à tarde e pancadas de chuva que vão até a noite",
+     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOSHN2ZFp2SjN4WEpoZGVCMmEtVERUUHd0RW4xTkNiQ3BOUzl5b25fR1R0Q1BIMkwtMDF6MXREeHZQVFNpMVVVUlV2VkhaRTRjaFZmXzE5VE5ZM01kNmZfUjFqYmptbU1rYnpuSmhHOFVDUGxpbXEycV81WUs0TnNlQVhTNnVaSy1jWTM0a0t4cE5TZ3ZvS0F2eFY1Z21tOC1mZlZ5WlZkR3k3TEM5SllyUEVjOVZyUnY2ME5RYWpQcXBVWXgxeHJYRnBiaVFCX3dZaHlqa1E2V3h1Sk1rYjktckZpQTQ3WVZMNXFRREhvSlBsR2NqXzlyeEJLX25aYnd3R2FTS2xrS0JhU2hTT1d3dHUweGVSbGJKQ05IZ2FfZjNPVjc5V2kxTlJEU1BkSEk5clVvNdIBwwJBVV95cUxOZjVMUEI3Q1FTWVBzU2c0V2JqTmlnbUFfa2c2NTd0dEI2RlJnLURCTWhELUhoMDFzMzV2bmVjTjhJSjNtd0h2NUxkTWZUbEQwRkZaYjRxdGZuc0g4MEg3dzJTRy05LXh0VGxtcjVVUnZaZTBId282aE9TTjk1TE5ncmc4RFJHVWJON3J1Z25tb2R2dEVjOEo4d2NKQV80VEc1MlU0R2RzMUphc2l5TjJPZmRKNEJpZlFUUGxxRU5YeHVVVjlXVUtjSk5VZUZZR1U0NjhsLWJxejU1dVFUck9zUVhzTHNBaGNfQ3BjLVhUalVXUHV1SXdHT2RGVTBMVmd3NEktaFJwell4WWtEai1aaXJMSS0tQVhPVU9zakdSbXVrUndvTEQzZGJsVkZ5WHFjOFdjQ0hobGtvTTRGM2hXaWc4cw?oc=5",
+     "source": "G1",
+     "date": "2026-12-18",
+     "collected": false
+    },
+    {
+     "title": "INB retira mais de 5 mil m³ de sedimentos da Barragem D4, em Caldas (MG)",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMkZRbXZmZ2dYR2FySXJiRGR6UU04Y0lPNUk5MENzOG9oSDR0RmFsQkdYZ2xPZENIUnA1aC1vYk1iTmVZaEstUnBNR3NKVVg5RzdWWmdnekR3Vk5WUE5DOEw1bmRvc2ljdGVjWktfRERSSnIwdUFxVXVMMjl1RlNPdndHd0ZycXBUY2drdVBDWmN3VUdKdWl0U1kyNTZtMWVsdk0xU0d3SS1TTjd2cEZoc0k3RG53bkV2TWRPc09tUk9GVWVP?oc=5",
      "source": "INB",
-     "date": "2026-12-04",
+     "date": "2026-12-15",
+     "collected": false
+    },
+    {
+     "title": "Órgãos federais fazem inspeção das atividades de descomissionamento da INB em Caldas",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0ZYaDVNX1FfSEFWM1FLMXhGSFRlWEI0dHJzUTg2N3JWRkVXMlZ3UG1fNWZZMkF0Xy1ZNzlwdW5OcDh6R2VRbFl5MExEWDhjanMxZmdyaUVuME9pUGJwRXo2RkV3OUZMc2draU80TmcwU3ltcDlHZmQ5NnNaY2JKUGp0YzdfcDN5ZlZDQllKaHJ3QTRidVBvWEVCLTJSSXdtdE9IWlo1aHBDV29vNG84SUFFYUV2ekNuZV9DS2FyYzl4UVdnLXFxXzc4Um5HN2M2UWIzVkE2OEk?oc=5",
+     "source": "Portal da Cidade - Andradas / MG",
+     "date": "2026-12-10",
      "collected": false
     },
     {
      "title": "INB encerra a 6ª Campanha de Doação de Sangue na Unidade em Descomissionamento de Caldas (MG)",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ21kaG5EdDNqODdQeE43SVR6MzZ0S09ILVk4NUkzNDBVZkREMy0xSC1rQWJ4dFpNVFlLZHRCcFo0LTBzRm9ZRWJTUVZHWHgySEY3YmVBWnNUTWdiOVFZcGpydVhZdFhRTUk1TUxPSDhzWlJFQlo4WjVTNjJPeFVBVlBuSEZ2NnZPNFRpME0tNHpXbGZpN0NsYXh2aThqbk8yYi0yZ1lXUkQ2S2thejh2ekR2bzFWUzd1cFpFRlJUQmRUM1J2SjJocURHcjJBVGZyR3MydQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOejMwS3ZWc3lQOC1rM25iV0RzV2g4cW52cUNpb0lDUDY0OVAxWEk4SnpkRkY3TDJkZ1lTbHkyTUFmQmhLa2FMTHlNWnN1dm1BdW5iOGdJNnNQMGh3bW50cWwzNHlvWThmQlJQUHhNNmwtZl9WaHRkZzdjUHlGUm0yZHZiWllYOWc4OXVCQlJ1R0hNSmx6RnVkZnMxeHNHeDZKTmpscjRfZnBlSnJVOGtXeWloS3Z2QXc1Y0pVZmpyX0stLUpkSE9ZMWstOHI?oc=5",
      "source": "INB",
      "date": "2026-12-02",
      "collected": false
@@ -864,20 +1014,6 @@
      "collected": false
     },
     {
-     "title": "Chuva De Aproximadamente 110 MM Causa Alagamento Em Poço De Caldas – MG.",
-     "url": "https://soumaispop.com.br/2026/11/29/chuva-de-aproximadamente-110-mm-causa-alagamento-em-poco-de-caldas-mg/",
-     "source": "soumaispop.com.br",
-     "date": "2026-11-29",
-     "collected": false
-    },
-    {
-     "title": "Caldas, no Sul de Minas, busca evitar erros do passado com a chegada das terras-raras",
-     "url": "https://diariodocomercio.com.br/economia/caldas-sul-minas-terras-raras/",
-     "source": "Diário do Comércio",
-     "date": "2026-11-26",
-     "collected": false
-    },
-    {
      "title": "CALDAS ATUALIZA O INVENTÁRIO DO PATRIMÔNIO CULTURAL E AMPLIA O REGISTRO DE SUA HISTÓRIA E IDENTIDADE",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbDE0MTJScDFKczhkcWJjeV94T2hrMEs0UXZuRlliMFFQRHFPbWthVHZFcktnNExQUU5uY0dhaURkNVFvNGhjaUM4YXFITDZxWTU5VWdRQ3VoSzBGQW5SazJWelVtWlVkb3RGOWNjZ1NBU1lDMncyZnA4YzRsRFRmUEk0Z2I5aFJWUUMtb1RGU0REVTd5dFNydWt6dmlnT283ZW1zNzc5TjVreVQ5Q3pHT0loX1dzRXcwOF9vb3dNUWw3MWtI?oc=5",
      "source": "Prefeitura de Caldas",
@@ -889,13 +1025,6 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb04zTnYxbWJubDQ0aE9nUENEZXVwYUFWSWd0NmZWUUtHSEROMHo0aURKM092Tkd0cEFoYUZJSGlEdlktUFhGQU5tRTRpRlJoMHZZbWZ3T1BlVzVFNE1SZWVwWE5FVE56bktfcXB0UE5qXzFkaHhuVVRMUlB0TWFSdktDSmF2QVFxblo3NVkwTVhOd1N2aUdPX1lfVzIxZ21VUjV5NGN2My1HYW9KY1N4bXpxRmFCdw?oc=5",
      "source": "Prefeitura de Caldas",
      "date": "2026-11-07",
-     "collected": false
-    },
-    {
-     "title": "Visita à unidade de Caldas encerra mais um ciclo do Projeto INB na Escola",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLU1lZUJMb1ZWZjZpZzJKQ2txOG50R0gyMnZkaU56NWhfeTR1ZjNBdEM2SS1kUXAyc2cwdVAzRnFEVWVjY0ttVDJXNEhlY1VNZmtXT21veEYxRHRFcmJjeHk4TjVNT3Q0SUt5aGtOU1NLUGZyQnFfZHROMGpJMy1zb09mbmR0NGFIUUhvcEl0WndIUUI3ckktdVY2ZWgwN2o2WXlzNmhCa3QwbTBnUzk5M0dfaDh1emFHYWJVQWZDekk1Zw?oc=5",
-     "source": "INB",
-     "date": "2026-10-27",
      "collected": false
     },
     {
@@ -955,6 +1084,20 @@
      "collected": false
     },
     {
+     "title": "São Pedro de Caldas promove 4º Seminário de Formação de Pais “Quem Ama, Educa”.",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbGNITGxzTjJPcmFyMDB0QXF0WmxsSzFLdHIwOHROa3RETGZ4VWphR1JJMlRqaHJrRGlHenRXSlZrenBZYWQzM3loZmJzUHRrX2dFTVNGc2l0VUtzVFRLY1c5aGpuNnZ1UUZVX0lISVNoQk05a1J3dFpGMFRSeGdVRjY0Mmpwamo3SWozajd2TTgxeEdxUHlidUFmajZDU3BocUtJ?oc=5",
+     "source": "Prefeitura de Caldas",
+     "date": "2026-08-18",
+     "collected": false
+    },
+    {
+     "title": "Ibama aponta riscos ambientais cumulativos envolvendo mineração de terras raras e descomissionamento da antiga mina de urânio em Caldas",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORDV4dHp0SUROaHp6dmJtVmFycHVlOWwwMXJlSFBPZTBGdmVYd1BQZ0hybVlCNGR0WHpPR2h0U3ItMkFZTUlCMHo2UnZVT1pYdHA3bjdhcjJyZ3d6Q2ZkUmdUYkNWNjhtSHNuM3NsZ2U1ZVd6RW5KUlEyOWR5SDRTdWpJcERGeUVwaDFXd3VCQ0dDZjQwMmt6cUJmSEJ4NTJ2bTlpSHdfQnV2SGIwX2wzSGg5OWR5YnR6R0RJOW5yaVhLaXRFRkU0LTZFZ0RoUm9mdWpDUDlVR2xYN3czdEY3TjhhdG5ZMGRqbzlYTjd5Ry1rcW83?oc=5",
+     "source": "SulMinasTV",
+     "date": "2026-08-11",
+     "collected": false
+    },
+    {
      "title": "O passivo do urânio em Caldas (MG): resíduos radioativos, águas contaminadas e os riscos de uma nova fronteira minerária",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRmFKRzR0bWF1SnRhMlJzdWI4RGs4bkh1YlpQSXJDeEdkWXplMVdPTlJKd0Zpa3hOdWJBNEI4TlNZb3hHVVBXR054Q0pkYWFlQjZfMk9EODhnajdhM0t6aE5IMDV4MURQZHNCc1I3Nzh2bHhBZklDMXpfODRGUklHaG5jWlJWQ0l0X2l6OGZWYXJLWlV2WF84T2Nfd2RDRTRfRC1DNkplSko2em54S1MtV3Bjdko2LXB5YXU4d09SLUJJQXJOa2paQ3Y1Q1VOOFFKVnlTNjNmNGFDZGJlVmFEVmZ5LWhvZFBZVkpIeQ?oc=5",
      "source": "Blog do Pedlowski",
@@ -976,10 +1119,10 @@
      "collected": false
     },
     {
-     "title": "Caldas está habilitada no ICMS do turismo, ano base 2025.",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXeF9fYk1ob3ZHMWx2WjF0MXFtVzRrVmoyYTVrajdpX3p6b0JwUjZhWFpfVHQ2bVRDSTc5T2pRcDAwQlpjamxkeUZ1N2ZSM1RZdzlSR3Q0bWVyUEhxei1nM0VPTGt0UXJ0dVViNkZlNVBaYmVLZWF2MGtB?oc=5",
+     "title": "Pesquisadores visitam produtores de Caldas para fortalecer Indicação de Procedência dos vinhos da região",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQnlDcDhIdDdrX2pzcXhyUTJ6eDJxVTVQaEZFN3JTUU1xakRZVk9hUkMtdnYwTmJfTlV5Z01BOU5Rd3ZCX0VfYU9aZnY0WmpXSmVYMjJxMnVEb3hJTDlrQ0FlN3lhSnBsUnJWcnA0X01hSWJGazNZcW5HOEUxU2lvY2xEYlY3UEZYSEFPempoZDFua2F5RGlyRnk4Z2tDd3Z0R194QXU2aFRrNVVqM1dHSy1oRXBLOE95cFFlazhPWmNVNVlONXlBNEt3?oc=5",
      "source": "Prefeitura de Caldas",
-     "date": "2026-06-17",
+     "date": "2026-06-19",
      "collected": false
     },
     {
@@ -994,6 +1137,13 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sNExlMERfZGRvVHpUem9LY1dHT1Bvc3ppazZHVzVEWjhNbWVXUExLTGdGV1g2UnhERFZwY0NWQks2QnZZTWt5NWcwS0RNcVo2V2VQT053SjFhR2hwaGdrVHdkcjNhN29wa0tJ?oc=5",
      "source": "Prefeitura de Caldas",
      "date": "2026-05-27",
+     "collected": false
+    },
+    {
+     "title": "Conselho Municipal de Turismo de Caldas (COMTUR), biênio 2026-2028",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUUNCRTRqVnVQOGVBV1NLS1pkWWpkaWpNN2hITFJjd21hZWZsVHdMNlY3QzZ6bS14SkNLSVdobDQzSTkxemFsMTBuMjY3SFo0UV9wRWJ0eXBtU1Q0Wm1qSTlIVDNxSnVXelN2elZLbXhGMzY5ckFCUEtkUTFzd0NKUG5xd1lMVXpsbWhIWWhiYVY3NDg?oc=5",
+     "source": "Prefeitura de Caldas",
+     "date": "2026-05-12",
      "collected": false
     },
     {
@@ -1065,150 +1215,8 @@
      "source": "Jornal do Brasil",
      "date": "2025-11-27",
      "collected": false
-    },
-    {
-     "title": "Estudo revela impactos da mineração de urânio em Caldas (MG)",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOckxUTGhUMzRnZTdDUXE4Y25uSkpVRDFTazFMal9WdDVPcVItd3B5am5CaHVUVFgxY2ZrTmROdkNjaG8xWlRyb3g2d3RYUzhodHNyLTBBZ0FTb25mOEh6UkNnLU85NFBXTEZ3Uy1FanZNS1FjVW9NU0ZoT0FvZHhVTV95WHlfWmlKN2NrTndKRkpRVU4yQ2xiaG9NRnBFY2dwXzZUQ2VuSkEyblJvS25jU2l6QnhMcE1UNE56S2lSbzRVelljQ19SNHpwa0locGtDUmZla2FWaWVUeks0TFAtb05ONHNkeU5FVnAzMg?oc=5",
-     "source": "Jornal UNIFAL-MG",
-     "date": "2025-11-13",
-     "collected": false
     }
    ]
-  },
-  "falls": {
-   "fetched_at": "2026-12-09T00:46:50.255Z",
-   "items": [
-    {
-     "name": "Cachoeira Antônio Monteiro",
-     "category": "Cachoeira",
-     "url": "https://www.google.com/maps/search/?api=1&query=Cachoeira+Ant%C3%B4nio+Monteiro&query_place_id=ChIJgZUN7wuTyZQRaip0m3DUDRQ",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.948038,
-     "lon": -46.415969999999994,
-     "place_id": "ChIJgZUN7wuTyZQRaip0m3DUDRQ"
-    },
-    {
-     "name": "Cachoeira Baciao",
-     "category": "Cachoeira",
-     "url": "https://www.google.com/maps/search/?api=1&query=Cachoeira+Baciao&query_place_id=ChIJD1PWAUmTyZQRcI7bzTosFBo",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.923354999999997,
-     "lon": -46.4226649,
-     "place_id": "ChIJD1PWAUmTyZQRcI7bzTosFBo"
-    },
-    {
-     "name": "Cachoeira dos Duendes",
-     "category": "Cachoeira",
-     "url": "https://www.google.com/maps/search/?api=1&query=Cachoeira+Dos+Duendes+-+Caldas+MG&query_place_id=ChIJm-z8zCaSyZQRCSSVuK6Cv98",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.9771468,
-     "lon": -46.3865857,
-     "place_id": "ChIJm-z8zCaSyZQRCSSVuK6Cv98"
-    },
-    {
-     "name": "Cachoeira dos Peregrinos",
-     "category": "Cachoeira",
-     "url": "https://www.google.com/maps/search/?api=1&query=Cachoeira+dos+Peregrinos&query_place_id=ChIJgW4-cgDzyZQRE87bB46sEVI",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.8427474,
-     "lon": -46.341288299999995,
-     "place_id": "ChIJgW4-cgDzyZQRE87bB46sEVI"
-    },
-    {
-     "name": "Cachoeira proibida",
-     "category": "Cachoeira",
-     "url": "https://www.google.com/maps/search/?api=1&query=cachoeira+proibida&query_place_id=ChIJuZyLFQCTyZQRlvj_lyK52wQ",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.9518251,
-     "lon": -46.4129777,
-     "place_id": "ChIJuZyLFQCTyZQRlvj_lyK52wQ"
-    }
-   ],
-   "source": "OpenStreetMap (ODbL), Google Maps e lugares aprovados no mapa do Vulcan",
-   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
-  },
-  "gmapsplaces": {
-   "fetched_at": "2026-12-09T10:51:02.048Z",
-   "items": [
-    {
-     "name": "Aldeia Ibiramã Kiriri",
-     "category": "Ponto turístico",
-     "url": "https://www.google.com/maps/search/?api=1&query=Aldeia+Ibiram%C3%A3+Kiriri%2C+Caldas+-+MG&query_place_id=ChIJPR1n3JvtyZQRB4iKipWic7s",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.8924818,
-     "lon": -46.409816199999995,
-     "place_id": "ChIJPR1n3JvtyZQRB4iKipWic7s"
-    },
-    {
-     "name": "Casa da Cultura de Caldas",
-     "category": "Espaço cultural",
-     "url": "https://www.google.com/maps/search/?api=1&query=Casa+da+Cultura+de+Caldas&query_place_id=ChIJLe_u_tySyZQRlBMbp-ngZ_c",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.9231719,
-     "lon": -46.3890032,
-     "place_id": "ChIJLe_u_tySyZQRlBMbp-ngZ_c"
-    },
-    {
-     "name": "Pedra coração",
-     "category": "Ponto turístico",
-     "url": "https://www.google.com/maps/search/?api=1&query=Pedra+cora%C3%A7%C3%A3o+Caldas+-+MG&query_place_id=ChIJM1YGW7mTyZQRzUusVguDsqo",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.9324859,
-     "lon": -46.3940268,
-     "place_id": "ChIJM1YGW7mTyZQRzUusVguDsqo"
-    },
-    {
-     "name": "Pedra do Frade",
-     "category": "Ponto turístico",
-     "url": "https://www.google.com/maps/search/?api=1&query=Pedra+do+Frade&query_place_id=ChIJFUGiOO6TyZQRJ5ctRpdammI",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.9461019,
-     "lon": -46.3750438,
-     "place_id": "ChIJFUGiOO6TyZQRJ5ctRpdammI"
-    },
-    {
-     "name": "Pórtico de Caldas",
-     "category": "Ponto turístico",
-     "url": "https://www.google.com/maps/search/?api=1&query=P%C3%B3rtico+de+Caldas-MG&query_place_id=ChIJ32lT-5CTyZQRt5UP7NVdOmQ",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.9131416,
-     "lon": -46.3816481,
-     "place_id": "ChIJ32lT-5CTyZQRt5UP7NVdOmQ"
-    },
-    {
-     "name": "Rampa do PAZ - Rampa de Vôo Livre",
-     "category": "Ponto turístico",
-     "url": "https://www.google.com/maps/search/?api=1&query=Rampa+do+PAZ+-+Rampa+de+V%C3%B4o+Livre&query_place_id=ChIJEdvXxkaTyZQRO_33zvu5Mrk",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.9323108,
-     "lon": -46.3948441,
-     "place_id": "ChIJEdvXxkaTyZQRO_33zvu5Mrk"
-    },
-    {
-     "name": "Reserva Biológica da Pedra Branca",
-     "category": "Ponto turístico",
-     "url": "https://www.google.com/maps/search/?api=1&query=RESERVA+BIOL%C3%93GICA+DA+PEDRA+BRANCA&query_place_id=ChIJeW-0mveRyZQR1gZM3AdRUCo",
-     "source": "Google Maps",
-     "collected_at": "2026-12-08",
-     "lat": -21.9775129,
-     "lon": -46.3726784,
-     "place_id": "ChIJeW-0mveRyZQR1gZM3AdRUCo"
-    }
-   ],
-   "source": "Google Maps",
-   "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
   }
  },
  "status": [
@@ -1254,7 +1262,9 @@
   },
   {
    "id": "ibge",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3110301/v/all/p/last",
+   "kept_previous": true
   },
   {
    "id": "heritage",
@@ -1271,6 +1281,16 @@
   },
   {
    "id": "osmplaces",
+   "ok": false,
+   "error": "osmplaces: overpass unavailable",
+   "kept_previous": true
+  },
+  {
+   "id": "falls",
+   "ok": true
+  },
+  {
+   "id": "gmapsplaces",
    "ok": true
   },
   {
@@ -1279,7 +1299,9 @@
   },
   {
    "id": "cnuc",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
+   "kept_previous": true
   },
   {
    "id": "news",

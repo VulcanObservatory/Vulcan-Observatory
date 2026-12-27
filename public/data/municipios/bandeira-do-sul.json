@@ -5,10 +5,10 @@
  "ibge": 3105301,
  "lat": -21.7278,
  "lon": -46.3858,
- "generated_at": "2026-12-09T13:20:27.302Z",
+ "generated_at": "2026-12-27T13:16:57.421Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "title": "Bandeira do Sul",
    "description": "município brasileiro do estado de Minas Gerais",
    "extract": "Bandeira do Sul é um município brasileiro do estado de Minas Gerais situado inteiramente dentro do bioma da Mata Atlântica. O estabelecimento e a ocupação do território estão diretamente correlacionados à expansão agrícola do Sul de Minas Gerais, confrontando ao norte com Botelhos, ao sul com Caldas, a leste com Campestre e a oeste com Poços de Caldas, a uma latitude 21º 43' 40\" sul e uma longitude 46° 23′ 9″ oeste, estando a uma altitude de 951 metros e possuindo uma área de 46,917km². Sua população estimada pelo IBGE em 2018 é de 5 713 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "qid": "Q1756203",
    "url": "https://www.wikidata.org/wiki/Q1756203",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "Bandeira do Sul - MG, Brazil - panoramio.jpg",
@@ -216,10 +216,11 @@
     }
    ],
    "method": "sapl",
-   "what": "matérias legislativas mais recentes (SAPL, API aberta da Câmara)"
+   "what": "matérias legislativas mais recentes (SAPL, API aberta da Câmara)",
+   "stale": true
   },
   "culture": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "counts": {},
    "total": 0,
    "items": [],
@@ -227,87 +228,33 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9703"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com Fundo Municipal de Cultura"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com Fundo Municipal de Saúde"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9706"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9702"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Sim"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com previsão de tombamento de patrimônio material"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9705"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "links": [],
    "snc": {
     "name": "Sistema Nacional de Cultura, adesão do município",
@@ -317,7 +264,7 @@
    "checked": "2026-12-05"
   },
   "wikisections": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "História",
@@ -388,15 +335,80 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
+   "stale": true
   },
   "heritage": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [],
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
+  "osmplaces": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "see": [],
+   "stay": [],
+   "source": "OpenStreetMap",
+   "license": "ODbL",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
+  },
+  "falls": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "name": "Cachoeira do Rio Pardo",
+     "category": "Cachoeira",
+     "url": "https://www.google.com/maps/search/?api=1&query=Cachoeira+do+Rio+Pardo&query_place_id=ChIJU-ITU0zlyZQRmkAV0RHvECs",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.7320951,
+     "lon": -46.4100081,
+     "place_id": "ChIJU-ITU0zlyZQRmkAV0RHvECs"
+    }
+   ],
+   "source": "OpenStreetMap (ODbL), Google Maps e lugares aprovados no mapa do Vulcan",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
+  },
+  "gmapsplaces": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "name": "Biblioteca Municipal \"Jaqueline de Melo Reis\"",
+     "category": "Espaço cultural",
+     "url": "https://www.google.com/maps/search/?api=1&query=Biblioteca+Municipal+%22Jaqueline+de+Melo+Reis%22&query_place_id=ChIJsS6Q_RTlyZQRaTSuIjCZvdU",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.7307703,
+     "lon": -46.38411,
+     "place_id": "ChIJsS6Q_RTlyZQRaTSuIjCZvdU"
+    },
+    {
+     "name": "Cachoira do Carmo",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Cachoira+do+Carmo&query_place_id=ChIJZ3kidQDnyZQRvh_hAvQqXuY",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.713652699999997,
+     "lon": -46.449922,
+     "place_id": "ChIJZ3kidQDnyZQRvh_hAvQqXuY"
+    },
+    {
+     "name": "Portal",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Portal+Bandeira+do+Sul&query_place_id=ChIJHYNNTADlyZQRnT9LmFjO290",
+     "source": "Google Maps",
+     "collected_at": "2026-12-21",
+     "lat": -21.7346972,
+     "lon": -46.381483499999995,
+     "place_id": "ChIJHYNNTADlyZQRnT9LmFjO290"
+    }
+   ],
+   "source": "Google Maps",
+   "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
+  },
   "visit": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "kind": "mapa",
@@ -437,11 +449,41 @@
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
    "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
    "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576
+   "total_in_cnuc": 3576,
+   "stale": true
   },
   "news": {
-   "fetched_at": "2026-12-09T13:20:27.302Z",
-   "items": []
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "title": "Previsão do tempo hoje para Bandeira do Sul (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQcUZDX2dXbldnakYzTnZ5d1lXYVNxcVdqNEdtMUJ1Z3d4b1hXUVplZ3ZzamVRYXpWME5jTFJ5c3U2VEdiV0ZVRmNoeFB0bVMzdlYxbEJQSTg0QjZNNXlpZDc3MkVrRURZLS1zMUdiQjhGczB5QTAzUk5RVDNldzIyUGtNdkJiV2U2ZXkxc2Y0aFRNTVpfaWt6ZUk3cDFPWXF0THNwa01rQmZnT1V6UC1jQmRobUdieDVvb1Z2Tjh5S05uMG0tOTUtWUdjczJlUDJyZ0lPNEYwajlab3lWdWhwV2lLX215RFpyU095T2EtTUZtMGVxcHgyblE0WDdCRGNNc3pFYi10X3ZQWVFtdzU2THhIcmrSAaMCQVVfeXFMUGhwWkNhNWpBMjc0VzBIY1FXVkVodnBOQnNTQk05YU5palVlbDRXSUxLUlRuUzd3bFFER1pGTkpLcmZrdFdWdGZpOV9qZzJCZ3l4eXFTUTJCdl90ZUZETkZGazNPdnloam9EV1d6ZkVhaWFwc2huTnB0Vm5OUHFraWVMZ3BidmJHYnp6aV9TeXl2SWR5RFZmMVlELVNGdmVLbTZQMXlFY2o4OWhQbVJSSGdIMUpmVll3ZUs3N3lVaHJ0LTNGeFlXVEprQlRGTDkza1NGWVFiWU4yeklndTNOSlpLYUcyVklhc3I4Sk9kdHBZc19qQ1ozTEttLWJCQl9NNl90WlJVV3dCTnRXeWRmR1dZYnRYU1NMcVRmalNyVzd2Z0g0?oc=5",
+     "source": "G1",
+     "date": "2026-12-19",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Bandeira do Sul (MG): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMzJxQWI4YjJ1a0o2NTA3Qnc0UlJ0MTRlclRkdHNOSm9DMWtSVG55MG1sOXBWdTQwMTN5VDVoQ1VFOFI3dUVKMmpfSkotbDNBQmRuZXI4WjJJNEl6M3NQV3ppQ1g5WEduLWh3S0FNZ2VzVnUtUm1XUmFNUFVxd0dYd05MTUxVVjlvLUtMWGxhd0ZUZ3MyalJTdEhIVUtZSzBvZVZoNTItbFZybGVhaGpGRmJ2dm05LXZBT1BLRUoxM3VqNzduM3dzSFdpQUc0dVpIbktmWWxOaVRiOTVTZ1FBbFNvUjJ3ZllZZlVvbDJ3QU5jYzRsNXZHemFZaGZfbHJEZ2VSYktjcTZWaVdPNVFGLTdSVWXSAaMCQVVfeXFMTXZlTVFVY2p1OWpwWDdSVzg2WXZUeWw5TGQwNFRvSGhLaHJqWk1qNzJKYVNEV19CQU9WQ2oya3AzMHA4aW0xQkJ1MXR4Mldib3VEWXd5YVVDX3gwODdPLTM1eDBxMGFDbVZJMHlUUE8wTHFuX2hGSWZsaVM0SUxLa3RDLXhKTVRDTWtRVjAxX3JjS1VTTWFmcFJaZDBFVE1UdV85MkxCbjMtZExFTHdpSUhpYlVOZWRfbDhkN0hMWGxzX2M4X3RxTnh3R3JZamk2WlJsZFg4UkNpQ2JfaGNNVW1vNGg3LWZUTDNnU3FoVVBZSTVzcFAtYXpTUVFUdE9uNGFQOV9uM2VNZ1l5SUhRWFZvQUF6TVhmOU43aGR4QU9FQlRB?oc=5",
+     "source": "G1",
+     "date": "2026-12-18",
+     "collected": false
+    },
+    {
+     "title": "Prefeitura > Organograma",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfaEhKZmNZSWJuWFl0bGdOV3Q0ZUNiMjktbVMzcUVKUGlYNVJHUy1LZlBNbWtYOXpnV0ZEZWUwY3lPSUZVRFgyT1J0QnpTVHBBZ0xVcnBkTFhiZlFGaDIzeGhfRHdJYlJSc3AxNFNLN0VRQUk0NVhrMVBBVQ?oc=5",
+     "source": "Prefeitura de Bandeira do Sul",
+     "date": "2026-07-12",
+     "collected": false
+    },
+    {
+     "title": "Bandeira do Sul-MG abre inscrições gratuitas hoje para a saúde e amanhã para operário e motorista; veja editais",
+     "url": "https://imprensa24h.com.br/concurso-prefeitura-bandeira-do-sul-mg-inscricoes-hoje-13h/",
+     "source": "Imprensa 24h",
+     "date": "2026-06-12",
+     "collected": false
+    }
+   ]
   }
  },
  "status": [
@@ -458,8 +500,16 @@
    "ok": true
   },
   {
+   "id": "inat",
+   "ok": false,
+   "error": "inaturalist: municipality place not found",
+   "kept_previous": false
+  },
+  {
    "id": "camara",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed https://sapl.bandeiradosul.mg.leg.br/api/materia/materialegislativa/?o=-data_apresentacao&page_size=40",
+   "kept_previous": true
   },
   {
    "id": "culture",
@@ -474,12 +524,20 @@
    "ok": true
   },
   {
+   "id": "osm",
+   "ok": false,
+   "error": "overpass: unavailable (skipped after earlier failure in this run)",
+   "kept_previous": false
+  },
+  {
    "id": "wikisections",
    "ok": true
   },
   {
    "id": "ibge",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3105301/v/all/p/last",
+   "kept_previous": true
   },
   {
    "id": "heritage",
@@ -496,9 +554,16 @@
    "skipped": true
   },
   {
+   "id": "osmplaces",
+   "ok": true
+  },
+  {
+   "id": "falls",
+   "ok": true
+  },
+  {
    "id": "gmapsplaces",
-   "ok": true,
-   "skipped": true
+   "ok": true
   },
   {
    "id": "visit",
@@ -506,7 +571,9 @@
   },
   {
    "id": "cnuc",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
+   "kept_previous": true
   },
   {
    "id": "news",

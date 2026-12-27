@@ -5,10 +5,10 @@
  "ibge": 3129905,
  "lat": -22.0514,
  "lon": -46.4586,
- "generated_at": "2026-12-08T20:39:27.092Z",
+ "generated_at": "2026-12-27T13:16:57.421Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "title": "Ibitiúra de Minas",
    "description": "município brasileiro do estado de Minas Gerais",
    "extract": "Ibitiúra de Minas é um município brasileiro do estado de Minas Gerais. Sua população em 2010, segundo o censo realizado pelo IBGE é de 3.406 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "qid": "Q642595",
    "url": "https://www.wikidata.org/wiki/Q642595",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "Ibitiúra de Minas - State of Minas Gerais, Brazil - panoramio.jpg",
@@ -226,7 +226,7 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-22.0514,-46.4586"
   },
   "inat": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "place_id": 21987,
    "place": "Ibitiúra de Minas, MG, BR",
    "url": "https://www.inaturalist.org/observations?place_id=21987&quality_grade=research",
@@ -277,7 +277,7 @@
    "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
   },
   "camara": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "name": "Câmara Municipal de Ibitiúra de Minas",
    "site": "https://camaraibitiurademinas.mg.gov.br/",
    "items": [
@@ -316,7 +316,7 @@
    "what": "notícias do site da Câmara (leitura da página inicial, data lida na própria notícia)"
   },
   "culture": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "counts": {},
    "total": 0,
    "items": [],
@@ -324,94 +324,33 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9703"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Sem Fundo Municipal de Cultura"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com Fundo Municipal de Saúde"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9706"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9702"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Sim"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com previsão de tombamento de patrimônio material"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com previsão de tombamento de patrimônio imaterial"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9705"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "links": [],
    "snc": {
     "name": "Sistema Nacional de Cultura, adesão do município",
@@ -435,7 +374,7 @@
    "stale": true
   },
   "wikisections": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "História",
@@ -488,10 +427,11 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
+   "stale": true
   },
   "heritage": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "Inventário do Patrimônio Cultural 2025 concluído: Paisagem Cultural Cafeeira (Áreas 01 e 02), Cachoeirinha (complexo de cachoeiras) e Capelinha Branca (Capelinha de Santa Cruz, Sertãozinho)",
@@ -532,120 +472,8 @@
    "source": "OpenStreetMap",
    "license": "ODbL",
    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
-  },
-  "visit": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
-   "items": [
-    {
-     "kind": "mapa",
-     "label": "Mapa e lugares no OpenStreetMap",
-     "url": "https://www.openstreetmap.org/search?query=Ibiti%C3%BAra%20de%20Minas%2C%20Minas%20Gerais%2C%20Brasil",
-     "note": "Mapa colaborativo, ODbL.",
-     "source": "OpenStreetMap",
-     "license": "ODbL"
-    },
-    {
-     "kind": "hospedagem",
-     "label": "Hospedagem no Booking.com",
-     "url": "https://www.booking.com/searchresults.pt-br.html?ss=Ibiti%C3%BAra%20de%20Minas%2C%20Minas%20Gerais%2C%20Brasil",
-     "note": "Link para a busca do site. Preços e avaliações são do site.",
-     "source": "Booking.com"
-    },
-    {
-     "kind": "hospedagem",
-     "label": "Hospedagem no Airbnb",
-     "url": "https://www.airbnb.com.br/s/Ibiti%C3%BAra%20de%20Minas--MG--Brasil/homes",
-     "note": "Link para a busca do site. Preços e avaliações são do site.",
-     "source": "Airbnb"
-    },
-    {
-     "kind": "atrações",
-     "label": "Atrações e roteiros no Tripadvisor",
-     "url": "https://www.tripadvisor.com.br/Search?q=Ibiti%C3%BAra%20de%20Minas%20MG",
-     "note": "Link para a busca do site. Avaliações são do site.",
-     "source": "Tripadvisor"
-    }
-   ],
-   "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
-  },
-  "cnuc": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
-   "items": [],
-   "extra": [],
-   "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
-   "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
-   "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576
-  },
-  "news": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
-   "items": [
-    {
-     "title": "Ibitiúra de Minas inaugura Natal Iluminado com mais de três milhões de luzes; Veja imagens",
-     "url": "https://andradas.portaldacidade.com/noticias/regiao/ibitiura-de-minas/ibitiura-de-minas-inaugura-natal-iluminado-com-mais-de-tres-milhoes-de-luzes-veja-imagens-2759",
-     "source": "Portal da Cidade - Andradas",
-     "date": "2026-12-05",
-     "collected": false
-    },
-    {
-     "title": "COZINHA CURIOSA: UMA RECEITA DE APRENDIZADO E EDUCAÇÃO FINANCEIRA",
-     "date": "2026-12-03",
-     "url": "https://ibitiurademinas.mg.gov.br/noticia/3105/cozinha-curiosa-uma-receita-de-aprendizado-e-educacao-financeira/",
-     "source": "Prefeitura Municipal de Ibitiúra de Minas"
-    },
-    {
-     "title": "NATAL ILUMINADO 2026 TRANSFORMA A PRAÇA CENTRAL DE IBITIÚRA DE MINAS EM UM CENÁRIO DE ENCANTAMENTO",
-     "date": "2026-12-03",
-     "url": "https://ibitiurademinas.mg.gov.br/noticia/3102/natal-iluminado-2026-transforma-a-praca-central-de-ibitiura-de-minas-em-um-cenario-de-encantamento/",
-     "source": "Prefeitura Municipal de Ibitiúra de Minas"
-    },
-    {
-     "title": "PREFEITURA REALIZA RECOMPOSIÇÃO DO CALÇAMENTO NA RUA CAPITÃO CORREGIO",
-     "date": "2026-12-03",
-     "url": "https://ibitiurademinas.mg.gov.br/noticia/3101/prefeitura-realiza-recomposicao-do-calcamento-na-rua-capitao-corregio/",
-     "source": "Prefeitura Municipal de Ibitiúra de Minas"
-    },
-    {
-     "title": "PREFEITURA INTENSIFICA SERVIÇOS DE CAPINA QUÍMICA NAS RUAS DE IBITIÚRA",
-     "date": "2026-12-02",
-     "url": "https://ibitiurademinas.mg.gov.br/noticia/3100/prefeitura-intensifica-servicos-de-capina-quimica-nas-ruas-de-ibitiura/",
-     "source": "Prefeitura Municipal de Ibitiúra de Minas"
-    },
-    {
-     "title": "ESTRADA DOS MESSIAS RECEBE MELHORIAS E REFORÇO NA DRENAGEM DURANTE O PERÍODO CHUVOSO",
-     "date": "2026-12-01",
-     "url": "https://ibitiurademinas.mg.gov.br/noticia/3104/estrada-dos-messias-recebe-melhorias-e-reforco-na-drenagem-durante-o-periodo-chuvoso/",
-     "source": "Prefeitura Municipal de Ibitiúra de Minas"
-    },
-    {
-     "title": "IBITIÚRA DE MINAS MANTÉM REPRESENTATIVIDADE NA DIRETORIA DA AMARP PARA 2027",
-     "date": "2026-12-01",
-     "url": "https://ibitiurademinas.mg.gov.br/noticia/3099/ibitiura-de-minas-mantem-representatividade-na-diretoria-da-amarp-para-2027/",
-     "source": "Prefeitura Municipal de Ibitiúra de Minas"
-    },
-    {
-     "title": "Prefeitura Municipal de Ibitiúra de Minas",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlVQeDdwOU02Y3BLZ2x6aG1fS2hLUUo3UTJ5M3QxNXdOMXE5TktGbUZKUzZ2T2N6ejd2SmhzWEZaS2tYY244SEZHMFNpcjRLT0Q0MmRtdDI0R0FVSVhDR3N2cU1nV19TZWRNZ2tjaVFhSlJRUlJsTTBLUWJqVjc5RkNRRXdCSnFBaHF3Y2FnYk5vV2hCZVRxaTlEcnRSak9Hb1FMNmo1ejczUDNOeGRzY2VMcjdvZGx5T3d0eA?oc=5",
-     "source": "Prefeitura Municipal de Ibitiúra de Minas",
-     "date": "2026-11-30",
-     "collected": false
-    },
-    {
-     "title": "Ibitiúra de Minas sediou neste mês, mais uma etapa do Circuito Mineiro de Cafeicultura",
-     "url": "https://www.tvandradas.com.br/2026/11/24/ibitiura-de-minas-sediou-neste-mes-mais-uma-etapa-do-circuito-mineiro-de-cafeicultura/",
-     "source": "ANTV",
-     "date": "2026-11-24",
-     "collected": false
-    },
-    {
-     "title": "Trabalho preventivo mantém estradas rurais de Ibitiúra de Minas transitáveis durante período de chuvas",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOEpEeVR6NzcyZW0zUHpZRW9fOEY4bjNmZHc2VzMzOUpscWJJR0tJRF85Tzg0NjdRWnF1eF92ZUhXWTZibU9zRTVzU2VnaFdZejBibkVTZXpWVk5KMDNMeXZZYVA3bUlwVVVOU294cEdoMGQ1NHdmdXlwTTVBWng2aTN3SXk2aTZucnJiNlVIdTNSbVg3SWNsWjBpODNKdHVTRU9mcXJwUFYtM0hpbDM0UHM0SXhRclo5bW1kQ0c4a1lfMmRiWldXamdBOVk5cEswODNwdQ?oc=5",
-     "source": "Jornal Panorama Minas",
-     "date": "2026-11-11",
-     "collected": false
-    }
-   ]
+   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos.",
+   "stale": true
   },
   "falls": {
    "fetched_at": "2026-12-09T00:53:15.280Z",
@@ -673,10 +501,11 @@
    ],
    "source": "OpenStreetMap (ODbL), Google Maps e lugares aprovados no mapa do Vulcan",
    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
-   "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
+   "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa.",
+   "stale": true
   },
   "gmapsplaces": {
-   "fetched_at": "2026-12-09T10:51:02.048Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "name": "Cachoeirinha Andorinhas",
@@ -721,6 +550,127 @@
    ],
    "source": "Google Maps",
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
+  },
+  "visit": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "kind": "mapa",
+     "label": "Mapa e lugares no OpenStreetMap",
+     "url": "https://www.openstreetmap.org/search?query=Ibiti%C3%BAra%20de%20Minas%2C%20Minas%20Gerais%2C%20Brasil",
+     "note": "Mapa colaborativo, ODbL.",
+     "source": "OpenStreetMap",
+     "license": "ODbL"
+    },
+    {
+     "kind": "hospedagem",
+     "label": "Hospedagem no Booking.com",
+     "url": "https://www.booking.com/searchresults.pt-br.html?ss=Ibiti%C3%BAra%20de%20Minas%2C%20Minas%20Gerais%2C%20Brasil",
+     "note": "Link para a busca do site. Preços e avaliações são do site.",
+     "source": "Booking.com"
+    },
+    {
+     "kind": "hospedagem",
+     "label": "Hospedagem no Airbnb",
+     "url": "https://www.airbnb.com.br/s/Ibiti%C3%BAra%20de%20Minas--MG--Brasil/homes",
+     "note": "Link para a busca do site. Preços e avaliações são do site.",
+     "source": "Airbnb"
+    },
+    {
+     "kind": "atrações",
+     "label": "Atrações e roteiros no Tripadvisor",
+     "url": "https://www.tripadvisor.com.br/Search?q=Ibiti%C3%BAra%20de%20Minas%20MG",
+     "note": "Link para a busca do site. Avaliações são do site.",
+     "source": "Tripadvisor"
+    }
+   ],
+   "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
+  },
+  "cnuc": {
+   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "items": [],
+   "extra": [],
+   "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
+   "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
+   "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
+   "total_in_cnuc": 3576,
+   "stale": true
+  },
+  "news": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "title": "Previsão do tempo hoje para Ibitiúra de Minas (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNdkxlenFJbXNIRlA3M3VEbnlMUzlzNktvWGJqdGpBaFV5OFNUX1ZyUzlGY29aX2JkalcwVE4xVFJuQTRYQnBlb05nclNBZ2xNb2JjRURBaHdibFFCbjBBWkVINktWOVFuRHZmRkdVdmdsRkJ2aE1qdVRpX3MwMXViWEJxbG1rZm9LRjl6b2czV056dkp1bWI1OFZURGgzRXlEY1BHR0NfcnNsc21HUTA5VC0zaUo3cUVYakxaTjRLYnlDOGo5dVdHWHpxVzVDeHFfWlFMcEZOTXdKUUNxWlZ1bjlISjZHUjN6U3R5b1gxUU85X1ZIbWZ2WWVwQ3B1Vi1UX3dCeko0aWV3c1YtNjBlbW1VSE84Z0hkWDFrS18xdDZTTUwxS0pZN3lSeTTSAbsCQVVfeXFMTWtPQ1pVTV9nNzh0a0hsTFRSM3Y3bzVxQkNzVDlkNEduX2d0R0JNOGpiWWk1U0ZBcGxYel81dnQ4N1JkSkhMckFPWUt0S185b05jejFMVV9RbFhaWjRlZFZ3Wk9tTVJEdG8zYm10TVJyeGlOaWVSbDZlOHNna2d0WFJRYVMyQ3d1cUxMemxtQTJ1eEs1MVlLbkJGM2Y1dmhzMFZ4Y256VmsxNGxsTjlWV25yZENDRUNrUXBOUEh3ZTFfa2l0WU9penE1eFNma1dBY0l6NkYzTGljcGlWTjM4VlozaG5lX3ZCSTlGSF9LM1A2ejdYeGtHRG1BUmx1SDhWN2E4Y0RKcTJFUi1IaEZyeld6U1hfUWZBTU0zVDdhQUY2WTZCMXF1amd1MmJVTXZVcmlKUUJtWG52Zi1N?oc=5",
+     "source": "G1",
+     "date": "2026-12-24",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Ibitiúra de Minas (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQbjBaTEVIN01TUjVDX1BBY2RwTE9nV3RURHZ4cm5QNDY0YzljbUZXOENVWjFnUV84UWtzTmRPWWR2UFR2U2dhUDJMMjhfejB5WHFlY3dYeUVoMTlzOGFVUkNJcTZHTUZKQVhaT1NHVmxSRkZkQUdFWE51VXNWMEJ0ZHoya19ZLVRldDZ1dHFKX2xuNS1tSDdYZlpxOVU3cll3MU00R2xBRjJrQWJOYTNwbklKUDB2YmZjbThadEtOSll3cXpYWXJ1b1NRdEZ1ZnhvX2hMOWtwd0k2aFRGVWV5dllTWHRJQ1RfcW16WEdPSVF1bHhDVnVCdnVYclBadHBoandhdy1BNXpCN0Vmb2pOUTRnR0Q2U05xVlB6WFp3MDZHNWhlajFROU1UTDbSAbsCQVVfeXFMTkdLRzZ1OUpDMUxodTBMdm1kOG9oaDFMbThXZFFjaVhhQ3VjcmhQN1pMRDdVWFBMNjFxZGVET25KdG1aU094MWdVWFNHaUxPem9STEh2MlNjNXhHMG5SdEY3VkVrSmZuZmltcmZmM0RkSnplMmVXUkdNczNkOTdPcnpGdzdFOVFmMFAwclh5dnJoREFldEdoZ2pzeFBtN09VQ1R1VS1ick1WdkY5alJ6bHZRVFg2eWRLOVZZNzJLTzBfamlXZG1vVGpZZjJzckpmNjN4VzJldGpmVFRTa1hDR2p4eXRjQ0YtU0xMMGlZb3RHVnhUWThpUlQwZzI1dkRUeW8zZWR3NHViNkFCSjJ1X0ZtSkFPVklRdmFFZTFPRGwtcVMtakMxRUVLZUxLZm1fSHJFUFRPU0FXR1JZ?oc=5",
+     "source": "G1",
+     "date": "2026-12-23",
+     "collected": false
+    },
+    {
+     "title": "Prefeitura Municipalde Ibitiúra de Minas",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYUNBRzBYZ1NUZVc5R2VVTkRkdW1zX2V3S3JKTmh5R1F3WUl6NjB2aDFUdzIwblZyQkkwODVYb1Z4djNfYzRjWG5jMjUyZUJLUjhzVWVyb0RzQmxyQnAtbFlwdjBVbjlYYThTT0MtV2VOakZCRU1PY1l4VWRVS0t4MzkxMzZCVF80R3lNUnFqa2JNSGNNVjc3WEF5SEJ4a0VuMkU4T0VuRk9ETDF0YmpqOUhkOWZ2MVVzdG9oOA?oc=5",
+     "source": "Prefeitura Municipal de Ibitiúra de Minas",
+     "date": "2026-12-22",
+     "collected": false
+    },
+    {
+     "title": "COMITÊ MUNICIPAL PELA PRIMEIRA INFÂNCIA FORTALECE AÇÕES EM BENEFÍCIO DAS CRIANÇAS DE IBITIÚRA DE MINAS",
+     "date": "2026-12-18",
+     "url": "https://ibitiurademinas.mg.gov.br/noticia/3117/comite-municipal-pela-primeira-infancia-fortalece-acoes-em-beneficio-das-criancas-de-ibitiura-de-minas/",
+     "source": "Prefeitura Municipal de Ibitiúra de Minas"
+    },
+    {
+     "title": "IBITIÚRA DE MINAS CONQUISTA DUAS NOVAS VANS PARA A SAÚDE E A EDUCAÇÃO",
+     "date": "2026-12-17",
+     "url": "https://ibitiurademinas.mg.gov.br/noticia/3116/ibitiura-de-minas-conquista-duas-novas-vans-para-a-saude-e-a-educacao/",
+     "source": "Prefeitura Municipal de Ibitiúra de Minas"
+    },
+    {
+     "title": "ENTRE SONHOS E NOVAS DESCOBERTAS, FORMATURAS DA ESCOLA MUNICIPAL ENCANTAM E EMOCIONAM FAMÍLIAS",
+     "date": "2026-12-17",
+     "url": "https://ibitiurademinas.mg.gov.br/noticia/3114/entre-sonhos-e-novas-descobertas-formaturas-da-escola-municipal-encantam-e-emocionam-familias/",
+     "source": "Prefeitura Municipal de Ibitiúra de Minas"
+    },
+    {
+     "title": "Previsão do tempo hoje para Ibitiúra de Minas (MG): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQOFNCTzROVmNOMndvSDlNMllXZUs0MUFWVVlkQUl4cldBbG8yOEkzTHBlM3RQdDFERlI4MkhOM1JSakxLUjhySldwdElYWnItR2hPV1pfOGl4N2RJU2ttMUtYMjNzSHJKdHNXZ2FDSExNbWRSUnVzUHdDRHFBcFJ2YjFUOTNuU1pWS1BpTk5wMmFodlkxT1dEVjMwYi0zaThCX29GRE1GS2xyNzE4Y3d5NFBheWFER2tfajNOWmdUQzBIb2x3SlpnMGNrRExOQzFJWEJDUkNMVVZhaVBHT044bUw0aUl0dzFOYmtiRDl4SzJUcmhfbUZzZXV6RWhkX3ZDU3dFSHh0R2dlZVFna0J5a1RTVmkyME3SAaYCQVVfeXFMTWlhSjU2elB3OU5GSHJod2MxRDc3WDNtck9XQlRWTHR2dmdVY3Job2NYYTFlZ0lYakFYdHZsNG9teTZlNFZMTXFRMWpHaVRtcGdDWXFYTjJvVEZ5b3ROb01QRlh6bmV3WEhLTWU5UGw1NngxekJHUkd4QXFnWldBeFBBNms4WHlVU2NOaFUtdHRoeFRQcGFwZExsLUF0X2d4dFJHVmxoZ3ZjeVZFX09VVlZkRDdkb2FjeWszVlZMMGZsbURrNGswTnVyUkxLWnA0Nks2emdlOEtzOEFVSmNjY1d0YjloaDBrQk9SejhSRlRFVldwdWNiOGVCdGhDdlJUMlNPV3NycDRmcEFTQjR5eWFvN1dqczhkZWdmUFZKSXh2YThvd25B?oc=5",
+     "source": "G1",
+     "date": "2026-12-16",
+     "collected": false
+    },
+    {
+     "title": "FAMÍLIA E ESCOLA CELEBRAM O ENCERRAMENTO DO ANO LETIVO EM IBITIÚRA DE MINAS",
+     "date": "2026-12-16",
+     "url": "https://ibitiurademinas.mg.gov.br/noticia/3112/familia-e-escola-celebram-o-encerramento-do-ano-letivo-em-ibitiura-de-minas/",
+     "source": "Prefeitura Municipal de Ibitiúra de Minas"
+    },
+    {
+     "title": "IBITIÚRA DE MINAS REFORÇA A SAÚDE COM MAIS UM VEÍCULO PARA O TRANSPORTE DE PACIENTES",
+     "date": "2026-12-16",
+     "url": "https://ibitiurademinas.mg.gov.br/noticia/3111/ibitiura-de-minas-reforca-a-saude-com-mais-um-veiculo-para-o-transporte-de-pacientes/",
+     "source": "Prefeitura Municipal de Ibitiúra de Minas"
+    },
+    {
+     "title": "PROJETO CRESCER E APRENDER PROMOVE EXPOSIÇÃO ARTÍSTICA INSPIRADA NAS OBRAS DE ROMERO BRITTO",
+     "date": "2026-12-16",
+     "url": "https://ibitiurademinas.mg.gov.br/noticia/3110/projeto-crescer-e-aprender-promove-exposicao-artistica-inspirada-nas-obras-de-romero-britto/",
+     "source": "Prefeitura Municipal de Ibitiúra de Minas"
+    },
+    {
+     "title": "Previsão do tempo hoje para Ibitiúra de Minas (MG): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQSklCOXFDVWpzdEd1OUhIckpXbkMzRmlTNWNSZ2lySnRKR3d4QUpHeDl3NUp6SEhuMi12eThqZk1PUGEyZG5PNW5KRVpONWVscV9Ybnp4U1hhMXVpNThVMFhjeTc3aGNMQTZ3bU5xckpTZFVQaHlDMmJBcDJta05Qb0w2R3haVndhZC0wTEFITFBFaEV0bng3eWM5RWd1TkdPeGdsTGZsVm01RHFEYkdOY1ZxZEJ2c0VnbWtIWDdNMlk5U203OEZjVllmY1FyeUhTT1FLS0F3aXpfaW0wVnI4MFFhZU1rUkF6Z0U0TGtFc3JFcXN1aFljS2xzbEl1SXpYaENlMUpRVmY2XzR5VEFMcUNzTmduNTTSAaYCQVVfeXFMUG93U1dXOUtqem9DSElFemVrdDJfSUI0Tm1qOTNFSTJTWkhiZW9pb2tXUUJNSDE2eVJVYUt1cjBWU1otY0I3Zy1nVzBpMFJKWkctT3ZYYWxKUU4tM3RCbUdEM1lUYTFwb2s2VGtnRGVmcjZnbkowemhfRnFrb1FZb2UzYlVieUhtU2tiekd1WjFrbmxFejFTbnVSYzNueEZ0bzJSOVh3d2Y4Q1VZUlcxbXZhWDVTU0w1TW5pa2NSak9DR3B2QmRhRHA5cjh6amFGdzNmeGNfbnBCX3gwc1VIeWhobmdzS05rcnd6ZmN3em82YTZId1FYajNwTW1GOFBsQXFnUlBVYVEtV2U4NDZBeXFrUFhRbzVMbW9tTldnbEc4V0tpYURB?oc=5",
+     "source": "G1",
+     "date": "2026-12-15",
+     "collected": false
+    }
+   ]
   }
  },
  "status": [
@@ -768,7 +718,9 @@
   },
   {
    "id": "ibge",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3129905/v/all/p/last",
+   "kept_previous": true
   },
   {
    "id": "heritage",
@@ -786,6 +738,18 @@
   },
   {
    "id": "osmplaces",
+   "ok": false,
+   "error": "osmplaces: overpass unavailable",
+   "kept_previous": true
+  },
+  {
+   "id": "falls",
+   "ok": false,
+   "error": "falls: overpass unavailable",
+   "kept_previous": true
+  },
+  {
+   "id": "gmapsplaces",
    "ok": true
   },
   {
@@ -794,7 +758,9 @@
   },
   {
    "id": "cnuc",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
+   "kept_previous": true
   },
   {
    "id": "news",

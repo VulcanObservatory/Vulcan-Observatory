@@ -5,10 +5,10 @@
  "ibge": 3549102,
  "lat": -21.9697,
  "lon": -46.7939,
- "generated_at": "2026-12-08T20:39:27.092Z",
+ "generated_at": "2026-12-27T13:16:57.421Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "title": "São João da Boa Vista",
    "description": "município brasileiro do estado de São Paulo",
    "extract": "São João da Boa Vista é um município brasileiro do estado de São Paulo. Localiza-se na região Centro-Leste do estado a uma latitude 21º58'09\" sul e a uma longitude 46º47'53\" oeste, estando a uma altitude de 767 metros. Segundo a estimativa do IBGE de 2024 sua população era de 95.762 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "qid": "Q925419",
    "url": "https://www.wikidata.org/wiki/Q925419",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "São João da Boa Vista (23525944).jpg",
@@ -226,7 +226,7 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-21.9697,-46.7939"
   },
   "inat": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "place_id": 25297,
    "place": "São João da Boa Vista, SP, BR",
    "url": "https://www.inaturalist.org/observations?place_id=25297&quality_grade=research",
@@ -469,10 +469,11 @@
     }
    ],
    "method": "sapl",
-   "what": "matérias legislativas mais recentes (SAPL, API aberta da Câmara)"
+   "what": "matérias legislativas mais recentes (SAPL, API aberta da Câmara)",
+   "stale": true
   },
   "culture": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "counts": {
     "espaco_cultural": 6,
     "agente_cultural": 10,
@@ -689,101 +690,33 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Em elaboração"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Na fase de discussão com a sociedade"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9703"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Sem Fundo Municipal de Cultura"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com Fundo Municipal de Saúde"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9706"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9702"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Sim"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com previsão de tombamento de patrimônio material"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com previsão de tombamento de patrimônio imaterial"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9705"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "links": [
     {
      "status": "official: chamada pública 001/26",
@@ -829,7 +762,7 @@
    "stale": true
   },
   "wikisections": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "História",
@@ -938,10 +871,11 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
+   "stale": true
   },
   "heritage": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "História dos bens tombados",
@@ -961,7 +895,7 @@
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
   "osmplaces": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "see": [
     {
      "name": "Espiral Amarela",
@@ -1006,117 +940,8 @@
    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
    "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
   },
-  "visit": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
-   "items": [
-    {
-     "kind": "guia",
-     "label": "Wikivoyage: guia de viagem",
-     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Jo%C3%A3o_da_Boa_Vista",
-     "note": "Texto colaborativo, CC BY-SA 4.0.",
-     "source": "Wikivoyage",
-     "license": "CC BY-SA 4.0"
-    },
-    {
-     "kind": "mapa",
-     "label": "Mapa e lugares no OpenStreetMap",
-     "url": "https://www.openstreetmap.org/search?query=S%C3%A3o%20Jo%C3%A3o%20da%20Boa%20Vista%2C%20S%C3%A3o%20Paulo%2C%20Brasil",
-     "note": "Mapa colaborativo, ODbL.",
-     "source": "OpenStreetMap",
-     "license": "ODbL"
-    },
-    {
-     "kind": "hospedagem",
-     "label": "Hospedagem no Booking.com",
-     "url": "https://www.booking.com/searchresults.pt-br.html?ss=S%C3%A3o%20Jo%C3%A3o%20da%20Boa%20Vista%2C%20S%C3%A3o%20Paulo%2C%20Brasil",
-     "note": "Link para a busca do site. Preços e avaliações são do site.",
-     "source": "Booking.com"
-    },
-    {
-     "kind": "hospedagem",
-     "label": "Hospedagem no Airbnb",
-     "url": "https://www.airbnb.com.br/s/S%C3%A3o%20Jo%C3%A3o%20da%20Boa%20Vista--SP--Brasil/homes",
-     "note": "Link para a busca do site. Preços e avaliações são do site.",
-     "source": "Airbnb"
-    },
-    {
-     "kind": "atrações",
-     "label": "Atrações e roteiros no Tripadvisor",
-     "url": "https://www.tripadvisor.com.br/Search?q=S%C3%A3o%20Jo%C3%A3o%20da%20Boa%20Vista%20SP",
-     "note": "Link para a busca do site. Avaliações são do site.",
-     "source": "Tripadvisor"
-    }
-   ],
-   "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
-  },
-  "cnuc": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
-   "items": [
-    {
-     "name": "RESERVA PARTICULAR DO PATRIMÔNIO NATURAL FAZENDA ALEGRE",
-     "sphere": "Federal",
-     "category": "Reserva Particular do Patrimônio Natural",
-     "year": 2025,
-     "act": "Portaria 5.623 de 16/12/2025",
-     "covers": "SÃO JOÃO DA BOA VISTA (SP)"
-    },
-    {
-     "name": "RESERVA PARTICULAR DO PATRIMÔNIO NATURAL PARAÍSO",
-     "sphere": "Estadual",
-     "category": "Reserva Particular do Patrimônio Natural",
-     "year": 2021,
-     "act": "Resolução 12 de 10/02/2021",
-     "covers": "SANTO ANTÔNIO DO JARDIM (SP), SÃO JOÃO DA BOA VISTA (SP)"
-    }
-   ],
-   "extra": [],
-   "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
-   "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
-   "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576
-  },
-  "news": {
-   "fetched_at": "2026-12-08T20:39:27.092Z",
-   "items": [
-    {
-     "title": "Boletim da Defesa Civil de São João da Boa Vista nesta quarta-feira (02/12)",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtNGhuUXZCZTNhdFM0cGh5cFE4RzhqQlNBLWtPRXBIR3N4NEtHVDc5NmphR0dmMUN4Z0RYbkkyYVVpWjFrRFVlbGVyaUxuLUxQdHA1aEEyTFVwTE0?oc=5",
-     "source": "Jornal do Parabrisa",
-     "date": "2026-12-02",
-     "collected": false
-    },
-    {
-     "title": "Ventania destelha vestiários do CIC em São João da Boa Vista",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VYmctbzBCaVFxelptOWFkN0p3V292TWJPbm5pLXQ0Vi01MTNCSWt0blBTc0d6SDY5bUJ1WWRHcW02a2xzX2pFazlsSUNOTlczMEJuU1pMdHZtU2s?oc=5",
-     "source": "Jornal do Parabrisa",
-     "date": "2026-11-09",
-     "collected": false
-    },
-    {
-     "title": "Rompimento de adutora afeta o abastecimento de água São João da Boa Vista",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PWnJ2R3VuWFJHOWtuVnNNaHBVc1VkZ085Y3JkT3lQUmFFSlRGaml4NFNTTGM1U3ZZcm5hZVh4UERfTjltYk9yV21ZTnBWbVRhY2hCVnhpNzItTjA?oc=5",
-     "source": "Jornal do Parabrisa",
-     "date": "2026-02-09",
-     "collected": false
-    },
-    {
-     "title": "Chuva provoca alagamento em vários pontos em São João da Boa Vista",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkhKZzFSVTlkeE1YblhLTTdQR2N6T3ozRlN0dzBHSVI3WnRjUTBadlNLMHFaeEVVTWd4RElVTEFDM3cxa1Z5Zk5EN293RGVUMVh0QnZ5cmdzeEZ5WFRCYkltRll4TlVFb1BFYUQySVpMM3dRTUlMX0ItRjZKZjdvYTN0dlhaZEpKaU9KUG94Qk50QQ?oc=5",
-     "source": "PocosCom",
-     "date": "2026-01-16",
-     "collected": false
-    },
-    {
-     "title": "Temporal provoca transbordamento de córrego em São João da Boa Vista",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TZ0JBazY1a3ZDaVYwcmdES1podHFvZUxmejhaSHhiSTNIanVfQkU4Mmt6SVBQOS0zR3gyUGZrVWw4RDFZaklYTm1qazh4ckV1S3dWcVNYbFJyZ0k?oc=5",
-     "source": "Jornal do Parabrisa",
-     "date": "2026-01-16",
-     "collected": false
-    }
-   ]
-  },
   "falls": {
-   "fetched_at": "2026-12-09T00:46:37.121Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "name": "Cachoeira do Funíl",
@@ -1141,7 +966,7 @@
    "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
   },
   "gmapsplaces": {
-   "fetched_at": "2026-12-09T10:51:02.048Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "name": "Centro Cultural Patrícia Rehder Galvão (Pagu)",
@@ -1234,6 +1059,16 @@
      "place_id": "ChIJJzNochPMyZQRjgbPwjOvG3Q"
     },
     {
+     "name": "Praça José Láudis Salomão - Piscinão",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Jos%C3%A9+L%C3%A1udis+Salom%C3%A3o+-+Piscin%C3%A3o&query_place_id=ChIJYz8ahonLyZQRy4nIO-_e8hc",
+     "source": "Google Maps",
+     "collected_at": "2026-12-21",
+     "lat": -21.970038199999998,
+     "lon": -46.757552399999994,
+     "place_id": "ChIJYz8ahonLyZQRy4nIO-_e8hc"
+    },
+    {
      "name": "Serra da Paulista",
      "category": "Ponto turístico",
      "url": "https://www.google.com/maps/search/?api=1&query=Serra+da+Paulista&query_place_id=ChIJLdBKRpjNyZQRRu_Mps44SFg",
@@ -1266,6 +1101,172 @@
    ],
    "source": "Google Maps",
    "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
+  },
+  "visit": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "kind": "guia",
+     "label": "Wikivoyage: guia de viagem",
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Jo%C3%A3o_da_Boa_Vista",
+     "note": "Texto colaborativo, CC BY-SA 4.0.",
+     "source": "Wikivoyage",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "kind": "mapa",
+     "label": "Mapa e lugares no OpenStreetMap",
+     "url": "https://www.openstreetmap.org/search?query=S%C3%A3o%20Jo%C3%A3o%20da%20Boa%20Vista%2C%20S%C3%A3o%20Paulo%2C%20Brasil",
+     "note": "Mapa colaborativo, ODbL.",
+     "source": "OpenStreetMap",
+     "license": "ODbL"
+    },
+    {
+     "kind": "hospedagem",
+     "label": "Hospedagem no Booking.com",
+     "url": "https://www.booking.com/searchresults.pt-br.html?ss=S%C3%A3o%20Jo%C3%A3o%20da%20Boa%20Vista%2C%20S%C3%A3o%20Paulo%2C%20Brasil",
+     "note": "Link para a busca do site. Preços e avaliações são do site.",
+     "source": "Booking.com"
+    },
+    {
+     "kind": "hospedagem",
+     "label": "Hospedagem no Airbnb",
+     "url": "https://www.airbnb.com.br/s/S%C3%A3o%20Jo%C3%A3o%20da%20Boa%20Vista--SP--Brasil/homes",
+     "note": "Link para a busca do site. Preços e avaliações são do site.",
+     "source": "Airbnb"
+    },
+    {
+     "kind": "atrações",
+     "label": "Atrações e roteiros no Tripadvisor",
+     "url": "https://www.tripadvisor.com.br/Search?q=S%C3%A3o%20Jo%C3%A3o%20da%20Boa%20Vista%20SP",
+     "note": "Link para a busca do site. Avaliações são do site.",
+     "source": "Tripadvisor"
+    }
+   ],
+   "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
+  },
+  "cnuc": {
+   "fetched_at": "2026-12-08T20:39:27.092Z",
+   "items": [
+    {
+     "name": "RESERVA PARTICULAR DO PATRIMÔNIO NATURAL FAZENDA ALEGRE",
+     "sphere": "Federal",
+     "category": "Reserva Particular do Patrimônio Natural",
+     "year": 2025,
+     "act": "Portaria 5.623 de 16/12/2025",
+     "covers": "SÃO JOÃO DA BOA VISTA (SP)"
+    },
+    {
+     "name": "RESERVA PARTICULAR DO PATRIMÔNIO NATURAL PARAÍSO",
+     "sphere": "Estadual",
+     "category": "Reserva Particular do Patrimônio Natural",
+     "year": 2021,
+     "act": "Resolução 12 de 10/02/2021",
+     "covers": "SANTO ANTÔNIO DO JARDIM (SP), SÃO JOÃO DA BOA VISTA (SP)"
+    }
+   ],
+   "extra": [],
+   "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
+   "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
+   "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
+   "total_in_cnuc": 3576,
+   "stale": true
+  },
+  "news": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "title": "Chuva intensa acumula 35 mm em uma hora em São João da Boa Vista",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZmZsbjI5M25KSG94VkpQZXR4c19RaWtZcktLSDhFMXJzN25JQ1czR2llUW94ZlJvZ1BsZVdRcEw1R0RDdWxWQ0ZqUFc4cE8wZEthMlpfSDFqY2VVS29tVi1OYWhHd09aSWNBU3cwYW9rOUFpUDVEUG5LeHQtVy1nM2h1azExSmFKOEczTkE4TVRnVlk2TklwTHpQQW96OU1ON29ta2pxV1ZyUWJFSWlMeENfY2FkRHJCQVZ3Q0h4RGVUbG14WW0yVHFpdjZQZ21FN3I3NVVDM3ZzTEROcThoWmVxcGhjMnBjeEZZcFJSONIB_gFBVV95cUxPaFE2Y1U3WTdZRmlybTZWejkxbjYyOThDVzV5NDNwbWFTejNkSkQ0dkxCZk85RkZPaV95eHotMU9XRlIyR0VZQTBVeGtmVGwzYXA5WWlfQ0pEZjRfd0dNNzVyMHNjY1ZTcGFtcHhSUjFTRVhZTks1NXVsZG8yVFhMUjNPTXQxbVQwN0ZaRmxyM1RxeVpycy03VFFoWkVVN1VzOGdOZ1M1TDdSNGNtVWlwTnBEbjRheklsSjU4OF9fNDBHb0FHSENvc01uNU9LaFpqd0ZlRFdGU2FqNFJ4NkR3NDhMVlhmaFlMNHo4VHlqYmYyTUVlbkpYUW1kd2FDUQ?oc=5",
+     "source": "G1",
+     "date": "2026-12-26",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para São João da Boa Vista (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQNm9FMzU5UjVhVUtVZ19VSXp1b1djczdHNUEyYjM4YTRwcHNCME1CTjcyLUFvZENZdk8xR0dmVG1fcU51NzRtQ280Z2pKVDlQUWNqUTFvMTQzX2hJUzF2VDM2UjlCX1ZaM25iY3VTS2R5R0tyX2pMaUk0eXU1dUMybUVDV3llR0xQTWZ0OWZmb3JzQnd6ZFl3X3NMVFFiYWp2VFgzTlFISnQzaWxvVUNJLWkxNUpRcTVQWXQtUWpQbWZYMXp5dnc2RWd4R215RjN6dkl4Y09RVUpBQzlYdnVaMkFYMXQ3dWQyUWgyRjB4WVBJS3ZHdlZqMjYxZ0pHcEN3eTh3RTVtZFVySnY5eU9OeVhkcUdjMUVueHh4WXBqd1pFTGhDNGgxWmxUVUJSRHFHV0o5bTJaVkZNUzc2OF9KOXZTUFhTQdIB1AJBVV95cUxOYjhIVElrLUd5MkRYb0ptTUl4dmJHQlZIM1YzZmhOMnl6VmVaeDgyMUxHYUxOckE2aXFqcEk0MHFjSjBid1E5c1k4d3BIaFFIbnJDbzM1TVdmWVlMd1hxclcwdTgzUHNlbEY5Q0hnYnhZemk0TjlHMUNXZjExV2Ria3VFdG5iZG1kb1FOdmV0UkpCOXBiYkFwRGE4VjFhOW41VHBUX1A1RHdjRnE3b3hPWU9xNFVaRnJHSElqaEl2bmp0S3NDaXNBVHNYR1AzME1pMjZpaV9OZ1poSU1CMm56Ui1ESXAwbU14QW5aMHF4TDhUOTJyZ3pxQXJTajFudEFaek9zbUxpRzF3UVFhZ2tCNTRPSlNqUUN3VWhtbnFOWUwzLW5OV0lkU1luNkt1OGlWczY3Mk1PbEtYVW42Z2dIWU5SclViQ3JPWVN1RFJZeW0zTzlm?oc=5",
+     "source": "G1",
+     "date": "2026-12-24",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para São João da Boa Vista (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQaVhnLTNZRV9jbFZOMFFycnVzdEtjVWlVelN1MVpsYlNlTWl2ZU8tRWNjYVpIZjk5SW85RUVfYnNnQTBvRmlEa0htVkNTT3MzenE0aGRRajNZUzllWlVGUmx4NG5hTzRoYnNZYVBxZWo4aHh5R0RJZHBKZEp0SGZkUTlFY2NUVUlTeEFvcmNyNnJyWnF0SmJXRnh5STYyQWRyLVpvLWN0NEJlVHF6eGlKODZCcFFWR1ZtRmtPVVRTck16TFNwQkZTRFFSeGQ5RjVINUtYbzBfNUhNVG0zblRxSkpPd2RwZWpsNmt6amFwWUNzaGYyX211aXhfUVBnWmZ0LUQ1ODVjVm1tQzE3WmZWNmE5b0RySS1uTFNBbERIZmt4eFZObzhGNm1PTnZzX2RDbjhMX3ZseWc3cXo1SV9uc2o4MThFUdIB1AJBVV95cUxPazR3bkJ5WndpOEdnVEdJNEJYTS1SUkJXUmlpYm8tSWswa2lkb0J5dU9hbms3WFpuXzRQSmFQNXJQRnp1alZ4Vk9OdUs0YWpnakhOX3M0Z0xsMDc2d2RhS2VjeU42SEFHa2FXQ0xRZXdJQncxWG11Y0U1SV90Wkh4RzI3WnZKNmVuS1JhZjZ1RnNxejNRNS1maWR4UGtWSFlNWUtqdnF5X2xvajh4U2p6RGRlMFNKQkJKNnZ0WGxTdDBvdmhlcVdLU05uWk9nazlnSHhKMXJOUUFSWGJVSzN0WUh2UHRtbGtGM0liNUYyWEI2UjdFVnp5RDlZV0ZTRTVsVVFrbl9oRkJHY055cURFems0RnUtdmNuLVRaWTE2WElTSWRPcnVlVFV1U3E1NDVYeDBBQ1NXbU1RbDR0RzNNakk0WDhwZDZsZmhnWGNsOEhiMVBz?oc=5",
+     "source": "G1",
+     "date": "2026-12-23",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para São João da Boa Vista (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQX0c4cFE1a0EzNmprc2swN21tOG5yckZTaFcyWk1hYmxmczlzdFh4QjN0VlVpSTZQbWNiRjdKOTZPSFk3Tkd2cUR4MkNsRVBueFVkMTVxZk9jX2Nxa0w4S3JGVHZsMC0yUHM1RzF0TFhSaWdjU0FLdVZYdGpJSkFWQXAxaUNNTWlUa2dOLVRZelQ4QU91REFBa3J3UFVDTWMzc3ZKNF9uMXVqNVFCeWl3SXdwNXozRlJnZUxydmxmZEd2eXRDRkdQbXJRN2Vmcl8zMWZoaHYzU0tBS2ZSZXU2Z0pOS2tYSkJsRV9NYl9HVjJFYXJMQ0toQmxnZWNKSUVaeFB4bDl5QUxHVG92dXZ1S1g5TldYTXpGZ1lGNXY1ckpjTU3SAbICQVVfeXFMTzNKQlNaOVlHTHR5ZTZzUl9XaVBneVE3bGdDT0ZDU2VsMHRQM2dsNTdBUEF3eWhkNUUzZW44OGh5NG5CaEYxb2Fnb1pIREsyVzV2anBlYXRPZnhuUWQ2b1lWRFY1OVBlUDBnY3hubDh1aU9nLWptWXV3RXRJSldBekdvSzFteFM2b3ZEZXN5M0VWZ1VZSWc3NVlNS1pHQnFLMG8tZVVscVpfbWRZbHh6LTRVSnB0Z3NKd0dZSkRtclJBd3QxdGJYUHRxT2dGT2NHd3otS2U4emVGeWRtV0ZlNVkxTkxZZkJoMjczMVJTR0VfSlBVLWsxMDJzY3pDalRmNU5WdThZX1lwVnBvUzNqeE5fUDZ0NnRFajByMEw1RGVKOC1aS1lFd2pZRkk3Qm9pbktB?oc=5",
+     "source": "G1",
+     "date": "2026-12-21",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para São João da Boa Vista (SP): Sol e muitas nuvens de manhã; chuva forte à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOTzNkSzR3aVZZcDZMU29zOC1ueWJVNDhYMGZudmVvYUx6MDVfOVl5eXhPeENFRVZPUlpPVGQwZU5FRWVQdFhwUWNad2ZiWTlnaDJ1VjVzUUJGMnpmOG5VbmsyY0prVVJjSXBKLUJvTk85c2FhbmZTNl9QdmI0QWJZNmk1cDczNHgzMmNid0I4UmZPYlhUR0ZFTTR0OTFVU2xiRFJkbTF0WC10YlplQ1hrR1p0dkhCWWZrSDZ2VW45TVpxUmlVZl92aWw2UmVMMjNoSGxVQjNFWllmVFBjLU10REF2NkpPc3c1RXNyaDRtMGFoOE1fRTFNS3NObnJPVFZZZ0NXcDVTbGdYcHBHM2lSYmVBdXduLUxwbzJFQ0FNeVZNMzB3eXBETzF4Sm1id9IBvAJBVV95cUxQRXdJc0pYYTlPa0hjM0JGZE9CYS1TU3pNbktvOTdjQnJLUFpKQUduS252VjFVakVRMDlFV1BPZlNLbTBVd3JDLWpVUnhYVHgyOExMWTFxcG9SMmFSTmRuZFl1U2VGdFFtQ0xVb0tQQ2xDeHVTVHJzSTBlcDhjUjZQTXV2azdhaXZtLXlkZGh1TC14UV9vb0RxZDZlczVVYVVhdnZVT0VETndCWHBkMGVSS3lDOUJ3b0MyTXhQYmJ0V00yX2t4cGluckFqcDRWbGpNNGNZMng0RzZDUXJBNm93dXlZdVR1LWRtSWl3MkZaT0NMQldVbVZ6S2s5RWt3VXcxTG5RZjNGOF9ZS1QwZXE1NWxkMVM0SWo5SkdLZzBubkJ1SGxmNmtYdzVrTE43SXhISTRFeHgyREVDRHVf?oc=5",
+     "source": "G1",
+     "date": "2026-12-16",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para São João da Boa Vista (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxON09nTER5LVA0WGhic1FqQldfSkY4QUs4b1dwejJzSDh4ZU9NRFo0TkV1cXRfcFMzY3lQaHVaOEprTnFXdlUtYzZ0QnMyOFRxaldmM0cxWV9fdHhFWjJJRU9XMUhsNk1CYWNtb2RMbDRkVkpGNVFQUlpydzhBMVFFUUdZQVBoemRCUDRUZG14cEF1Q2lyajlodjZtVFp4dHRTdWdUdFBkLXBhVmlmWWxXQ3lOVl8xdUJCRzhCY2tuWHN3M1hvVGZEa1NXZVlHMTNRdS1JSkRKbzdYNWV4a0ZqQVY3VWM1TXlDMDBLb09uU3ZFbmZHVDJIMXdEdFNtUHhMVWdTV1pFc3QzdnBwandVdlRSRTlpMzRYS0VJR2dyLXFmcGxSNHA5dnREOVA1UdIBvAJBVV95cUxQOUdNQTRSQXRIT0RmRjZ5YmlmdUV6eE1uVnBTS1lfLWQ1QjBTRDZYTzgxSzJtazQ3WUxvbTFqcmZtS1lXUFdTVTBINl9ySkdlU0dPbVhxc0NaTWZqc3MyUVd5QlAtaVVkd2s2SDRJdTIxSGVDUXhOVXUzekhITU9YeTR3RHkzRGhLTjV2enVndld1VWxndmFGaVIwT3RuTHRDQUdOS3hIbFFwMWpDeHZfc0V0bXRybmgtcDl3ZzRPYmliMlFaS2U4MjdYZzdIN2NtUkFjWXZZTkd3RXZESmtRaFJ1RDFRTTdmeXhFQkZPWk5EQUtTR1liMXFYazJwTHNITkNQTXI4Z0NmOHpnUWFONXE1eFJOWno3ZUpDZUdMLTFjcTk0VG1ZS2ZzSXVvQzNfRWFwTUFNSnc1VlB1?oc=5",
+     "source": "G1",
+     "date": "2026-12-15",
+     "collected": false
+    },
+    {
+     "title": "Boletim da Defesa Civil de São João da Boa Vista nesta quarta-feira (02/12)",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtNGhuUXZCZTNhdFM0cGh5cFE4RzhqQlNBLWtPRXBIR3N4NEtHVDc5NmphR0dmMUN4Z0RYbkkyYVVpWjFrRFVlbGVyaUxuLUxQdHA1aEEyTFVwTE0?oc=5",
+     "source": "Jornal do Parabrisa",
+     "date": "2026-12-02",
+     "collected": false
+    },
+    {
+     "title": "Prevenção ao câncer de mama pelos sindicatos rurais de São José do Rio Pardo e São João da Boa Vista",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUXhUQXRyTkVHZW1hdm9uUW1CVFh6RzRKZVVrcGVWM0VSYXlUaWZjYlBveG5RRGpFMUlHQWpkdlR4Y2g0cnVYOEJPSWpxMWtlWVFCdDVEWURwUWc2eVE4MEt6S1ZocVd5Z3ZKQ2dMb1VBR2NCajZpN0lkek91akNQYjI4bng5emNpMzNPNFNMMkE1aXBlcl9PbzJZWDVjX283RXZMXzJ3NFBRT0VBX3I5dGljM1BxXzRSU1hHTFBIQkN2Nzd6ZEE?oc=5",
+     "source": "Faesp Senar",
+     "date": "2026-12-01",
+     "collected": false
+    },
+    {
+     "title": "Ventania destelha vestiários do CIC em São João da Boa Vista",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VYmctbzBCaVFxelptOWFkN0p3V292TWJPbm5pLXQ0Vi01MTNCSWt0blBTc0d6SDY5bUJ1WWRHcW02a2xzX2pFazlsSUNOTlczMEJuU1pMdHZtU2s?oc=5",
+     "source": "Jornal do Parabrisa",
+     "date": "2026-11-09",
+     "collected": false
+    },
+    {
+     "title": "Prefeitura de São João Da Boa Vista define diretrizes para o Natal 2026 em reunião multissetorial",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYUViRWxEczhHVHZ0aC1wWjFfbF8wRHV5ejVFNEF5RTduRjJ2TFpIZTlfakdlTHFzZ2s4WUlIekwzeVYwVlc3YS1wcFo2UnhNd1FWb2JfRWlSWXAzSXFwZXhCMGJoamxld2lKQ1BiUWh3N01DTm1aTTkyWGtpdzlwcThHWE1CRmtmUUktdnhVODR5aWVYNHNxTi1ETXZQNXE4Z2FaUEpkbVdUdWVfTk1RTTR4UGNjTHBfaExGamR6TXBnZ3FnYU0ydHFWd19QOTJCOUwzZFkxLUVxMjhLTUo2cUd1LTRTczIyS191ZHVkUUJHREE?oc=5",
+     "source": "Prefeitura de São João da Boa Vista",
+     "date": "2026-09-04",
+     "collected": false
+    },
+    {
+     "title": "Chuva forte causa alagamentos em São João da Boa Vista, SP",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS3RDdWNuM1dPTWNHR25sV3pMZzJPajFlb0pFX054RE5ySU9zRGNXbmMtbkpmeTloSnVua1V3NzN5ck56MFdES3ZrdWJLMUZwVVgxOUxoelNRajZRRkVCV3VaSU83VTdpMExodjNGR3VsMGlmaWtaUzEtR3h2NWhUdWRtNW9lNk93UjducWd2WjdwUXlCeDZMcGNsYWtqWUkzX2VKWWN0YnBwanFsaE1UbE05d2xrM20xbjZuQtIBywFBVV95cUxQRkdwQ0Q0Vi12VFBFcUE4Y2RMZ3MyaWdGR2F3NThtRUlMdGVUUGZCZ3ZNTGpYelFMa1VmVm53b3ZfLV8waHhjS1hKWDByVGFUYWROb0VyNkVEY0Rfa1h2aWJKc2N5U2J1Y1RDVzJ2MHJLQjM3azhTdjVsUUM5MURES0VRTWZ0cUxhclhnTmRyMjNZTkE5WldVOE9Kc1I4NW5NV0pqX0dmZjR2SnZHN3haOGMxc0J1MG01S0pRUlo3czlUUjktOV85ZVdQQQ?oc=5",
+     "source": "G1",
+     "date": "2026-02-23",
+     "collected": false
+    },
+    {
+     "title": "Rompimento de adutora afeta o abastecimento de água São João da Boa Vista",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PWnJ2R3VuWFJHOWtuVnNNaHBVc1VkZ085Y3JkT3lQUmFFSlRGaml4NFNTTGM1U3ZZcm5hZVh4UERfTjltYk9yV21ZTnBWbVRhY2hCVnhpNzItTjA?oc=5",
+     "source": "Jornal do Parabrisa",
+     "date": "2026-02-09",
+     "collected": false
+    },
+    {
+     "title": "Chuva provoca alagamento em vários pontos em São João da Boa Vista",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkhKZzFSVTlkeE1YblhLTTdQR2N6T3ozRlN0dzBHSVI3WnRjUTBadlNLMHFaeEVVTWd4RElVTEFDM3cxa1Z5Zk5EN293RGVUMVh0QnZ5cmdzeEZ5WFRCYkltRll4TlVFb1BFYUQySVpMM3dRTUlMX0ItRjZKZjdvYTN0dlhaZEpKaU9KUG94Qk50QQ?oc=5",
+     "source": "PocosCom",
+     "date": "2026-01-16",
+     "collected": false
+    }
+   ]
   }
  },
  "status": [
@@ -1287,7 +1288,9 @@
   },
   {
    "id": "camara",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed https://sapl.saojoaodaboavista.sp.leg.br/api/materia/materialegislativa/?o=-data_apresentacao&page_size=40",
+   "kept_previous": true
   },
   {
    "id": "culture",
@@ -1304,7 +1307,7 @@
   {
    "id": "osm",
    "ok": false,
-   "error": "overpass: unavailable (skipped after earlier failure in this run)",
+   "error": "overpass: unavailable (all attempts failed)",
    "kept_previous": true
   },
   {
@@ -1313,7 +1316,9 @@
   },
   {
    "id": "ibge",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3549102/v/all/p/last",
+   "kept_previous": true
   },
   {
    "id": "heritage",
@@ -1334,12 +1339,22 @@
    "ok": true
   },
   {
+   "id": "falls",
+   "ok": true
+  },
+  {
+   "id": "gmapsplaces",
+   "ok": true
+  },
+  {
    "id": "visit",
    "ok": true
   },
   {
    "id": "cnuc",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
+   "kept_previous": true
   },
   {
    "id": "news",

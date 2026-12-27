@@ -5,10 +5,10 @@
  "ibge": 3548104,
  "lat": -22.1158,
  "lon": -46.68,
- "generated_at": "2026-12-09T13:20:27.316Z",
+ "generated_at": "2026-12-27T13:16:57.421Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "title": "Santo Antônio do Jardim",
    "description": "município brasileiro no estado de São Paulo",
    "extract": "Santo Antônio do Jardim é um município brasileiro do estado de São Paulo. Sua população estimada em 2025 pelo IBGE era de 6.243 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "qid": "Q1658504",
    "url": "https://www.wikidata.org/wiki/Q1658504",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "Próximo a Andradas - panoramio.jpg",
@@ -76,15 +76,46 @@
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-22.1158,-46.68"
   },
   "camara": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "name": "Câmara Municipal de Santo Antônio do Jardim",
    "site": "https://www.cmstojardim.sp.gov.br/",
-   "items": [],
-   "method": "link",
-   "what": "sem coleta automática: o site da Câmara não oferece feed nem API aberta"
+   "items": [
+    {
+     "title": "Vereadores de Santo Antônio do Jardim entram em recesso a partir de 21 de dezembro",
+     "date": "2026-12-20",
+     "url": "https://www.cmstojardim.sp.gov.br/noticia/232/vereadores-de-santo-antonio-do-jardim-entram-em-recesso-a-partir-de-21-de-dezembro/"
+    },
+    {
+     "title": "Câmara Municipal lamenta o falecimento do ex-prefeito Gilmar de Oliveira Pezotti",
+     "date": "2026-12-19",
+     "url": "https://www.cmstojardim.sp.gov.br/noticia/231/camara-municipal-lamenta-o-falecimento-do-ex-prefeito-gilmar-de-oliveira-pezotti/"
+    },
+    {
+     "title": "Câmara Municipal de Santo Antônio do Jardim elege nova Mesa Diretora para o biênio 2027/2028",
+     "date": "2026-12-16",
+     "url": "https://www.cmstojardim.sp.gov.br/noticia/230/camara-municipal-de-santo-antonio-do-jardim-elege-nova-mesa-diretora-para-o-bienio-20272028/"
+    },
+    {
+     "title": "22ª Sessão Ordinária da 18ª Legislatura do ano de 2026",
+     "date": "2026-12-03",
+     "url": "https://www.cmstojardim.sp.gov.br/noticia/229/22-sessao-ordinaria-da-18-legislatura-do-ano-de-2026/"
+    },
+    {
+     "title": "21ª Sessão Ordinária da 18ª Legislatura do ano de 2026",
+     "date": "2026-11-19",
+     "url": "https://www.cmstojardim.sp.gov.br/noticia/228/21-sessao-ordinaria-da-18-legislatura-do-ano-de-2026/"
+    },
+    {
+     "title": "20ª Sessão Ordinária da 18ª Legislatura do ano de 2026",
+     "date": "2026-11-05",
+     "url": "https://www.cmstojardim.sp.gov.br/noticia/227/20-sessao-ordinaria-da-18-legislatura-do-ano-de-2026/"
+    }
+   ],
+   "method": "list",
+   "what": "notícias do site da Câmara (leitura da página de notícias, sem feed disponível)"
   },
   "culture": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "counts": {
     "agente_cultural": 1
    },
@@ -107,87 +138,33 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Em elaboração"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Na fase de tramitação no Poder Executivo"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9703"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Sem Fundo Municipal de Cultura"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com Fundo Municipal de Saúde"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9706"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9702"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9705"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "links": [],
    "snc": {
     "name": "Sistema Nacional de Cultura, adesão do município",
@@ -197,7 +174,7 @@
    "checked": "2026-12-05"
   },
   "wikisections": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "Formação territorial-administrativa",
@@ -298,15 +275,93 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
+   "stale": true
   },
   "heritage": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [],
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
+  "gmapsplaces": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "name": "Área Visita \"T\" Leite, Hortifrutigranjeiros, Café",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=%C3%81rea+Visita+%22T%22+Leite%2C+Hortifrutigranjeiros%2C+Caf%C3%A9.&query_place_id=ChIJjQOWA7yxyZQRKQL8T2Svd8Y",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -22.092185999999998,
+     "lon": -46.7174543,
+     "place_id": "ChIJjQOWA7yxyZQRKQL8T2Svd8Y"
+    },
+    {
+     "name": "Lago Municipal de Santo Antônio do Jardim",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Lago+Municipal+de+Santo+Ant%C3%B4nio+do+Jardim&query_place_id=ChIJJZlFSzaxyZQRic5jp4YUmYw",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -22.1167139,
+     "lon": -46.680977299999995,
+     "place_id": "ChIJJZlFSzaxyZQRic5jp4YUmYw"
+    },
+    {
+     "name": "Montanhão",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=MONTANH%C3%83O&query_place_id=ChIJGZ9YwxGzyZQRMw5rIQCeJLw",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -22.1226111,
+     "lon": -46.7534353,
+     "place_id": "ChIJGZ9YwxGzyZQRMw5rIQCeJLw"
+    },
+    {
+     "name": "Salão Esportes / Pistas Skate",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Sal%C3%A3o+Esportes+%2F+Pistas+Skate&query_place_id=ChIJlVDANfqxyZQRmFJnVBB9sTU",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -22.120451,
+     "lon": -46.68702,
+     "place_id": "ChIJlVDANfqxyZQRmFJnVBB9sTU"
+    },
+    {
+     "name": "Sede da Casa da Cultura",
+     "category": "Espaço cultural",
+     "url": "https://www.google.com/maps/search/?api=1&query=Sede+da+Casa+da+Cultura&query_place_id=ChIJrXOFzgmxyZQRUwIjPRWpJwE",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -22.1137634,
+     "lon": -46.682643899999995,
+     "place_id": "ChIJrXOFzgmxyZQRUwIjPRWpJwE"
+    },
+    {
+     "name": "Toca do Kaynã - Restaurante, Cafeteria e Turismo",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Toca+do+Kayn%C3%A3+-+Restaurante%2C+Cafeteria+e+Turismo&query_place_id=ChIJKzhUQ9axyZQR4rIDSAIJ0d4",
+     "source": "Google Maps",
+     "collected_at": "2026-12-15",
+     "lat": -22.140121,
+     "lon": -46.7081057,
+     "place_id": "ChIJKzhUQ9axyZQR4rIDSAIJ0d4"
+    },
+    {
+     "name": "Velório Municipal",
+     "category": "Espaço cultural",
+     "url": "https://www.google.com/maps/search/?api=1&query=Vel%C3%B3rio+Municipal&query_place_id=ChIJoZ9z2GawyZQRhdrO7rf-Jf0",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -22.1229519,
+     "lon": -46.687413299999996,
+     "place_id": "ChIJoZ9z2GawyZQRhdrO7rf-Jf0"
+    }
+   ],
+   "source": "Google Maps",
+   "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
+  },
   "visit": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "kind": "guia",
@@ -364,11 +419,104 @@
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
    "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
    "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576
+   "total_in_cnuc": 3576,
+   "stale": true
   },
   "news": {
-   "fetched_at": "2026-12-09T13:20:27.316Z",
-   "items": []
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "title": "Previsão do tempo hoje para Santo Antônio do Jardim (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOM1FaZWJGR0g4U1J0Vl8tRElGLWJ0SHZiYi14M2V3QjFNNFktU1Y0ZmJJOVh1UGVxejZuWGZrRXNjYzhFck5jT1l5TFJTYTJQUnEwaWxFTnZYdmpCRGxhVnpvWGM0bFdSZHl6aGRHX2VBbDZaa0ZHR2tNWE9MUUxXZXhZREtFRzQ3NW95Q0cwdjVzanRZUWp0ZnhOLW45WXlNb25UQ2ZOSXFVb2l1SXVxQmsxX29HMGJaRWdRYTZyTVloTVozdTZrTHdMZEpZZVkxZHdsUk56ckM0WjJMYTNtTHhvcE0wd2ZkUWFSSGJRekdrejk5djM0MFAzVEFaYmNVWi1KYXpyMWtRVzJBUEtxWFg4WGZjZmdEUkladWpmX2F5NGZTSDJndHhhNUhfdktZX0E4d3l1ZkfSAccCQVVfeXFMT2lTZDNYR2ptX0xsQUZvaEFRQ19Oa0psaExHUnpnU21LMFNIVG1Ed0xCZ2lGZGxSdmVYeVRXY2c0YjZTaUotSEVsX2hFbzlNaEJhR20tTGQ3RE9yWk1PVHBaOEhOSzRvV2pKbXBXbjlJd3pEMmdkYzNqdDlqNGE1UHJaaVFJZmVjNTFkOE5uaTZLRERTZXNIeWRpSHA2Z1M1S2hseG5WVWI2YjR5Ull2UU9xZkpzcjFxbG03YlowaFo3bU95TzlLNkhmR2hCUENSVzQ4TTNIZWZYeTdwMGNmVUdkWWdLaVRac3FhOGF4V29Ec29oT0o4NGt0aTJoOUl6YTl6V2FEM3FNSmZYQ0Fqb2VrLVZqeW0wV2taUTFBckNCdFo4cEdxU0hDVGRfTk0xNHJzYUVoZFpRT3lmLVlaX3ZyckdtOFZB?oc=5",
+     "source": "G1",
+     "date": "2026-12-24",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Santo Antônio do Jardim (SP): Sol, com nevoeiro de manhã; pancadas de chuva à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPbFo1VjNHS29tei1oSk5PQ2VIQTUzWnBObUtiX0hxQzAwWU1NZWtyb2FmeDZZYVc1eXdWV1diNDYyOUNjZmJTTFJscE5yQWw3cU45S2JjTlF1RkVPakVzM3djazBaaHJMV3JzZy1JWjZFaUZ4YTJ3N0pQWUpuVV9IQktybUNoNTBMQ2RnM2s3NEl6b2hYR3JKX3pNLUFTNzdMWmJxX0ZjNUpMUWFDSWlyb0w4SFgyZFpSbVlTRUlJX093VWo1ZHRHMUx5LWxuNjktVkpIOFpOalRHOVdwWWhjeGRSUlY5VmFrczRVWlgtcEg2bFF4dmdiQmoyVG1vLWZKaXI1X01HbUtTQ0xvellqcHp0RllSdVk2LUhLLXZzck9iSEdEeUHSAbQCQVVfeXFMTWUwM3pNWFNmZEtUZHNVdk1JZlZNYVg1blJ0VWRTYk1vd1dueFZVZXhmU1FfaGc1Wi14NnZaU0tFby1kYmtMb1FHNmdNYXRsZ3Bkb0FPbXJEZUtqYVJqT3FheHBhMFZ3UkE3VGx4dEgyT25hU1dBWHhweTRjUG1LdFNKS25yWFZxTlZQczVpSE1wYURQeTlCRlo4cWFGWjNlcFVYWmRJRDNSOTlWNF9HTkt2X1lRSUUyNEpubWpiRG9tSkJwLUExNzBtZVVmT3U2Wm1VOEVzWGI1Q2RlUVNSUHVfQ1RRYVlYVTRpd1JvV2tDRWZHcXJaTGI1UW0zWmlrbnI5RDJsWWNma2xFaXg0RlNqdFNwbHA5XzdiMUt5RVNXUndyY2NWbm1vTUdOaDRuOHcxeEo?oc=5",
+     "source": "G1",
+     "date": "2026-12-22",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Santo Antônio do Jardim (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNaHVJMFR6anVqMWNmUk5kZFEzQ2F3YjMzMlAyeG5wU1hqV0RuZ1hHNDhGQUNaUnpmdHJRLWZDdGl1VTF6QVUxSjhYdk5ZSkt5T2ZISWNFNFVaeDFsQ2dmamtyN1J0YWlpcERucldZZWU4WGVSTzBqNDhMWHBtdnNLYVEwUGJvV0VxZEI0bFZobkI5LTBHUXJHNktmb21BZFJrV0pMTm82WjF2c3pwSnpOWGpOUnRDb1Bpd0JNYkMtVmdVRmlhMzJxRy01aUhRLXNkdDVKYkdITVJoRWFSRlFkQUVSaHZ4ZlBSNS12MXJUQ2R0R214RVBlZGVsNU9tRDRaM0pPQlZDZW43NmpYZVJfOTc5MTZacGt6Rk8xR2xObkptak3SAbICQVVfeXFMUENmZVUyN1BQUWZZSUNrRVZIaExvclppT0wzZ1NHTC1aeGFBSjZoR1JvOHlSTE9fVERRRmhEdVVCbk1sbGozQkZBRW5wS0RUbXlqRW9kT1Z2STJQS0trUE1MbUt6X2MtT1FNVjNrMzl0a2l1ekJ5Q0xVY25tZnR0cWxVbVFZaS1nXzhDMDhCZWQ1eEduWGRQLXpnSHhuc1BvOHBkTkVsQ2lwTVZCSE5QOVE1eTRsN094ZmpXVHE1dDFkZnZXZkNqWkZUOTJBc0ZDcTRVMFE4MzFCZnhpZXRyckNSV3lNeVZKVG13SnVhRWtLa0FlRzJJX2hsZVpKMWt4MHMxRHl0dUU5RlJmMXBjNUJkWGNndjFTeWpWZFdCRE00ekJIaVp5WkYyUE90Z1BjVWJ3?oc=5",
+     "source": "G1",
+     "date": "2026-12-21",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Santo Antônio do Jardim (SP): Sol e muitas nuvens de manhã; chuva forte à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNRTUtaFd2d3ZYZDVkRmhFNGIzbkZIRVRpWjZlUFNCb0lkS3dMM1l3SHFUeDVZeFBvNE9TYmdhNGtZTWhvVFR1aGloZVBMMFZXV3c3OTRiWTR0NF92OEhXbG9HcXB0UDhiTmVWb083TXhYaXdQNVpsaHJMWUEyRklSVFNtbVhqRGRuaXFWTmlhS3dTYkEybno1SklFT1RIQUFOQ2tSQkJOMVEzNWxvc3o0WlJSYUlwekQxeE80cVRwaE52UE1hVFkxejhVd2dIcTg0TGUydC1iM21TNzdEMTFSNlg2aDdGU2lnU2IxQ0tSRVM1ODl0bmdYdU94RmFMal8wYkVySFlHM0VNODZhLUllQS1ENU9xWm1NanpSZldYNk5sT2x2LUJNVzA5Sks1UdIBvAJBVV95cUxNbjJlQk5kc21XODd3QzdvS1hjZzY4YkJLNWxmNmNFMlNSZ2xiTTBDUEtBc1B3c3dwaEZFVEhVZnpKZUhUMkl4T2dhQjZQNHdLMWdsMlJFRl9Bd0xBT1FwaFR3UDhCZjZQRy00c2pJS2ZFZnQ4a3A2aVV5a3B2QmJWVHEyZ2VIZnh0ZzBjb1lyV0QwSW5rZW13MFVMUW91blQxTkZJZUd5UjBwRkJaSzdlb3R2eDZKcnlRRFVabF9sN1J1WmNjUFQzeGgtUEVsWWhsU0VFbW5UVzF5UzhMcDI3WnI1ZVhCdFZkVkxTcV9kM1Y5eU1FSXJJUF9sVEtCX0pRMzNHZndRaEZFVnJvcjdmdWpleFF3d0tjOGRCSE95Q0Q0YUVnUUozZmNtQm1DWDNfVHlOQzBPLVF3SVhX?oc=5",
+     "source": "G1",
+     "date": "2026-12-16",
+     "collected": false
+    },
+    {
+     "title": "Notícia - Formatura dos alunos da Educação Infantil das escolas Mário Covas e Leocádia.",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEZ2TDlKaFl4bGQ1N1hDeVVYeTJSQzdEMDgybEZSVUZOMi1HOTl1U0hITWtmX29TQk1KSURHMDFrdjM3ZjN3cXE4dzZHYXRQalg0Zm9vZXNsV3UtLUlfVEptd1FvaWl5d0c4RWV6RENSYmo2TXJsREpGVkFLUy1Gd3lQSGY2VFUzNWVCR3lmVTNOY3dCVFIxUHM1U0MzcW5fazNvenZ0azFCM1JlejlMVGxERVlMaW1LUEtJZw?oc=5",
+     "source": "Prefeitura de Santo Antônio do Jardim",
+     "date": "2026-12-09",
+     "collected": false
+    },
+    {
+     "title": "chamada pública de matrícula 2027 - Prefeitura Municipal de Santo Antônio do Jardim",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcU82ZmhadHlXTWZQVUl6MUVXOHAybC01UmctWUR5a3NlcU5CWloxdUdNZE53SFFpRi1TOTNfTVJ1YW9IbVZqN3FLSkFtakJ2dFV4RTByZnRTM2pCZ0VHRTlMcnBQV0d0YTcyNjhUU1dnS3hRMm85Ni11dUFCTUw2Rk9DYnlTUkVMUFhEdjFxa3V4VFE5TzNr?oc=5",
+     "source": "Prefeitura de Santo Antônio do Jardim",
+     "date": "2026-09-03",
+     "collected": false
+    },
+    {
+     "title": "setembro amarelo | mês de valorização da vida - Prefeitura Municipal de Santo Antônio do Jardim",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY2hxWWJOYzZKYl9abUNGbE94QlRvZnI5RmxodUR1aGxEdFVla1ZQUS1HSFVSOXVEdVB6SXN1U05jb3ZtM0J3a1RQcmxEWVpCRzR0elQyVm54VnhGNFZVTGpnOWhlUTQ5VFF5T2dtLWVNalZiRm9YOFpFeFRyTXhJUUlGMlppVzBYQ1VMTFE2QVFiVEpRU2lEWEx3STV6TWlYTGJ1N2o3Z0kyZ3NXVHc?oc=5",
+     "source": "Prefeitura de Santo Antônio do Jardim",
+     "date": "2026-09-01",
+     "collected": false
+    },
+    {
+     "title": "Prefeitura Municipalde Santo Antônio do Jardim",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSEtvek81bktBOVRIUVNNTGxPd1pnQ2JHeXpfeWlGNHJtWDRCaGQ5WkU0b2RRQ19jdE4ydFZ3N2g2OW9sUXVnQktjNFhqejVKUTBCb1NOZWZSTkNGa2lHamFad1puWTJTYldDR0JnVzFWQjBOWWJiY3Q3WGV2M1B3WWpzUU9qaWlSazRYckNzbkhVT0VIakMtWU9EbDRhLThMVGFpamdBMlI0d29hZHFfU0xhNmRSWWpiT2w0a1Vsdl9fQWV4QUVaZnNFQnhJTHJkVDRCaDZHUVhmejc5aUpwSlN1MHVwV0wwT2tocklYWTJCbXdVWE5BaTlRYlFkaGd3YmpLVg?oc=5",
+     "source": "Prefeitura de Santo Antônio do Jardim",
+     "date": "2026-07-01",
+     "collected": false
+    },
+    {
+     "title": "Legislação - Decreto nº 5.186, de 25 de junho de 2026“Dispoõe sobre a aprovação do Manual de Procedimentos par...",
+     "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQV0toZ1U1U0RPNUxhdkhydUVveGV5Nm5jWHdxdDRpTGkxUEdLOFZtaHBIZmppQl8xcFQ1WG9LeG5wZms0UF81QU9XMGcwZHY2M2lTTEtkT2VfQ3NlV1FFTHNiaUVJWXhsSmdiWHFVWnltYktMOE9wM1FOQ3dEVllqejk0SEJMNzBBb1BiZHpwWHc4ZGpXTzVmX2hNX0gzLTVGdG1PbDE1SGxQZHV6OGhwYmtfSlgtcjdUcTBHUVZKenZJRVZsNEVxaldfc3AwVDlRaW14eXdvcXR0THlFTklGZjZZNEZkc192ekpOSFlVeVRDSDA3RnBydTRqdVlpVWh5aktNUzUwdlNWb253RmpCcDBsM2NlSFZ2Q1J1NTRpbGlGQ3VEMWtiU05FR1U3Wjh2UTVDM1lZODJwRVlBeFdpOGlGX1JQN19YSHZpS0lnNU41c281Y1Q2LU83cFM5QkFSdmtpb3lfbUlVdXdvcWZKUUliekZlSzlqRzBiYnlpSFN0TmFCRHpudUhxRW5VZFUzd2ozMEVra1oydzE1dkY4U1FIZHFlb3lpT1RmYll3R2l5bjhzTXFUbDNJcmNnclM0M05pZlRtcHFfRFJoZ1NVNzVSLXYyWHlKOWpN?oc=5",
+     "source": "Prefeitura de Santo Antônio do Jardim",
+     "date": "2026-07-01",
+     "collected": false
+    },
+    {
+     "title": "Amistoso Intermunicipal! - Prefeitura Municipal de Santo Antônio do Jardim",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR2RFMm9QYjU3VFpfSERlS1MweDY2YzVGODFzRHkwbTltU3diQkV0X3ZOS2lCcldFSFMwWXJybG9OZzdSakNZV3duM004S2FLMWFfRldMbFF5MFVFYzFGajNaYld0ODlLczlpSm1FZVRVZklxVldUeHk2TlluSkZKU2Fpc2lDNHdSX0E?oc=5",
+     "source": "Prefeitura de Santo Antônio do Jardim",
+     "date": "2026-03-05",
+     "collected": false
+    },
+    {
+     "title": "Legislação - Decretos Municipais",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wWXVRSi1jMjZUUTM4NkJWbk5UV2VhZ1NUVEE3RGxybGFLc2NyXzFrbmFocnN0aUNERUo2LTkzMHYxNVprLVVoTGQ2eEhQaHFlSVc4N2xjdXd5M29NTVREZHM3Zk8tUzFTeTZLMlRZMTZ5RTdoQmVJ?oc=5",
+     "source": "Prefeitura de Santo Antônio do Jardim",
+     "date": "2025-12-30",
+     "collected": false
+    },
+    {
+     "title": "Alimentação - Cafés - Santo Antônio do Jardim",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoVDJGdmRqcEh1eXk4eExIVUVGTVk1SW1KRXUtd2MxSGJxc0Q2NHZmTTVaUEI4RUE1T1N6OFhwNjdUOHJmYVpxR0RnM193R1lkVEFnRXNoanhIX0NqVEdsdVl3WnpOdjhYMGVuZDhpOHEwVE0?oc=5",
+     "source": "Prefeitura de Santo Antônio do Jardim",
+     "date": "2025-12-07",
+     "collected": false
+    },
+    {
+     "title": "BOLETIM METEOROLÓGICO DIÁRIO MATUTINO ELABORADO EM 06 DE DEZEMBRO DE 2025",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWmZRM1ZMdC1OM2drR01xVmRocWpJcWFIQ05zOXhzNUlSWW5SQkdDU2xCQVBjVGtEd0RwUk9HM3J5WTJEZ1R2RW5qakZsOEtwUVBNOWFKRG9na2twbnBCWnY1TEZOcnRKdmlMNndkYU5scWpFRFpHWlkyY1dzblFQNDlveGlvSEVkb1ktSTJ5ekZWS1N3Vmh2UjdoZS1mR0ZXQlBtQnN3US1YU1hiRjZBSDJaYVJtZ2llNWFQUHNRSQ?oc=5",
+     "source": "Prefeitura de Santo Antônio do Jardim",
+     "date": "2025-12-06",
+     "collected": false
+    }
+   ]
   }
  },
  "status": [
@@ -383,6 +531,12 @@
   {
    "id": "photos",
    "ok": true
+  },
+  {
+   "id": "inat",
+   "ok": false,
+   "error": "inaturalist: municipality place not found",
+   "kept_previous": false
   },
   {
    "id": "camara",
@@ -401,12 +555,20 @@
    "ok": true
   },
   {
+   "id": "osm",
+   "ok": false,
+   "error": "overpass: unavailable (skipped after earlier failure in this run)",
+   "kept_previous": false
+  },
+  {
    "id": "wikisections",
    "ok": true
   },
   {
    "id": "ibge",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3548104/v/all/p/last",
+   "kept_previous": true
   },
   {
    "id": "heritage",
@@ -423,9 +585,20 @@
    "skipped": true
   },
   {
+   "id": "osmplaces",
+   "ok": false,
+   "error": "osmplaces: overpass unavailable",
+   "kept_previous": false
+  },
+  {
+   "id": "falls",
+   "ok": false,
+   "error": "falls: overpass unavailable",
+   "kept_previous": false
+  },
+  {
    "id": "gmapsplaces",
-   "ok": true,
-   "skipped": true
+   "ok": true
   },
   {
    "id": "visit",
@@ -433,7 +606,9 @@
   },
   {
    "id": "cnuc",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
+   "kept_previous": true
   },
   {
    "id": "news",

@@ -5,10 +5,10 @@
  "ibge": 3550803,
  "lat": -21.7108,
  "lon": -46.8208,
- "generated_at": "2026-12-09T13:20:27.380Z",
+ "generated_at": "2026-12-27T13:16:57.421Z",
  "blocks": {
   "wikipedia": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "title": "São Sebastião da Grama",
    "description": "município brasileiro do estado de São Paulo",
    "extract": "São Sebastião da Grama é um município brasileiro do estado de São Paulo. Sua população estimada em 2026 era de 10.484 habitantes.",
@@ -25,7 +25,7 @@
    }
   },
   "wikidata": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "qid": "Q1648307",
    "url": "https://www.wikidata.org/wiki/Q1648307",
    "population": {
@@ -39,7 +39,7 @@
    "license": "CC0"
   },
   "photos": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "ISS006-E-38286 - View of Brazil.jpg",
@@ -55,8 +55,140 @@
    "license_note": "Wikimedia Commons: cada foto com autoria e licença própria",
    "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-21.7108,-46.8208"
   },
+  "inat": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "place_id": 25316,
+   "place": "São Sebastião da Grama, SP, BR",
+   "url": "https://www.inaturalist.org/observations?place_id=25316&quality_grade=research",
+   "species_url": "https://www.inaturalist.org/observations?place_id=25316&quality_grade=research&view=species",
+   "species_total": 315,
+   "observations_total": 602,
+   "by_group": {
+    "Aves": 112,
+    "Mammalia": 5,
+    "Reptilia": 7,
+    "Amphibia": 1,
+    "Insecta": 146,
+    "Plantae": 19,
+    "Fungi": 14,
+    "Arachnida": 13,
+    "Actinopterygii": 0
+   },
+   "quality": "grau pesquisa (identificação confirmada pela comunidade)",
+   "top": [
+    {
+     "name": "Piaya cayana",
+     "common": "Alma-de-gato",
+     "count": 10,
+     "url": "https://www.inaturalist.org/taxa/1758",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/59994525/square.jpg",
+     "photo_credit": "(c) Roberto González, some rights reserved (CC BY-NC), uploaded by Roberto González",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Tolmomyias sulphurescens",
+     "common": "Bico-chato-de-orelha-preta",
+     "count": 10,
+     "url": "https://www.inaturalist.org/taxa/16567",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/130260728/square.jpg",
+     "photo_credit": "(c) Sergio R Porto, some rights reserved (CC BY-NC), uploaded by Sergio R Porto",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Tachyphonus coronatus",
+     "common": "Tiê-preto",
+     "count": 9,
+     "url": "https://www.inaturalist.org/taxa/10079",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/301208967/square.jpg",
+     "photo_credit": "no rights reserved, uploaded by Ricardo Mitidieri",
+     "photo_license": "cc0"
+    },
+    {
+     "name": "Galbula ruficauda",
+     "common": "Ariramba-de-cauda-ruiva",
+     "count": 8,
+     "url": "https://www.inaturalist.org/taxa/1468",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/456313837/square.jpg",
+     "photo_credit": "(c) eric gofreed, some rights reserved (CC BY-NC), uploaded by eric gofreed",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Cyanocorax cristatellus",
+     "common": "Gralha-do-campo",
+     "count": 8,
+     "url": "https://www.inaturalist.org/taxa/8480",
+     "photo": "https://static.inaturalist.org/photos/207657929/square.jpeg",
+     "photo_credit": "(c) Zé Edu Camargo, all rights reserved, uploaded by Zé Edu Camargo",
+     "photo_license": null
+    },
+    {
+     "name": "Saltator similis",
+     "common": "Trinca-ferro-verdadeiro",
+     "count": 8,
+     "url": "https://www.inaturalist.org/taxa/9861",
+     "photo": "https://static.inaturalist.org/photos/51081666/square.jpg",
+     "photo_credit": "(c) Mariano Ordoñez, all rights reserved, uploaded by Mariano Ordoñez",
+     "photo_license": null
+    },
+    {
+     "name": "Picumnus cirratus",
+     "common": "Picapauzinho-barrado",
+     "count": 8,
+     "url": "https://www.inaturalist.org/taxa/17827",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/226767660/square.jpeg",
+     "photo_credit": "(c) Eduardo Luis Beltrocco, some rights reserved (CC BY), uploaded by Eduardo Luis Beltrocco",
+     "photo_license": "cc-by"
+    },
+    {
+     "name": "Rupornis magnirostris",
+     "common": "Gavião-carijó",
+     "count": 8,
+     "url": "https://www.inaturalist.org/taxa/201041",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/14667/square.jpg",
+     "photo_credit": "(c) Dario Sanches, some rights reserved (CC BY-SA)",
+     "photo_license": "cc-by-sa"
+    },
+    {
+     "name": "Stilpnia cayana",
+     "common": "Saíra-amarela",
+     "count": 8,
+     "url": "https://www.inaturalist.org/taxa/979978",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/570690/square.jpg",
+     "photo_credit": "(c) Dario Sanches, some rights reserved (CC BY-SA)",
+     "photo_license": "cc-by-sa"
+    },
+    {
+     "name": "Basileuterus culicivorus",
+     "common": "Pula-Pula",
+     "count": 7,
+     "url": "https://www.inaturalist.org/taxa/10023",
+     "photo": "https://static.inaturalist.org/photos/113525254/square.jpg",
+     "photo_credit": "(c) jodiboe, all rights reserved, uploaded by jodiboe",
+     "photo_license": null
+    },
+    {
+     "name": "Coereba flaveola",
+     "common": "Cambacica",
+     "count": 7,
+     "url": "https://www.inaturalist.org/taxa/10199",
+     "photo": "https://static.inaturalist.org/photos/207544720/square.jpg",
+     "photo_credit": "(c) Mason Maron, all rights reserved, uploaded by Mason Maron",
+     "photo_license": null
+    },
+    {
+     "name": "Todirostrum poliocephalum",
+     "common": "Teque-teque",
+     "count": 7,
+     "url": "https://www.inaturalist.org/taxa/17171",
+     "photo": "https://static.inaturalist.org/photos/453157154/square.jpg",
+     "photo_credit": "(c) Eduardo Borges, all rights reserved, uploaded by Eduardo Borges",
+     "photo_license": null
+    }
+   ],
+   "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
+  },
   "camara": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "name": "Câmara Municipal de São Sebastião da Grama",
    "site": "https://www.camarassgrama.sp.gov.br/",
    "items": [],
@@ -64,7 +196,7 @@
    "what": "sem coleta automática: o site da Câmara não oferece feed nem API aberta"
   },
   "culture": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "counts": {
     "agente_cultural": 1
    },
@@ -87,80 +219,33 @@
    "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
   },
   "munic": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
    "items": [
     {
      "table": 9703,
      "label": "Plano Municipal de Cultura",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9703"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9703/metadados"
     },
     {
      "table": 9706,
      "label": "Fundo Municipal (cultura e saúde)",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Sem Fundo Municipal de Cultura"
-       ]
-      },
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Com Fundo Municipal de Saúde"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9706"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9706/metadados"
     },
     {
      "table": 9702,
      "label": "Conferência Municipal de Cultura nos últimos 4 anos",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9702"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9702/metadados"
     },
     {
      "table": 9705,
      "label": "Legislação municipal de proteção ao patrimônio cultural",
-     "year": "2021",
-     "answers": [
-      {
-       "variable": "Número de municípios",
-       "value": 1,
-       "cats": [
-        "Não"
-       ]
-      }
-     ],
-     "url": "https://sidra.ibge.gov.br/tabela/9705"
+     "error": "HTTP 403 https://servicodados.ibge.gov.br/api/v3/agregados/9705/metadados"
     }
    ]
   },
   "pnab": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "links": [],
    "snc": {
     "name": "Sistema Nacional de Cultura, adesão do município",
@@ -170,7 +255,7 @@
    "checked": "2026-12-05"
   },
   "wikisections": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "title": "História",
@@ -225,15 +310,106 @@
    },
    "url": "https://sidra.ibge.gov.br/tabela/4714",
    "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
-   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)",
+   "stale": true
   },
   "heritage": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [],
    "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
   },
+  "osmplaces": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "see": [
+    {
+     "name": "Museu Prefeito Araken Cruz",
+     "category": "museu",
+     "url": "https://www.openstreetmap.org/way/691454778",
+     "lat": -21.7099494,
+     "lon": -46.8246441
+    }
+   ],
+   "stay": [
+    {
+     "name": "Dunha's Hotel",
+     "category": "hotel",
+     "url": "https://www.openstreetmap.org/node/12625115986",
+     "lat": -21.709276,
+     "lon": -46.8225178
+    }
+   ],
+   "source": "OpenStreetMap",
+   "license": "ODbL",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
+  },
+  "falls": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "name": "Cachoeira do Fartura",
+     "category": "Cachoeira",
+     "url": "https://www.google.com/maps/search/?api=1&query=Cachoeira+do+Fartura+-+S%C3%A3o+Sebasti%C3%A3o+da+Grama&query_place_id=ChIJOaeqQs_VyZQRr4IWPnv3rDI",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.7585873,
+     "lon": -46.8213096,
+     "place_id": "ChIJOaeqQs_VyZQRr4IWPnv3rDI"
+    }
+   ],
+   "source": "OpenStreetMap (ODbL), Google Maps e lugares aprovados no mapa do Vulcan",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
+  },
+  "gmapsplaces": {
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "name": "Centro Cultural",
+     "category": "Espaço cultural",
+     "url": "https://www.google.com/maps/search/?api=1&query=CENTRO+CULTURAL&query_place_id=ChIJZUTpWtMqtpQREpXji-qD8hQ",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.7099688,
+     "lon": -46.8246312,
+     "place_id": "ChIJZUTpWtMqtpQREpXji-qD8hQ"
+    },
+    {
+     "name": "Igrejinha da Pedra (Zarif)",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Igrejinha+Da+Pedra+%28Zarif%29&query_place_id=ChIJrxn4wDvVyZQRajT0cUigNYI",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.778155899999998,
+     "lon": -46.7647561,
+     "place_id": "ChIJrxn4wDvVyZQRajT0cUigNYI"
+    },
+    {
+     "name": "Praça e Lago do Orpheu",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+e+Lago+Do+Orpheu&query_place_id=ChIJMzRDgP8rtpQRGfLeTyAXL_M",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.7120596,
+     "lon": -46.824107999999995,
+     "place_id": "ChIJMzRDgP8rtpQRGfLeTyAXL_M"
+    },
+    {
+     "name": "Praça Vale da Grama",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Vale+da+Grama&query_place_id=ChIJ6bE1JAArtpQRHIm2jQ8JfYQ",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.7106377,
+     "lon": -46.820045799999995,
+     "place_id": "ChIJ6bE1JAArtpQRHIm2jQ8JfYQ"
+    }
+   ],
+   "source": "Google Maps",
+   "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
+  },
   "visit": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
+   "fetched_at": "2026-12-27T13:16:57.421Z",
    "items": [
     {
      "kind": "guia",
@@ -282,11 +458,48 @@
    "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
    "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
    "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
-   "total_in_cnuc": 3576
+   "total_in_cnuc": 3576,
+   "stale": true
   },
   "news": {
-   "fetched_at": "2026-12-09T13:20:27.380Z",
-   "items": []
+   "fetched_at": "2026-12-27T13:16:57.421Z",
+   "items": [
+    {
+     "title": "Previsão do tempo hoje para São Sebastião da Grama (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPOUYxc2tVMmYzUnZ3WWlGVFQ2ajNYa3J3Y0FIU2Z0bW4tLUlSNElEYnlwaVBhX0RFTE1iR0RjUm5qTUstN2kzT2JnNmIxbkhCcElxUl8zQW55bHRRY0ZuRkg2MGplVWlkeGZQUlZYQ0R4RmZaSHQwQ3RrTUFVWTk3UjdPQjFhVUtNc25LRE1SZklRQkQ1ZTdHZHZSbkNkMWRaaTdqSWthNXp5T3F4dlpGbGZobTlEMUs1RTBodmNyYVo1UGJZallRUFRINXk0c2hObTAzS2JBUFZSNEdYNVQtZzJzNzBNWU9RVEU4QVV0UHlxaEc5alQzQnd4TF91TXQ0c2MtV3F4bi10c1hfMDNjS0tWWk1USlFVZXA3RHdnYTR1N3h60gGzAkFVX3lxTFAtbnk4Y1Y5bTBlZkFFLVFGeHBHR3M3X2JlVG03M2Vqd19fNThaeDUzQ1VwdlJ0MWZfQjZ3bGlTZ0ZjUGp0bmJxejlhLXQ0c21hV1lfeGdQRkExaUdiczNST0ZURFQtSVVzdEstbHRoZmVFZ1FSbWhzSXo3dUk5RFYyaHpad2tMR1RYVVhZN0VkRzhaOEtTTlF6ZER5TWNjYTIwOHYyVDZWLTlxVnZoZ2NabGNBOXplVmhGU09ObkFHU2c3dXBjSVc5ZWhZYlFZSmVfaGJ3MmQ5cUhuU2gzQmtUcVZiTUZHSTZCaWExaXE3V2o2NFFqZ3gzOXI3V1FSTEZHUW9oTlI5ekUybmliY3RxRHRXZWtucjJKUnhydHNHNTB3d2tkTjFSVG9yRnZOVGJsMUE?oc=5",
+     "source": "G1",
+     "date": "2026-12-21",
+     "collected": false
+    },
+    {
+     "title": "Cultura",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Q3lGN2JwY1JhSU0waEtaZzhFMUhtODN4STFPMzJjLVA4ZWQ2Tkc2R1dFd0RtMDNnZzk2QlNlOUZ6TkJqODB2Zjk1NzhiX19oNm9VWXZJRDU1YVdRNXIyZHpVdTVtQzlSVFJCRVRCNXZ0SjJsTm1iajdRTEJmcDA?oc=5",
+     "source": "Prefeitura de São Sebastião da Grama",
+     "date": "2026-11-24",
+     "collected": false
+    },
+    {
+     "title": "Administração do Cemitério",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWHN2MmNHaXpCcGxXZUJMeHVheGRLRnlrTEJ2VDNDem1YLWp2WEI5LXlwVFo2cldlOWpGOGI2LXVrUUdTcU9pTE8ybzR0ZGJ0eF90RWl2MUpDRzdwOXpCLVM2SWVNZTRhN2JOdVNBMW10R1Yzam1Wc3NkYUVHTFJxN0tUQS1FTDVwN0V0QjVKVFk4OGdRSmVOUw?oc=5",
+     "source": "Prefeitura de São Sebastião da Grama",
+     "date": "2026-11-24",
+     "collected": false
+    },
+    {
+     "title": "Carro capota na SP-207 entre São José do Rio Pardo e São Sebastião da Grama",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOTlFeUdqUzlpMUpydGdCLVQwU29mNjB2empiYVY4Q1VQSjVhN3ZXanh3RmlkcFozcmplV0VVX0xzdTBZRFBtbDRrUEhqWE5yQ0hSRXdzZTR3SjMxLWkyNERhRnEtNFN0MHltNmd0WFo2YURKQ0lXT0NEZTZJZTJDdXdoMzRfZGpINHVEWlF0ZnQ3akJ0WWttbUlhMmZqT3RTM0lv?oc=5",
+     "source": "onda poços",
+     "date": "2026-11-01",
+     "collected": false
+    },
+    {
+     "title": "Poupatempo Móvel atende Cesário Lange e São Sebastião da Grama nesta semana",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGs4UUE5N3NXZXFqRHFhRnF2ZUtfZ1dPTUlsTmt1SGhyeDNMYjVkRlVtTzhzYUpTaUVZSi1ZTmZyMkxITzVCR0VidFZsMktiVUhhS2lCZXNWOGpQT1J3S0lfYUpRcXFLUXNLWV9MTDlnN05UZWNSNldYN2M3MW5lNDZQMVBLTFNVdDBlcE41OGo1YklKTmJvcTkwR2U1T0o3Vmc?oc=5",
+     "source": "agenciasp.sp.gov.br",
+     "date": "2026-10-26",
+     "collected": false
+    }
+   ]
   }
  },
  "status": [
@@ -300,6 +513,10 @@
   },
   {
    "id": "photos",
+   "ok": true
+  },
+  {
+   "id": "inat",
    "ok": true
   },
   {
@@ -319,12 +536,20 @@
    "ok": true
   },
   {
+   "id": "osm",
+   "ok": false,
+   "error": "overpass: unavailable (skipped after earlier failure in this run)",
+   "kept_previous": false
+  },
+  {
    "id": "wikisections",
    "ok": true
   },
   {
    "id": "ibge",
-   "ok": true
+   "ok": false,
+   "error": "HTTP 403 https://apisidra.ibge.gov.br/values/t/4714/n6/3550803/v/all/p/last",
+   "kept_previous": true
   },
   {
    "id": "heritage",
@@ -341,9 +566,16 @@
    "skipped": true
   },
   {
+   "id": "osmplaces",
+   "ok": true
+  },
+  {
+   "id": "falls",
+   "ok": true
+  },
+  {
    "id": "gmapsplaces",
-   "ok": true,
-   "skipped": true
+   "ok": true
   },
   {
    "id": "visit",
@@ -351,7 +583,9 @@
   },
   {
    "id": "cnuc",
-   "ok": true
+   "ok": false,
+   "error": "fetch failed https://dados.mma.gov.br/dataset/unidadesdeconservacao",
+   "kept_previous": true
   },
   {
    "id": "news",
