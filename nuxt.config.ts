@@ -53,10 +53,13 @@ export default defineNuxtConfig({
   nitro: { devProxy: process.env.VO_DEV_API ? { '/api': { target: process.env.VO_DEV_API + '/api', changeOrigin: true } } : undefined, prerender: { routes: ['/', '/biblioteca', '/biblioteca/documentarios/prata-ativa', '/conta', '/focous', '/boletim', '/mapa', '/explorar', '/sobre', '/fontes', '/perguntas', '/soberania', '/privacidade', '/termos', '/jornal', '/videos', '/videos/10.12', '/videos/almg', '/videos/prata-ativa', '/radio', '/links', '/cameras', '/superficie-exposta', '/admin-superficie', '/contribuir', '/lugar', ...Object.values(agentRoutes.active).map((slug) => '/agente/' + slug), '/posts', '/post', '/pessoa', '/pessoas', '/oportunidades', '/editais', '/projetos', '/projetos/enviar', '/evento-12-dez', '/isso-me-afeta', '/leitor', '/boatos', '/agua-em-numeros', '/projeto', '/quem-bebe', '/curriculo', '/adicionar-pessoa', ...['caldas', 'pocos-de-caldas', 'aguas-da-prata', 'andradas', 'santa-rita-de-caldas', 'sao-joao-da-boa-vista', 'ibitiura-de-minas', 'bandeira-do-sul', 'divinolandia', 'santo-antonio-do-jardim', 'botelhos', 'sao-sebastiao-da-grama', 'vargem-grande-do-sul'].map((c) => '/municipio/' + c)], crawlLinks: false, ignore: ['/legacy'] } },
   hooks: {
     'build:manifest'(manifest) {
-      // Combining editions is optional. Do not fetch the PDF library until the
-      // reader uses the merge button; Vite still resolves the dynamic import.
-      for (const [id, chunk] of Object.entries(manifest)) {
-        if (chunk.isDynamicEntry && /(?:^|\/)pdf-lib\/es\/index\.js$/.test(id)) chunk.prefetch = false
+      // Every lazily imported chunk used to be marked for speculative prefetch, so each
+      // page downloaded 26-32 extra chunks (~450 KB) that the first paint never used.
+      // Route chunks are still prefetched on pointer/keyboard intent
+      // (experimental.defaults.nuxtLink.prefetchOn above); anything else now loads the
+      // moment a component actually imports it, which also covers pdf-lib on /boletim.
+      for (const chunk of Object.values(manifest)) {
+        if (chunk.isDynamicEntry) chunk.prefetch = false
       }
     },
     // Static hosts need real HTML files for direct profile links. Fetch only the
