@@ -153,3 +153,10 @@ node scripts/social/drafts-queue.mjs --push      # grava (API interna ou Supabas
 O `event_key` único é o que impede post repetido quando o gerador roda duas vezes no dia.
 O modo seco recusa rascunho com legenda vazia, imagem faltando, caminho de imagem público ou
 fonte sem URL, e recusa gravar num bucket que seja o mesmo do site.
+
+## JPEG por página
+
+Cada página sai em PNG e em JPEG (qualidade 90, 1080×1350, sRGB). O JPEG é o formato que a
+publicação automática no Instagram aceita; o PNG continua sendo o arquivo de trabalho e o que
+o caminho manual usa. O workflow instala o Pillow para isso. Sem Pillow, a rodada segue e só
+o PNG é gerado (`--no-jpeg` desliga a conversão de propósito).

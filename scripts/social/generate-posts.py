@@ -1001,6 +1001,19 @@ PARTICLES = {"de", "da", "do", "das", "dos", "e"}
 LEGAL_TAIL = re.compile(r"\s+(ltda|limitada|s\.?\s?a\.?|me|eireli|s/?a)\s*$", re.I)
 
 
+# SIGBM entrega o nome do empreendedor sem acento; estas palavras voltam acentuadas.
+OWNER_WORDS = {
+    "Industrias": "Indústrias", "Mineracao": "Mineração", "Mineracoes": "Minerações",
+    "Decantacao": "Decantação", "Siderurgica": "Siderúrgica", "Metalurgica": "Metalúrgica",
+    "Ceramica": "Cerâmica", "Quimica": "Química", "Mecanica": "Mecânica",
+    "Construcoes": "Construções", "Comercio": "Comércio", "Distribuicao": "Distribuição",
+    "Fundicao": "Fundição", "Extracao": "Extração", "Navegacao": "Navegação",
+    "Participacoes": "Participações", "Servicos": "Serviços", "Tecnica": "Técnica",
+    "Agropecuaria": "Agropecuária", "Agua": "Água", "Minerios": "Minérios",
+    "Minerais": "Minerais", "Calcario": "Calcário", "Fertilizantes": "Fertilizantes",
+}
+
+
 def _owner(owner):
     """Nome do empreendedor como está no SIGBM, só arrumado: sem cortar a empresa."""
     o = re.sub(r"\s+", " ", (owner or "").strip())
@@ -1020,7 +1033,8 @@ def _owner(owner):
             out.append(tok.capitalize())
         else:
             out.append(tok)
-    return "".join(out).strip(" ,-")
+    name = "".join(out).strip(" ,-")
+    return " ".join(OWNER_WORDS.get(w, w) for w in name.split(" "))
 
 
 def _registry():
@@ -1484,7 +1498,7 @@ def page_dams_detail(ev, label, photo, total, no=2):
     rej = [x for x in dams if (x.get("structure") or "").lower().startswith("rejeito")]
     mid = []
     if len(owners) == 1:
-        mid.append("Todas da " + owners.pop() + ".")
+        mid.append("Todas são da " + owners.pop() + ":")
     parts = []
     if sed:
         parts.append(f"{len(sed)} guarda{'m' if len(sed) > 1 else ''} sedimentos")
@@ -1949,6 +1963,19 @@ def shoot(html_path, png_path):
     return size
 
 
+def to_jpeg(png_path, quality=90):
+    """JPEG de cada página: é o formato que a publicação no Instagram aceita (PNG só serve no caminho manual).
+    Falha de Pillow não derruba a rodada: sem Pillow, fica só o PNG e o aviso aparece no log."""
+    try:
+        from PIL import Image
+    except ImportError:
+        return None
+    jpg = png_path.with_suffix(".jpg")
+    with Image.open(png_path) as im:
+        im.convert("RGB").save(jpg, "JPEG", quality=quality, optimize=True, progressive=True, subsampling=0)
+    return jpg
+
+
 def layout_state(html_path):
     """O próprio Chrome diz se algo estourou o cartão (título, fatos, CTA)."""
     cmd = [chrome_bin(), "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
@@ -1989,6 +2016,8 @@ def main(argv=None):
     ap.add_argument("--force", action="store_true", help="refaz mesmo que o evento já esteja no índice")
     ap.add_argument("--list", action="store_true", help="só lista os eventos publicáveis")
     ap.add_argument("--keep-html", action="store_true", help="mantém o HTML de cada post para depurar")
+    ap.add_argument("--no-jpeg", action="store_true",
+                    help="não gera o JPEG de cada página (padrão: gera, é o formato que o Instagram aceita)")
     ap.add_argument("--publish-rede", action="store_true", help="publica na Rede do Vulcão (precisa de REDE_API_URL/REDE_TOKEN)")
     args = ap.parse_args(argv)
 
@@ -2032,8 +2061,9 @@ def main(argv=None):
                 html.write_text(phtml, encoding="utf-8")
                 target = out / (f"{post_id}.png" if len(pages) == 1 else f"{post_id}-{idx + 1}.png")
                 size = shoot(html, target)
+                jpg = to_jpeg(target) if not args.no_jpeg else None
                 state = layout_state(html)
-                shots.append((target.name, size, state))
+                shots.append((target.name, size, state, jpg.name if jpg else ""))
                 if state != "ok":
                     clean = False
             layout = "ok" if clean else "overflow"
@@ -2050,6 +2080,7 @@ def main(argv=None):
             "id": post_id, "key": ev["key"], "kind": ev["kind"], "kicker": ev["kicker"],
             "title": ev["headline"], "date": f"{day:%Y-%m-%d}", "png": shots[0][0],
             "images": [x[0] for x in shots],
+            "jpegs": [x[3] for x in shots if x[3]],
             "caption_file": f"{post_id}.txt", "caption": text,
             "source": ev["source"], "size": list(shots[0][1]), "layout": layout,
             "photo": (photo["credit"] if photo else ""), "status": "draft",

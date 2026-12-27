@@ -51,9 +51,14 @@ function rows(index) {
     const slug = p.slug || id.replace(/^\d{4}-\d{2}-\d{2}-/, '')
     const caption = (p.caption || (p.caption_file && existsSync(join(DIR, basename(p.caption_file)))
       ? readFileSync(join(DIR, basename(p.caption_file)), 'utf8') : '') || '').trim()
-    const pages = (p.images || [p.png]).filter(Boolean)
+    // JPEG por página: é o formato que a publicação no Instagram aceita. Quando o gerador
+    // ainda não gerou o JPEG, cai para o PNG (serve no caminho manual, não no automático).
+    const pngs = (p.images || [p.png]).filter(Boolean)
+    const jpgs = (p.jpegs || []).filter(Boolean)
+    const pages = jpgs.length === pngs.length && jpgs.length ? jpgs : pngs
+    const ext = pages === jpgs ? 'jpg' : 'png'
     const images = pages.map((f, i) => ({
-      src: `social-drafts/${id}/page-${i + 1}.png`,
+      src: `social-drafts/${id}/page-${i + 1}.${ext}`,
       alt_pt: `${p.title || id} (página ${i + 1} de ${pages.length})`,
       page: i + 1,
       _local: join(DIR, basename(f)),
