@@ -1,6 +1,9 @@
 <template>
   <div v-if="list.length" class="ia" :class="`ia-${variant}`">
-    <h3 v-if="variant === 'city'" class="mono ia-h">{{ t('Avisos meteorológicos do INMET') }}</h3>
+    <div class="ia-head">
+      <h3 class="mono ia-h">{{ t('Avisos meteorológicos do INMET') }}</h3>
+      <span v-if="variant === 'home'" class="mono ia-when">{{ t('região') }} · {{ t('atualizado em') }} {{ dt(data?.generated_at ?? null) }}</span>
+    </div>
     <ul class="ia-list">
       <li v-for="a in list" :key="`${a.id}-${a.when}`" :class="`ia-l${lvl(a)}`">
         <div class="ia-top">
@@ -43,7 +46,9 @@ const list = computed(() => {
 <style scoped>
 .ia { color: #efeae2; --acc: #ff6a3d; --hair: rgba(239, 234, 226, 0.22); --mut: #b9b2a5 }
 .ia-home { border: 1px solid var(--hair); border-radius: 14px; padding: clamp(1rem, 2.4vw, 1.6rem); background: rgba(12, 10, 9, 0.42) }
-.ia-h { margin: 0 0 0.9rem; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8125rem; color: var(--mut) }
+.ia-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 0.8rem; margin: 0 0 0.9rem }
+.ia-when { color: var(--mut); font-size: 0.75rem }
+.ia-h { margin: 0; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8125rem; color: var(--mut) }
 .ia-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem }
 .ia-list > li { border-left: 3px solid var(--hair); padding: 0.35rem 0 0.35rem 0.9rem }
 .ia-l3 { border-left-color: #e23b2e }
