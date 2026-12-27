@@ -183,7 +183,7 @@
         <ContributeBtn kind="noticia" city="Caldas" note="Estudo sobre água, solo e produção agrícola em Caldas" :text="t('Enviar um estudo ou registro')" sm />
         <h3 id="xp-clima-cop" class="display xp-h3">{{ cl('cop') }}</h3>
         <MoreList tag="ul" class="xp-notes" :n="4"><li v-for="f in CLIMA_COP" :key="f.pt.slice(0, 24)"><span>{{ pl(f) }} <CRefLinks :refs="f.ref" /></span></li></MoreList>
-        <figure class="xp-fig"><img :src="base + 'img/cop31-uganda-pavilion.webp'" width="1000" height="719" loading="lazy" decoding="async" :alt="t('Grupo de pessoas posando com exemplares do livro Digging Holes in Tomorrow diante de uma tela com o cartaz do lançamento, no Pavilhão de Uganda.')" /><figcaption>{{ t('Sessão presencial no Pavilhão de Uganda, COP31, Antalya. Foto fornecida por Tupã Levi.') }}</figcaption></figure>
+        <figure class="xp-fig"><img :src="base + 'img/cop31-uganda-pavilion.webp'" width="1000" height="719" loading="lazy" decoding="async" :alt="t('Grupo de pessoas posando com exemplares do livro Digging Holes in Tomorrow diante de uma tela com o cartaz do lançamento, no Pavilhão de Uganda.')" /><figcaption>{{ t('Sessão presencial no Pavilhão de Uganda, COP31, Turquia.') }}</figcaption></figure>
         <h4 class="display xp-h4">{{ CLIMA_COP_TXT.h[locale] }}</h4>
         <p class="xp-note">{{ CLIMA_COP_TXT.p[locale] }}</p>
         <div class="fs-row" :class="(order.indexOf(id) + 3) % 2 ? 'fs-l' : 'fs-r'"><FaunaSil :id="SPC[(5 * order.indexOf(id) + 3) % 7]" /></div>

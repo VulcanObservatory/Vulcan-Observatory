@@ -492,7 +492,7 @@ export const EN: Record<string, string> = {
  "O que os autores dizem sobre pressão e proteção": "What the authors say about pressure and protection",
  "Enviar um estudo ou registro": "Send a study or record",
  "Grupo de pessoas posando com exemplares do livro Digging Holes in Tomorrow diante de uma tela com o cartaz do lançamento, no Pavilhão de Uganda.": "A group of people posing with copies of the book Digging Holes in Tomorrow in front of a screen showing the launch poster, at the Uganda Pavilion.",
- "Sessão presencial no Pavilhão de Uganda, COP31, Antalya. Foto fornecida por Tupã Levi.": "In-person session at the Uganda Pavilion, COP31, Antalya. Photo provided by Tupã Levi.",
+ "Sessão presencial no Pavilhão de Uganda, COP31, Turquia.": "In-person session at the Uganda Pavilion, COP31, Turkey.",
  "Segundo Neves et al. (2018), apenas uma pequena área do planalto é protegida pelo Jardim Botânico de Poços de Caldas, com espécies criticamente ameaçadas.": "According to Neves et al. (2018), only a small area of the plateau is protected by the Poços de Caldas Botanical Garden, with critically endangered species.",
  "Ver biodiversidade": "See biodiversity",
  "502 espécies de plantas na Serra da Pedra Branca": "502 plant species in the Serra da Pedra Branca",
