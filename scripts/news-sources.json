@@ -272,5 +272,14 @@
       "kind": "agência federal",
       "pages": 4
     }
+  ],
+  "listas": [
+    {
+      "id": "defesa-civil-mg",
+      "name": "Defesa Civil de Minas Gerais",
+      "url": "https://www.mg.gov.br/defesacivil/noticias",
+      "kind": "defesa civil estadual",
+      "pages": 2
+    }
   ]
 }

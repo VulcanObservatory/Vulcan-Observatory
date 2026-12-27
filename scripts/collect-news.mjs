@@ -52,6 +52,31 @@ async function gather(queries, log) {
   return items
 }
 
+// Drupal news listings (mg.gov.br): no RSS either, so read the cards. Title, summary and the ISO date are all in
+// the markup; the source keeps its own name so the health line shows it separately.
+async function gatherListas(health) {
+  const items = []
+  for (const s of cfg.listas ?? []) {
+    let n = 0
+    try {
+      for (let pg = 0; pg < (s.pages ?? 1); pg++) {
+        const html = await fetchText(`${s.url}${pg ? `?page=${pg}` : ''}`, { init: { headers: { 'user-agent': UA_BROWSER } } })
+        for (const a of html.split('class="card-ultimas-noticias"').slice(1)) {
+          const link = (a.match(/href="([^"]+)"/) ?? [])[1]
+          const title = decodeEntities((a.match(/class="titulo">([\s\S]*?)<\/div>/) ?? [])[1] ?? '').replace(/<[^>]+>/g, '').trim()
+          const desc = decodeEntities((a.match(/class="descricao">([\s\S]*?)<\/div>/) ?? [])[1] ?? '').replace(/<[^>]+>/g, '').trim()
+          const iso = (a.match(/<time[^>]*datetime="([^"]+)"/) ?? [])[1]
+          if (!link || !title || !iso || isNaN(Date.parse(iso))) continue
+          items.push({ title, link, snippet: desc, published_at: new Date(iso).toISOString(), source: s.name, via: 'portal', feed_url: s.url }); n++
+        }
+        await sleep(1200)
+      }
+      health.push({ id: s.id, name: s.name, url: s.url, kind: s.kind, status: n ? 'ok' : 'sem itens recentes', items: n })
+    } catch (e) { health.push({ id: s.id, name: s.name, url: s.url, kind: s.kind, status: 'falhou', items: 0, note: String(e.message ?? e) }) }
+  }
+  return items
+}
+
 // gov.br portals (Plone) have no RSS for some agencies: read the public news listing (robots.txt allows it), 30 per page, 1.5 s apart.
 async function gatherPlone(health) {
   const items = []
@@ -105,7 +130,7 @@ export async function collectNews() {
     kept.push({ id: idOf(c), type: 'noticia', name: c.title, title: c.title, url: c.link, published_at: c.published_at, city: s.primary, cities: s.cities, temas: s.themes, score: Math.round(s.score * 10) / 10, tier: d.tier, verified: false, source: { name: c.source, url: c.feed_url ?? c.link, collected_at: now, via: c.via } })
   }
   // Round 1
-  const pool = [...await gatherFeeds(health), ...await gatherPlone(health), ...await gather(cfg.queries.core, searchLog), ...await gather(cfg.official.map((o) => o.q), searchLog)]
+  const pool = [...await gatherFeeds(health), ...await gatherPlone(health), ...await gatherListas(health), ...await gather(cfg.queries.core, searchLog), ...await gather(cfg.official.map((o) => o.q), searchLog)]
   for (const c of pool) { const o = cfg.official.find((x) => c.source_url && c.source_url.includes(x.site) && x.city); if (o) { c.municipal = o.city; c.source = o.name } else { const o2 = cfg.official.find((x) => c.source_url && c.source_url.includes(x.site) && x.site !== 'gov.br'); if (o2) c.source = o2.name } }
   health.push(...cfg.official.map((o) => { const n = pool.filter((c) => c.source === o.name).length; return { id: 'off-' + o.site, name: o.name, url: 'https://' + o.site, kind: o.kind, status: n ? 'ok' : 'sem itens recentes', items: n } }))
   const cands = [...pool]
