@@ -23,7 +23,7 @@ try {
 } catch (e) { health.push({ id: 'eg-maps', name: 'EG-Maps (Mapa Cultura, Floresta Ativista, ANM)', url: 'https://guardioesdaterra.github.io/EG-Maps/vulcan-observatory/', kind: 'dados da organização', status: 'falhou, mantendo dados anteriores', items: 0, note: String(e.message ?? e) }) }
 // ANM dam bulletin: on failure the previous file stays.
 try { const d = await collectDam(); writeFileSync('public/data/dam-board.json', JSON.stringify(d)); health.push({ id: 'anm-barragens', name: 'ANM, boletim mensal de barragens', url: d.source.url, kind: 'dado oficial', status: 'ok', items: d.region_dams.length }) }
-catch (e) { health.push({ id: 'anm-barragens', name: 'ANM, boletim mensal de barragens', url: 'https://www.gov.br/anm/pt-br/assuntos/barragens/boletim-de-barragens-de-mineracao', kind: 'dado oficial', status: 'falhou', items: 0 }) }
+catch (e) { console.error('anm-barragens:', e.message); health.push({ id: 'anm-barragens', name: 'ANM, boletim mensal de barragens', url: 'https://www.gov.br/anm/pt-br/assuntos/barragens/boletim-de-barragens-de-mineracao', kind: 'dado oficial', status: 'falhou, mantendo dados anteriores', items: 0, note: String(e.message ?? e) }) }
 // Keep older headlines of a feed that failed today.
 const failed = new Set(r.health.filter((h) => h.status === 'falhou').map((h) => h.name))
 rss.push(...prev.filter((x) => x.type === 'noticia' && failed.has(x.source.name)))
