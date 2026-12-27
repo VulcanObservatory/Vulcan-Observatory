@@ -8,6 +8,9 @@ concurrency: { group: jornal-data, cancel-in-progress: false }
 jobs:
   snapshot:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      commit: ${{ steps.commit.outputs.commit }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
@@ -17,15 +20,36 @@ jobs:
         run: node scripts/jornal/backfill.mjs
       - name: Snapshot e diff de hoje
         run: node scripts/jornal/snapshot.mjs
-      - name: Commit
+      - name: Commit when changed
+        id: commit
         run: |
+          echo "changed=0" >> "$GITHUB_OUTPUT"
           git config user.name guardioesdaterra
           git config user.email guardioesdaterra@users.noreply.github.com
           git add jornal
-          git diff --cached --quiet || (git commit -m "jornal: snapshot e diff diário" && git pull --rebase && git push)
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "jornal: snapshot e diff diário"
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git rebase -X theirs "origin/$GITHUB_REF_NAME" || { git rebase --abort; exit 1; }
+            if git push; then pushed=1; break; fi
+            sleep $((i * 5))
+          done
+          [ "$pushed" = 1 ] || exit 1
+          echo "changed=1" >> "$GITHUB_OUTPUT"
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Cópia no R2
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           AWS_DEFAULT_REGION: auto
         run: aws s3 sync jornal/ "s3://${{ secrets.R2_BUCKET }}/jornal/vulcan/data/" --exclude "out/*" --endpoint-url "https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com"
+  # O push do coletor usa o token do Actions, que não reaciona workflows.
+  # Sem este job, o site continuaria com os dados antigos até o próximo push de código.
+  deploy:
+    needs: snapshot
+    if: needs.snapshot.outputs.changed == '1'
+    uses: ./.github/workflows/deploy.yml
+    with: { ref: '${{ needs.snapshot.outputs.commit }}' }
+    permissions: { contents: read, pages: write, id-token: write }

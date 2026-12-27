@@ -12,6 +12,9 @@ concurrency: { group: jornal-data, cancel-in-progress: false }
 jobs:
   issue:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      commit: ${{ steps.commit.outputs.commit }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
@@ -36,12 +39,25 @@ jobs:
         env: { CHROME_BIN: google-chrome }
       - uses: actions/upload-artifact@v4
         with: { name: jornal-pdf, path: jornal/out/*.pdf }
-      - name: Commit
+      - name: Commit when changed
+        id: commit
         run: |
+          echo "changed=0" >> "$GITHUB_OUTPUT"
           git config user.name guardioesdaterra
           git config user.email guardioesdaterra@users.noreply.github.com
           git add jornal/snapshots jornal/diffs jornal/series.json jornal/state*.json jornal/CHANGELOG.md jornal/issues public/jornal
-          git diff --cached --quiet || (git commit -m "jornal: edição ${{ steps.p.outputs.kind }} ${{ steps.p.outputs.end }}" && git pull --rebase && git push)
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "jornal: edição nova"
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git rebase -X theirs "origin/$GITHUB_REF_NAME" || { git rebase --abort; exit 1; }
+            if git push; then pushed=1; break; fi
+            sleep $((i * 5))
+          done
+          [ "$pushed" = 1 ] || exit 1
+          echo "changed=1" >> "$GITHUB_OUTPUT"
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Publicar no R2
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
@@ -51,3 +67,11 @@ jobs:
           EP="https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com"
           aws s3 cp public/jornal/ "s3://${{ secrets.R2_BUCKET }}/jornal/vulcan/issues/" --recursive --endpoint-url "$EP"
           aws s3 sync jornal/ "s3://${{ secrets.R2_BUCKET }}/jornal/vulcan/data/" --exclude "out/*" --endpoint-url "$EP"
+  # O push do coletor usa o token do Actions, que não reaciona workflows.
+  # Sem este job, o site continuaria com os dados antigos até o próximo push de código.
+  deploy:
+    needs: issue
+    if: needs.issue.outputs.changed == '1'
+    uses: ./.github/workflows/deploy.yml
+    with: { ref: '${{ needs.issue.outputs.commit }}' }
+    permissions: { contents: read, pages: write, id-token: write }
