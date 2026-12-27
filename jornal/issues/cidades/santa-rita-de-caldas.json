@@ -3,6 +3,31 @@
  "city_name": "Santa Rita de Caldas",
  "issues": [
   {
+   "id": "santa-rita-de-caldas-weekly-2026-12-27",
+   "kind": "weekly",
+   "number": 4,
+   "city": "santa-rita-de-caldas",
+   "city_name": "Santa Rita de Caldas",
+   "label": "21 de dezembro a 27 de dezembro de 2026 (semana)",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "complete": true,
+   "data_as_of": "2026-12-27",
+   "pages": 4,
+   "headline": {
+    "noticias": 4,
+    "noticias_periodo": 2,
+    "camara": 10,
+    "cultura": 2
+   },
+   "file": "jornal-vulcao-santa-rita-de-caldas-weekly-2026-12-27.pdf",
+   "bytes": 763706,
+   "html": "jornal-vulcao-santa-rita-de-caldas-weekly-2026-12-27.html",
+   "data_json": "jornal-vulcao-santa-rita-de-caldas-weekly-2026-12-27.json",
+   "data_csv": "jornal-vulcao-santa-rita-de-caldas-weekly-2026-12-27.csv",
+   "generated_at": "2026-12-27T17:28:37.137Z"
+  },
+  {
    "id": "santa-rita-de-caldas-weekly-2026-12-20",
    "kind": "weekly",
    "number": 3,

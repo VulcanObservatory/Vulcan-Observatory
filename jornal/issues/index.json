@@ -1,6 +1,35 @@
 {
  "issues": [
   {
+   "id": "weekly-2026-12-27",
+   "kind": "weekly",
+   "number": 4,
+   "label": "21 de dezembro a 27 de dezembro de 2026 (semana)",
+   "start": "2026-12-21",
+   "window_start": "2026-12-21",
+   "end": "2026-12-27",
+   "complete": true,
+   "base": "2026-12-20",
+   "compare_since": "2026-12-20",
+   "partial_window": false,
+   "data_as_of": "2026-12-27",
+   "pages": 7,
+   "headline_metrics": {
+    "processos": 2047,
+    "terras_raras": 236,
+    "noticias": 222
+   },
+   "diff": {
+    "processos_novos": 0,
+    "processos_saidas": 0,
+    "fase_mudou": 0,
+    "noticias_novas": 104
+   },
+   "file": "jornal-vulcao-weekly-2026-12-27.pdf",
+   "bytes": 3077261,
+   "generated_at": "2026-12-27T17:28:32.230Z"
+  },
+  {
    "id": "weekly-2026-12-20",
    "kind": "weekly",
    "number": 3,

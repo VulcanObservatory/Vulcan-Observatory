@@ -3,6 +3,31 @@
  "city_name": "Divinolândia",
  "issues": [
   {
+   "id": "divinolandia-weekly-2026-12-27",
+   "kind": "weekly",
+   "number": 4,
+   "city": "divinolandia",
+   "city_name": "Divinolândia",
+   "label": "21 de dezembro a 27 de dezembro de 2026 (semana)",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "complete": true,
+   "data_as_of": "2026-12-27",
+   "pages": 4,
+   "headline": {
+    "noticias": 10,
+    "noticias_periodo": 2,
+    "camara": 0,
+    "cultura": 0
+   },
+   "file": "jornal-vulcao-divinolandia-weekly-2026-12-27.pdf",
+   "bytes": 760781,
+   "html": "jornal-vulcao-divinolandia-weekly-2026-12-27.html",
+   "data_json": "jornal-vulcao-divinolandia-weekly-2026-12-27.json",
+   "data_csv": "jornal-vulcao-divinolandia-weekly-2026-12-27.csv",
+   "generated_at": "2026-12-27T17:28:41.125Z"
+  },
+  {
    "id": "divinolandia-weekly-2026-12-20",
    "kind": "weekly",
    "number": 3,

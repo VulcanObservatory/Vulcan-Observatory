@@ -3,6 +3,31 @@
  "city_name": "São Sebastião da Grama",
  "issues": [
   {
+   "id": "sao-sebastiao-da-grama-weekly-2026-12-27",
+   "kind": "weekly",
+   "number": 4,
+   "city": "sao-sebastiao-da-grama",
+   "city_name": "São Sebastião da Grama",
+   "label": "21 de dezembro a 27 de dezembro de 2026 (semana)",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "complete": true,
+   "data_as_of": "2026-12-27",
+   "pages": 4,
+   "headline": {
+    "noticias": 6,
+    "noticias_periodo": 1,
+    "camara": 0,
+    "cultura": 1
+   },
+   "file": "jornal-vulcao-sao-sebastiao-da-grama-weekly-2026-12-27.pdf",
+   "bytes": 753275,
+   "html": "jornal-vulcao-sao-sebastiao-da-grama-weekly-2026-12-27.html",
+   "data_json": "jornal-vulcao-sao-sebastiao-da-grama-weekly-2026-12-27.json",
+   "data_csv": "jornal-vulcao-sao-sebastiao-da-grama-weekly-2026-12-27.csv",
+   "generated_at": "2026-12-27T17:28:44.090Z"
+  },
+  {
    "id": "sao-sebastiao-da-grama-weekly-2026-12-20",
    "kind": "weekly",
    "number": 3,
