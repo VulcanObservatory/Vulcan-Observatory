@@ -2,6 +2,7 @@
   <main>
     <PageHead num="" :kicker="t('Oportunidades')" :title="t('Oportunidades')" :lede="t('Editais, vagas, oficinas, chamadas e parcerias para quem faz cultura e território no planalto. Cada item traz o link oficial.')" />
     <div class="op-body">
+      <p><NuxtLink to="/editais" class="btn line">{{ t('Ver painel de editais') }}</NuxtLink></p>
       <div class="filters" role="search">
         <select v-model="kind" :aria-label="t('Tipo')"><option value="">{{ t('Todos os tipos') }}</option><option v-for="k in kinds" :key="k" :value="k">{{ t(KIND[k] || k) }}</option></select>
         <select v-model="area" :aria-label="t('Área')"><option value="">{{ t('Todas as áreas') }}</option><option v-for="a in areas" :key="a">{{ a }}</option></select>

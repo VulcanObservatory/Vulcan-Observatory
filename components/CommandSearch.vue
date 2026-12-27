@@ -81,6 +81,7 @@ const base = computed<Item[]>(() => {
     { id: 'agua', g: F, label: L('Água em números', 'Water in numbers'), to: '/agua-em-numeros', icon: ICON.drop, kw: 'agua water numeros numbers reservatorio' },
     { id: 'quembebe', g: F, label: L('Quem bebe?', 'Who drinks?'), to: '/quem-bebe', icon: ICON.cup, kw: 'quem bebe who drinks agua captacao' },
     { id: 'boatos', g: F, label: L('Boatos', 'Rumors'), to: '/boatos', icon: ICON.shield, kw: 'boatos rumors fake checagem fact check' },
+    { id: 'editais', g: F, label: L('Editais', 'Open calls'), to: '/editais', icon: ICON.brief, kw: 'edital editais grants open calls pnab proac icms fomento' },
     { id: 'oport', g: F, label: L('Oportunidades', 'Opportunities'), to: '/oportunidades', icon: ICON.brief, kw: 'oportunidades opportunities trabalho editais jobs' },
     { id: 'perguntas', g: F, label: L('Perguntas', 'Questions'), to: '/perguntas', icon: ICON.help, kw: 'perguntas questions respostas requerimentos camara' },
     { id: 'boletim', g: A, label: L('Montar meu boletim', 'Build my bulletin'), to: '/boletim', icon: ICON.mail, kw: 'boletim bulletin newsletter cidade' },

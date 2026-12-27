@@ -1,0 +1,17 @@
+name: Conferir fontes dos editais
+on:
+  schedule:
+    - cron: '21 10 * * *'
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: audit-editais, cancel-in-progress: false }
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test utils/editais.test.mjs
+      - run: node scripts/audit-editais.mjs >> "$GITHUB_STEP_SUMMARY"
