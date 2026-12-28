@@ -10,6 +10,27 @@ Plataforma aberta do Planalto Alcalino: Caldas, Poços de Caldas, Águas da Prat
 ## Regras de coleta
 Só fontes públicas e permitidas. Sem texto integral de notícias. Sem telefone ou e-mail pessoal. Falha de uma fonte não derruba as outras.
 
+## Aplicativos (Android, iOS, desktop)
+
+O site também instala como app. Cada plataforma tem seu próprio repositório,
+construído só no CI; os binários saem na release **apps** deste repositório, como
+arquivos reais (sem zip).
+
+| Plataforma | Repositório | Arquivos |
+| --- | --- | --- |
+| Android | [vulcan-android](https://github.com/VulcanObservatory/vulcan-android) | `.apk` (instala direto) e `.aab` |
+| iOS | [vulcan-ios](https://github.com/VulcanObservatory/vulcan-ios) | `.ipa` sem assinatura (Xcode ou AltStore) |
+| Windows, macOS e Linux | [vulcan-desktop](https://github.com/VulcanObservatory/vulcan-desktop) | instalador e `.msi`, `.dmg`, `.AppImage` e `.deb` |
+
+Baixar: [release apps](https://github.com/VulcanObservatory/Vulcan-Observatory/releases/tag/apps)
+
+Cada push na `master` dispara `.github/workflows/apps.yml`, que pede a
+reconstrução dos três repositórios; cada um publica de volta nesta release.
+
+A parte de GitHub Pages (site estático gerado pelo Nuxt) fica em
+[vulcanobservatory.github.io](https://github.com/VulcanObservatory/vulcanobservatory.github.io)
+e é publicada em <https://vulcanobservatory.github.io/>.
+
 ## Desenvolvimento
     pnpm install
     pnpm dev          # http://localhost:3000/Vulcan-Observatory/
