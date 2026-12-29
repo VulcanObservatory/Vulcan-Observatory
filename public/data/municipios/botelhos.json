@@ -1,0 +1,1021 @@
+{
+ "slug": "botelhos",
+ "name": "Botelhos",
+ "uf": "MG",
+ "ibge": 3108404,
+ "lat": -21.6424,
+ "lon": -46.3937,
+ "generated_at": "2026-12-28T21:14:13.402Z",
+ "blocks": {
+  "wikipedia": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "title": "Botelhos",
+   "description": "município brasileiro do estado de Minas Gerais",
+   "extract": "Botelhos é um município brasileiro do sul do estado de Minas Gerais, na Região Sudeste do país. Localiza-se a oeste da capital do estado, distando, desta, cerca de 455 km. Ocupa uma área de 333.666 km² e sua população em 2022 era de 14 828 habitantes.",
+   "url": "https://pt.wikipedia.org/wiki/Botelhos",
+   "revised": "2026-11-24",
+   "license": "CC BY-SA 4.0",
+   "en": {
+    "extract": "Botelhos is a municipality in the state of Minas Gerais in the Southeast region of Brazil.",
+    "url": "https://en.wikipedia.org/wiki/Botelhos"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Matriz_S%C3%A3o_Jos%C3%A9_Botelhos_MG.png/330px-Matriz_S%C3%A3o_Jos%C3%A9_Botelhos_MG.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "page": "https://pt.wikipedia.org/wiki/Botelhos"
+   }
+  },
+  "wikidata": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "qid": "Q1756413",
+   "url": "https://www.wikidata.org/wiki/Q1756413",
+   "population": {
+    "value": 15141,
+    "year": 2025
+   },
+   "area_km2": 333.666,
+   "elevation_m": 956,
+   "website": "http://www.botelhos.mg.gov.br",
+   "ibge": "3108404",
+   "license": "CC0"
+  },
+  "photos": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [
+    {
+     "title": "Fórum de Botelhos 01.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/F%C3%B3rum_de_Botelhos_01.jpg/960px-F%C3%B3rum_de_Botelhos_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:F%C3%B3rum_de_Botelhos_01.jpg",
+     "author": "Ernani Zimmermann Viana",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2017-10-27 15:56:37",
+     "description": "Sede da comarca do município de Botelhos, Minas Gerais."
+    },
+    {
+     "title": "Praça Botelhos 02.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Pra%C3%A7a_Botelhos_02.jpg/960px-Pra%C3%A7a_Botelhos_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_Botelhos_02.jpg",
+     "author": "Ernani Zimmermann Viana",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2017-11-24 17:14:58",
+     "description": "Praça Gabriel Botelho em Botelhos"
+    },
+    {
+     "title": "Praça Botelhos 01.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pra%C3%A7a_Botelhos_01.jpg/960px-Pra%C3%A7a_Botelhos_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_Botelhos_01.jpg",
+     "author": "Ernani Zimmermann Viana",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2017-11-24 17:15:05",
+     "description": "Praça Gabriel Botelho em Botelhos"
+    },
+    {
+     "title": "Praça Gabriel Botelho 5.png",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Pra%C3%A7a_Gabriel_Botelho_5.png/960px-Pra%C3%A7a_Gabriel_Botelho_5.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_Gabriel_Botelho_5.png",
+     "author": "Ernani Zimmermann Viana",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2018-01-18",
+     "description": "Praça Gabriel Botelho em Botelhos MG"
+    },
+    {
+     "title": "Praça Gabriel Botelho.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Pra%C3%A7a_Gabriel_Botelho.jpg/960px-Pra%C3%A7a_Gabriel_Botelho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_Gabriel_Botelho.jpg",
+     "author": "Ernani Zimmermann Viana",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2018-01-17 16:18:08",
+     "description": "Praça Gabriel Botelho em Botelhos."
+    },
+    {
+     "title": "Igreja Matriz Nossa Senhora Aparecida.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Igreja_Matriz_Nossa_Senhora_Aparecida.jpg/960px-Igreja_Matriz_Nossa_Senhora_Aparecida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Igreja_Matriz_Nossa_Senhora_Aparecida.jpg",
+     "author": "Andrelina Silva",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "date": "2018-10-04",
+     "description": "Igreja Matriz Nossa Senhora Aparecida em Bandeira do Sul."
+    },
+    {
+     "title": "ISS043-E-294550 - View of Earth.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/ISS043-E-294550_-_View_of_Earth.jpg/960px-ISS043-E-294550_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ISS043-E-294550_-_View_of_Earth.jpg",
+     "author": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
+     "license": "Public domain",
+     "license_url": null,
+     "date": "2015-06-08 17:11:05",
+     "description": "View of Earth taken during ISS Expedition 43."
+    },
+    {
+     "title": "ISS043-E-294551 - View of Earth.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/ISS043-E-294551_-_View_of_Earth.jpg/960px-ISS043-E-294551_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ISS043-E-294551_-_View_of_Earth.jpg",
+     "author": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
+     "license": "Public domain",
+     "license_url": null,
+     "date": "2015-06-08 17:11:05",
+     "description": "View of Earth taken during ISS Expedition 43."
+    },
+    {
+     "title": "ISS043-E-294552 - View of Earth.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/ISS043-E-294552_-_View_of_Earth.jpg/960px-ISS043-E-294552_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ISS043-E-294552_-_View_of_Earth.jpg",
+     "author": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
+     "license": "Public domain",
+     "license_url": null,
+     "date": "2015-06-08 17:11:05",
+     "description": "View of Earth taken during ISS Expedition 43."
+    },
+    {
+     "title": "ISS058-E-17333 - View of Earth.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/ISS058-E-17333_-_View_of_Earth.jpg/960px-ISS058-E-17333_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ISS058-E-17333_-_View_of_Earth.jpg",
+     "author": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+     "license": "Public domain",
+     "license_url": null,
+     "date": "2019-02-17 22:05:04",
+     "description": "View of Earth taken during ISS Expedition 58."
+    },
+    {
+     "title": "ISS058-E-17331 - View of Earth.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/ISS058-E-17331_-_View_of_Earth.jpg/960px-ISS058-E-17331_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ISS058-E-17331_-_View_of_Earth.jpg",
+     "author": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+     "license": "Public domain",
+     "license_url": null,
+     "date": "2019-02-17 22:05:03",
+     "description": "View of Earth taken during ISS Expedition 58."
+    },
+    {
+     "title": "ISS058-E-17334 - View of Earth.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/ISS058-E-17334_-_View_of_Earth.jpg/960px-ISS058-E-17334_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ISS058-E-17334_-_View_of_Earth.jpg",
+     "author": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+     "license": "Public domain",
+     "license_url": null,
+     "date": "2019-02-17 22:05:04",
+     "description": "View of Earth taken during ISS Expedition 58."
+    },
+    {
+     "title": "ISS058-E-17332 - View of Earth.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/ISS058-E-17332_-_View_of_Earth.jpg/960px-ISS058-E-17332_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ISS058-E-17332_-_View_of_Earth.jpg",
+     "author": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+     "license": "Public domain",
+     "license_url": null,
+     "date": "2019-02-17 22:05:03",
+     "description": "View of Earth taken during ISS Expedition 58."
+    },
+    {
+     "title": "ISS065-E-363323 - View of Earth.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/ISS065-E-363323_-_View_of_Earth.jpg/960px-ISS065-E-363323_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ISS065-E-363323_-_View_of_Earth.jpg",
+     "author": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
+     "license": "Public domain",
+     "license_url": null,
+     "date": "2021-09-07 22:18:33",
+     "description": "View of Earth taken during ISS Expedition 65."
+    },
+    {
+     "title": "ISS065-E-363324 - View of Earth.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/ISS065-E-363324_-_View_of_Earth.jpg/960px-ISS065-E-363324_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ISS065-E-363324_-_View_of_Earth.jpg",
+     "author": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
+     "license": "Public domain",
+     "license_url": null,
+     "date": "2021-09-07 22:18:34",
+     "description": "View of Earth taken during ISS Expedition 65."
+    }
+   ],
+   "license_note": "Wikimedia Commons: cada foto com autoria e licença própria",
+   "url": "https://commons.wikimedia.org/wiki/Special:NearBy#/coord/-21.6424,-46.3937"
+  },
+  "inat": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "place_id": 21734,
+   "place": "Botelhos, MG, BR",
+   "url": "https://www.inaturalist.org/observations?place_id=21734&quality_grade=research",
+   "species_url": "https://www.inaturalist.org/observations?place_id=21734&quality_grade=research&view=species",
+   "species_total": 22,
+   "observations_total": 25,
+   "by_group": {
+    "Aves": 3,
+    "Mammalia": 1,
+    "Reptilia": 0,
+    "Amphibia": 1,
+    "Insecta": 11,
+    "Plantae": 4,
+    "Fungi": 0,
+    "Arachnida": 3,
+    "Actinopterygii": 0
+   },
+   "quality": "grau pesquisa (identificação confirmada pela comunidade)",
+   "top": [
+    {
+     "name": "Dione juno",
+     "common": "Borboleta-do-Maracujá",
+     "count": 2,
+     "url": "https://www.inaturalist.org/taxa/130451",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/130915411/square.jpg",
+     "photo_credit": "(c) alain01789, some rights reserved (CC BY-NC-ND)",
+     "photo_license": "cc-by-nc-nd"
+    },
+    {
+     "name": "Quesada gigas",
+     "common": "Cigarra-Gigante",
+     "count": 2,
+     "url": "https://www.inaturalist.org/taxa/244024",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/43712580/square.jpeg",
+     "photo_credit": "(c) Pedro Alanis, some rights reserved (CC BY-NC), uploaded by Pedro Alanis",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Coereba flaveola",
+     "common": "Cambacica",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/10199",
+     "photo": "https://static.inaturalist.org/photos/207544720/square.jpg",
+     "photo_credit": "(c) Mason Maron, all rights reserved, uploaded by Mason Maron",
+     "photo_license": null
+    },
+    {
+     "name": "Myiozetetes similis",
+     "common": "Bentevizinho-de-penacho-vermelho",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/16842",
+     "photo": "https://static.inaturalist.org/photos/671056/square.jpg",
+     "photo_credit": "(c) Rolando Chavez, all rights reserved",
+     "photo_license": null
+    },
+    {
+     "name": "Ramphastos toco",
+     "common": "Tucano-toco",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/18793",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/63281117/square.jpg",
+     "photo_credit": "(c) Paul Steeves, some rights reserved (CC BY-NC), uploaded by Paul Steeves",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Apis mellifera",
+     "common": "Abelha-do-mel",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/47219",
+     "photo": "https://static.inaturalist.org/photos/2369526/square.jpg",
+     "photo_credit": "(c) Georges-Alexandre Cotnoir, all rights reserved, uploaded by Georges-Alexandre Cotnoir",
+     "photo_license": null
+    },
+    {
+     "name": "Solanum lycopersicum",
+     "common": "Tomate",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/51737",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/115407615/square.jpg",
+     "photo_credit": "(c) alexkehl, some rights reserved (CC BY-NC)",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Rhinella diptycha",
+     "common": "Sapo-boi",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/67107",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/5518079/square.jpeg",
+     "photo_credit": "(c) Luis Felipe Mayorga, some rights reserved (CC BY-NC), uploaded by Luis Felipe Mayorga",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Argiope argentata",
+     "common": "Aranha-de-Prata",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/67706",
+     "photo": "https://static.inaturalist.org/photos/4163887/square.jpg",
+     "photo_credit": "(c) Jon Church, all rights reserved, uploaded by Jon Church",
+     "photo_license": null
+    },
+    {
+     "name": "Lycosa erythrognatha",
+     "common": "Aranha-de-grama",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/83111",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/2123651/square.JPG",
+     "photo_credit": "(c) Nicolas Olejnik, some rights reserved (CC BY), uploaded by Nicolas Olejnik",
+     "photo_license": "cc-by"
+    },
+    {
+     "name": "Equus caballus",
+     "common": "Cavalo",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/209233",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/23672580/square.jpeg",
+     "photo_credit": "(c) copper, some rights reserved (CC BY-NC), uploaded by copper",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Coelosis biloba",
+     "common": null,
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/301499",
+     "photo": "https://static.inaturalist.org/photos/351593078/square.jpg",
+     "photo_credit": "(c) c_hutton, all rights reserved, uploaded by c_hutton",
+     "photo_license": null
+    }
+   ],
+   "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
+  },
+  "camara": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "name": "Câmara Municipal de Botelhos",
+   "site": "https://www.botelhos.mg.leg.br/",
+   "items": [
+    {
+     "title": "84° Reunião Ordinária | Câmara municipal de Botelhos 14/12/2026",
+     "date": "2026-12-16",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/84deg-reuniao-ordinaria-camara-municipal-de-botelhos-14-12-2026"
+    },
+    {
+     "title": "Sessão Ordinária 14 de dezembro de 2026",
+     "date": "2026-12-16",
+     "url": "https://www.botelhos.mg.leg.br/processo-legislativo/sessoes-plenarias/sessao-ordinaria-14-de-dezembro-de-2026"
+    },
+    {
+     "title": "CÂMARA MUNICIPAL DE BOTELHOS ELEGE NOVA MESA DIRETORA PARA O BIÊNIO 2027/2028",
+     "text": "Durante a 84ª Sessão Ordinária, realizada nesta segunda-feira (14), a Câmara Municipal de Botelhos elegeu a nova composição da Mesa Diretora para o biênio 2027/2028.",
+     "date": "2026-12-16",
+     "url": "https://www.botelhos.mg.leg.br/institucional/noticias/camara-municipal-de-botelhos-elege-nova-mesa-diretora-para-o-bienio-2027-2028"
+    },
+    {
+     "title": "83° Reunião Ordinária | Câmara municipal de Botelhos 30/11/2026",
+     "date": "2026-12-01",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/83deg-reuniao-ordinaria-camara-municipal-de-botelhos-30-11-2026"
+    },
+    {
+     "title": "Sessão Ordinária 23 de novembro de 2026",
+     "date": "2026-11-25",
+     "url": "https://www.botelhos.mg.leg.br/processo-legislativo/sessoes-plenarias/sessao-ordinaria-23-de-novembro-de-2026"
+    },
+    {
+     "title": "82° Reunião Ordinária | Câmara municipal de Botelhos 23/11/2026",
+     "date": "2026-11-25",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/82deg-reuniao-ordinaria-camara-municipal-de-botelhos-23-11-2026"
+    },
+    {
+     "title": "81° Reunião Ordinária | Câmara municipal de Botelhos 16/11/2026",
+     "date": "2026-11-18",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/81deg-reuniao-ordinaria-camara-municipal-de-botelhos-16-11-2026"
+    },
+    {
+     "title": "80° Reunião Ordinária | Câmara municipal de Botelhos 09/11/2026",
+     "date": "2026-11-18",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/80deg-reuniao-ordinaria-camara-municipal-de-botelhos-09-11-2026"
+    },
+    {
+     "title": "Sessão Ordinária 16 de novembro de 2026",
+     "date": "2026-11-18",
+     "url": "https://www.botelhos.mg.leg.br/processo-legislativo/sessoes-plenarias/sessao-ordinaria-16-de-novembro-de-2026"
+    },
+    {
+     "title": "Sessão Ordinária 09 de novembro de 2026",
+     "date": "2026-11-10",
+     "url": "https://www.botelhos.mg.leg.br/processo-legislativo/sessoes-plenarias/sessao-ordinaria-09-de-novembro-de-2026"
+    },
+    {
+     "title": "Sessão Ordinária 26 de outubro de 2026",
+     "date": "2026-11-10",
+     "url": "https://www.botelhos.mg.leg.br/processo-legislativo/sessoes-plenarias/sessao-ordinaria-26-de-outubro-de-2026"
+    },
+    {
+     "title": "79° Reunião Ordinária | Câmara municipal de Botelhos 26/10/2026",
+     "date": "2026-11-05",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/79deg-reuniao-ordinaria-camara-municipal-de-botelhos-26-10-2026"
+    },
+    {
+     "title": "Câmara Municipal de Botelhos realiza 1ª Gincana do Saber da Câmara Mirim",
+     "text": "A Câmara Municipal de Botelhos realizou a 1ª Gincana do Saber da Câmara Mirim, iniciativa promovida pela Escola do Legislativo que reuniu estudantes dos 8º e 9º anos de escolas do município em uma atividade de aprendizado, integração e ince",
+     "date": "2026-11-04",
+     "url": "https://www.botelhos.mg.leg.br/institucional/noticias/camara-municipal-de-botelhos-realiza-1a-gincana-do-saber-da-camara-mirim"
+    },
+    {
+     "title": "AVISODEDIVULGAÇÃODOSVALORESINDIVIDUAISRESERVADOSPARA EMENDASPARLAMENTARESIMPOSITIVAS–LOA2027",
+     "date": "2026-10-23",
+     "url": "https://www.botelhos.mg.leg.br/institucional/noticias/avisodedivulgacaodosvaloresindividuaisreservadospara-emendasparlamentaresimpositivas2013loa2027"
+    },
+    {
+     "title": "78° Reunião Ordinária | Câmara municipal de Botelhos 19/10/2026",
+     "date": "2026-10-20",
+     "url": "https://www.botelhos.mg.leg.br/institucional/videos/78deg-reuniao-ordinaria-camara-municipal-de-botelhos-19-10-2026-1"
+    }
+   ],
+   "method": "rss",
+   "what": "notícias do site da Câmara (feed RSS)"
+  },
+  "culture": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "counts": {
+    "agente_cultural": 3
+   },
+   "total": 3,
+   "items": [
+    {
+     "name": "ASSOCIACAO DE DESENVOLVIMENTO HUMANO E PROFISSIONAL DE BOTELHOS",
+     "kind": "agente_cultural",
+     "subtype": "artist_group",
+     "url": "https://mapa.cultura.gov.br/agente/12983672/",
+     "source": "mapa_cultura",
+     "license": "Mapa Cultura BR (dados abertos do MinC)",
+     "verified": false,
+     "lat": -21.6500058,
+     "lon": -46.3947355,
+     "updated": "2026-12-06"
+    },
+    {
+     "name": "CENTRO CULTURAL DE PALMEIRAL",
+     "kind": "agente_cultural",
+     "subtype": "artist_group",
+     "url": "https://mapa.cultura.gov.br/agente/2112828/",
+     "source": "mapa_cultura",
+     "license": "Mapa Cultura BR (dados abertos do MinC)",
+     "verified": false,
+     "lat": -21.6500058,
+     "lon": -46.3947355,
+     "updated": "2026-12-06"
+    },
+    {
+     "name": "Sandra Mara Coimbra",
+     "kind": "agente_cultural",
+     "subtype": "cultural_center",
+     "url": "https://mapa.cultura.gov.br/agente/2096873/",
+     "source": "mapa_cultura",
+     "license": "Mapa Cultura BR (dados abertos do MinC)",
+     "verified": false,
+     "lat": -21.6379409120959,
+     "lon": -46.5170216887169,
+     "updated": "2026-12-06"
+    }
+   ],
+   "api": "https://vulcan-preview.earthguardians-host.workers.dev/api/places",
+   "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
+  },
+  "munic": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
+   "items": [
+    {
+     "table": 9703,
+     "label": "Plano Municipal de Cultura",
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Em elaboração"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Na fase de discussão com a sociedade"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9703"
+    },
+    {
+     "table": 9706,
+     "label": "Fundo Municipal (cultura e saúde)",
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Sem Fundo Municipal de Cultura"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Saúde"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9706"
+    },
+    {
+     "table": 9702,
+     "label": "Conferência Municipal de Cultura nos últimos 4 anos",
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9702"
+    },
+    {
+     "table": 9705,
+     "label": "Legislação municipal de proteção ao patrimônio cultural",
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Sim"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com previsão de tombamento de patrimônio material"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com previsão de tombamento de patrimônio imaterial"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9705"
+    }
+   ]
+  },
+  "pnab": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "links": [],
+   "snc": {
+    "name": "Sistema Nacional de Cultura, adesão do município",
+    "url": "https://snc.cultura.gov.br/adesao/detalhar/3108404"
+   },
+   "note": "Links oficiais e de imprensa levantados por cidade. O \"status\" diz o que cada link é. Valores e prazos devem ser lidos na fonte.",
+   "checked": "2026-12-05"
+  },
+  "osm": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "areas": [],
+   "rivers": [
+    {
+     "name": "Rio do Peixe",
+     "url": "https://www.openstreetmap.org/way/448989635"
+    }
+   ],
+   "springs": [],
+   "places_springs": [],
+   "waterways": 39,
+   "water_bodies": 9,
+   "springs_total": 0,
+   "license": "ODbL, © colaboradores do OpenStreetMap",
+   "url": "https://www.openstreetmap.org/relation/314894",
+   "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
+  },
+  "wikisections": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [
+    {
+     "title": "História",
+     "level": 2,
+     "text": "O início da povoação que deu origem ao atual município de Botelhos se deu em 1845. Após Antônio Carvalho, construir uma capela em homenagem a São José no cruzamento das estradas das estradas que davam acesso a Cabo Verde, Caldas e Campestre. Joaquim Botelho de Souza, doou por meio de uma escritura pública o terreno onde se construiu uma vila, no povoamento foi construída uma igreja matriz e um grande cruzeiro em 1888. Com o passar do tempo ao redor da capela se formou um povoado que foi elevado a categoria de distrito de Cabo Verde em 30 de outubro de 1886, com a denominação de São José dos Botelhos.",
+     "url": "https://pt.wikipedia.org/wiki/Botelhos#Hist%C3%B3ria"
+    },
+    {
+     "title": "Geografia",
+     "level": 2,
+     "text": "A área do município, segundo o Instituto Brasileiro de Geografia e Estatística (IBGE), é de 334,089 km², sendo que 1,8000 km² constituem a zona urbana e os 332,289 km² restantes constituem a zona rural. Situa-se a 21° 37' 58\" de latitude sul e 46° 23' 42\" de longitude oeste e está a uma distância de 455 quilômetros a sudoeste da capital mineira. Seus municípios limítrofes são Divisa Nova, a nordeste; Cabo Verde, a norte; Campestre, a leste; Bandeira do Sul, a sudeste; Poços de Caldas, a sudoeste e Caconde (SP) a oeste.",
+     "url": "https://pt.wikipedia.org/wiki/Botelhos#Geografia"
+    },
+    {
+     "title": "Relevo e hidrografia",
+     "level": 3,
+     "text": "O relevo do município de Botelhos é predominantemente sinuoso com algumas áreas montanhosas. A altitude máxima encontra-se na Serra do Cristo, que chega aos 1 300 metros, enquanto que a altitude mínima está no leito do Rio Cabo Verde próximo ao distrito de São Gonçalo de Botelhos, com 850 metros. Já o ponto central da cidade está a 1 000 m. Os principais cursos de água que banham o município são o rio Cabo Verde e o rio Pardo, os quais fazem parte da bacia hidrográfica do rio Grande. Com a construção da Usina Hidrelétrica de Caconde em 1961 uma pequena área do município foi alagada pelas águas do lago da Usina.",
+     "url": "https://pt.wikipedia.org/wiki/Botelhos#Relevo_e_hidrografia"
+    },
+    {
+     "title": "Distritos",
+     "level": 3,
+     "text": "O município possui três distritos: Botelhos, São Gonçalo de Botelhos e Palmeiral.",
+     "url": "https://pt.wikipedia.org/wiki/Botelhos#Distritos"
+    },
+    {
+     "title": "Clima",
+     "level": 3,
+     "text": "O clima do município é caracterizado, segundo o IBGE, como um clima tropical de altitude. Chove muito mais no verão que no inverno. Na Classificação climática de Köppen-Geiger o clima de Botelhos é classificado como Cwa.",
+     "url": "https://pt.wikipedia.org/wiki/Botelhos#Clima"
+    },
+    {
+     "title": "Política e administração",
+     "level": 2,
+     "text": "A administração municipal se dá pelos Poderes Executivo e Legislativo. O Executivo é exercido pelo prefeito, auxiliado pelo seu gabinete de secretários. O atual prefeito é Eduardo José Alves de Oliveira, do Partido da Social Democracia Brasileira (PSDB), eleito nas eleições municipais de 2020 com 58,35% dos votos válidos e empossado em 1º de janeiro de 2021, ao lado de Adelson Franco como vice-prefeito. O Poder Legislativo, por sua vez, é constituído pela câmara municipal, composta por nove vereadores. Cabe à casa elaborar e votar leis fundamentais à administração e ao Executivo, especialmente o orçamento participativo (Lei de Diretrizes Orçamentárias).",
+     "url": "https://pt.wikipedia.org/wiki/Botelhos#Pol%C3%ADtica_e_administra%C3%A7%C3%A3o"
+    }
+   ],
+   "article": "Botelhos",
+   "url": "https://pt.wikipedia.org/wiki/Botelhos",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
+  },
+  "ibge": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "population": {
+    "value": 14828,
+    "year": 2022
+   },
+   "area_km2": {
+    "value": 334.089,
+    "year": 2022
+   },
+   "density": {
+    "value": 44.38,
+    "year": 2022
+   },
+   "estimate": {
+    "value": 15144,
+    "year": 2026
+   },
+   "url": "https://sidra.ibge.gov.br/tabela/4714",
+   "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
+  },
+  "heritage": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [],
+   "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
+  },
+  "osmplaces": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "see": [
+    {
+     "name": "Cascata",
+     "category": "monumento",
+     "url": "https://www.openstreetmap.org/way/809346563",
+     "lat": -21.6503053,
+     "lon": -46.3899566
+    },
+    {
+     "name": "Coreto da Praça Gabriel Botelho",
+     "category": "monumento",
+     "url": "https://www.openstreetmap.org/node/7102374201",
+     "lat": -21.6496309,
+     "lon": -46.3955348
+    },
+    {
+     "name": "Cristo Redentor de Botelhos",
+     "category": "monumento",
+     "url": "https://www.openstreetmap.org/node/7101732779",
+     "lat": -21.6496734,
+     "lon": -46.3871788
+    },
+    {
+     "name": "Monumento Cruzeiro",
+     "category": "monumento",
+     "url": "https://www.openstreetmap.org/way/760395834",
+     "lat": -21.6575531,
+     "lon": -46.3931479
+    },
+    {
+     "name": "Museu do Café de Botelhos",
+     "category": "museu",
+     "url": "https://www.openstreetmap.org/way/760272254",
+     "lat": -21.6490391,
+     "lon": -46.3952943
+    }
+   ],
+   "stay": [
+    {
+     "name": "Hotel Planalto",
+     "category": "hotel",
+     "url": "https://www.openstreetmap.org/way/967992989",
+     "lat": -21.6524134,
+     "lon": -46.3942072
+    },
+    {
+     "name": "Hotel Plata de Minas",
+     "category": "hotel",
+     "url": "https://www.openstreetmap.org/way/760402195",
+     "lat": -21.653712,
+     "lon": -46.3953668
+    }
+   ],
+   "source": "OpenStreetMap",
+   "license": "ODbL",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
+  },
+  "falls": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [],
+   "source": "OpenStreetMap (ODbL), Google Maps e lugares aprovados no mapa do Vulcan",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
+  },
+  "gmapsplaces": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [
+    {
+     "name": "Bambuzeiro amarelo",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Bambuzeiro+amarelo&query_place_id=ChIJq2z5LQDhyZQRcEGg6MqU1N4",
+     "source": "Google Maps",
+     "collected_at": "2026-12-21",
+     "lat": -21.6611157,
+     "lon": -46.4538465,
+     "place_id": "ChIJq2z5LQDhyZQRcEGg6MqU1N4"
+    },
+    {
+     "name": "Jequitibá Rosa",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Jequitib%C3%A1+Rosa&query_place_id=ChIJDxXhh0HjyZQRuW6OVbi6PK4",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.6372532,
+     "lon": -46.363415599999996,
+     "place_id": "ChIJDxXhh0HjyZQRuW6OVbi6PK4"
+    },
+    {
+     "name": "Parque de eventos",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Parque+de+eventos+botelhos&query_place_id=ChIJv90MErvjyZQR3hSNMNQ6v6A",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.640023799999998,
+     "lon": -46.4011437,
+     "place_id": "ChIJv90MErvjyZQR3hSNMNQ6v6A"
+    },
+    {
+     "name": "Parque Municipal Botelhos - Saúde e Vida",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Parque+Municipal+Botelhos+-+Sa%C3%BAde+e+Vida&query_place_id=ChIJqYtkoS3jyZQR9N3dm0_JLCc",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.6492336,
+     "lon": -46.392841999999995,
+     "place_id": "ChIJqYtkoS3jyZQR9N3dm0_JLCc"
+    },
+    {
+     "name": "Pedra Balão do Cristo de Botelhos",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Pedra+Bal%C3%A3o+do+Cristo+de+Botelhos&query_place_id=ChIJPVG-JwDjyZQRS1Ukjushv24",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.648558599999998,
+     "lon": -46.387085299999995,
+     "place_id": "ChIJPVG-JwDjyZQRS1Ukjushv24"
+    }
+   ],
+   "source": "Google Maps",
+   "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
+  },
+  "visit": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [
+    {
+     "kind": "mapa",
+     "label": "Mapa e lugares no OpenStreetMap",
+     "url": "https://www.openstreetmap.org/search?query=Botelhos%2C%20Minas%20Gerais%2C%20Brasil",
+     "note": "Mapa colaborativo, ODbL.",
+     "source": "OpenStreetMap",
+     "license": "ODbL"
+    },
+    {
+     "kind": "hospedagem",
+     "label": "Hospedagem no Booking.com",
+     "url": "https://www.booking.com/searchresults.pt-br.html?ss=Botelhos%2C%20Minas%20Gerais%2C%20Brasil",
+     "note": "Link para a busca do site. Preços e avaliações são do site.",
+     "source": "Booking.com"
+    },
+    {
+     "kind": "hospedagem",
+     "label": "Hospedagem no Airbnb",
+     "url": "https://www.airbnb.com.br/s/Botelhos--MG--Brasil/homes",
+     "note": "Link para a busca do site. Preços e avaliações são do site.",
+     "source": "Airbnb"
+    },
+    {
+     "kind": "atrações",
+     "label": "Atrações e roteiros no Tripadvisor",
+     "url": "https://www.tripadvisor.com.br/Search?q=Botelhos%20MG",
+     "note": "Link para a busca do site. Avaliações são do site.",
+     "source": "Tripadvisor"
+    }
+   ],
+   "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
+  },
+  "cnuc": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [],
+   "extra": [],
+   "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
+   "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
+   "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
+   "total_in_cnuc": 3576
+  },
+  "news": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [
+    {
+     "title": "Explosão em padaria em Botelhos deixa funcionário gravemente ferido",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWmtMcGFJajdMeExueDRBbV9NQUJOZGZLTUJnT0pJbjh5MkQ0TUZKRm5MUDRyclJhTUdUUWNrRGsza01yUk5qMXBrVGNLMW5ERnNBUmN4U0RXZFpKeG9UaUN2bjRfMFlMcjJlb0RrVGszcmdjSjBuR1FDLXdxQklsZkJpT0tTaFZEVXJ0d09tQ0lJaXRmRkVhb2xjeTR2UQ?oc=5",
+     "source": "Conexão 424",
+     "date": "2026-12-26",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Botelhos (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQeUZ6MUNLUVlJR1pJVGgyMU12N3dzSVdqOHNzTU4wcEtqVVpfUDQyMl9hb0lCUVpreGhyQVdwNWItdFliRmtVOXFQbkdnM2VEWl9wdUNWVkwyQjdsdEFqRElGQUczZ2ZwSWJPeUhVNUd4UUR6ZGhqekViUThoSTA5b2pwbmpacGp3QndGa0QyaS1XLTY5dGx6bjdxY2ZaN2hLbnpkVEpQNW5wS0F5SEhkc3RvUEcySE9GUnhadlBYWmJQUzlFOTFNOUxIMHZYeTlTRnFrRFQtbG5XaXhZNlRzUTUyVDlqOWJGQ3JOOHUxQ3diWktPT2o4R0FjbnZuSW16Qi1kd0hBZ2w5aVplYlRCNzdfNnUtd9IBpAJBVV95cUxOWE5GRVZHLUNxVlpUQzJWNFNodHY2U21MREpMQlFsYllZYmhFM24zbXg2N2ZxRDdsOFBIQVByUVlFdU5NLTQxcV9tdEZ4a3BfdzFfb05RYURsTTlFNEJ3ZlRKRV9pd0s0UlpyRlVuYU5ZTkdlSnU1ZGlvd0JodGM5RG5HOW1kVW9SRUtnZzVkSHUtWHBLN3Z3NmltakxNNEExbGt2Y3BmbmpjQ3d3UkwzWXpjTHg1ZGVjNGVRN3ZiZkNXVmg4R3RrVW8tNnQtdDFoUWNocnRHVE9zZkxCSWdhN3pvMUlOSGRlNWpnUWJnOFZJTl9VZHBHcldmMFZWejR3NF93NHV0bUpTRnlXMUFIQlBYV25JNUowbU5Wd244ajJ4QWdi?oc=5",
+     "source": "G1",
+     "date": "2026-12-24",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Botelhos (MG): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOYjRxdUgyYzNIaTFJZ1ZBNW9tTERmUV9BVEpYTVRCSk5yWmhTR0w0QS1ibkJIME1KOWIweC14VTNEOHBzN0x6YnpKYkk0Wk1reXBuNjJmenBIVEdxTUs2dy1TazZRZ3g1MEZIaXNGOTRHX0xzSlBvRnFnN0FGYnhqcFBOWGJOSlF0SmYxc0lLZ1R3UlFLUUdWak40ai0zcFVhVXJYandPNXFuQVFVaURlZ2EzVlVRMmNSTUFLb0g3d2lZczctQUpya3g5aXVsZzFoYTlEZmUwS1BzS3ZUS0RsQXZwN2RFdDB1RzNQai1VbFdCc19wUWVhTHNMYWloSHFTQnVQaEp4MG9jZDh3X2hsdXRDVEV6ZnlOc09GV3JmYUzSAa8CQVVfeXFMTk9Id3ZibXlTN2RwWVBnSXl4eHBNOFZRU3d5YUFPdWpkaUdaNzNlc0dSYkpTSHIwMmk0NEgtUGF5eVRIaG9aQ1pJcnZQWDcyMFdiQkpCNHY3T1VnN3pwU3hYTnJ2dXloa251MFVPcWsxcG40aThieGx0MWVFQVB6MEd6TE5ZdnRGT3lfdVg5bmg3UmIxRFBhOUpCLXVnd2dUQWxWOWpjdUNPYWh5MjExTTEya1ZrMnZzZlhQZzhTWEtHMnhaWVcwbXd5cEtrYUl5ZGYwRFBta1VRdGtubjAzUEJUc3lSMXRjOUpBSmlhU1Uwcy1wck1TREpfY0VUVEVXOWk5cTRuNzdrcHRscDBlT2xwQlZBVlVEVThZWjJ3S05xcFI3bVVlQUxtTm5tN1pB?oc=5",
+     "source": "G1",
+     "date": "2026-12-22",
+     "collected": false
+    },
+    {
+     "title": "ESTADO DE MINAS GERAIS PREFEITURA MUNICIPAL DE BOTELHOS",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52TlVvdDd3QlRJU2RaLVBvaDRDbzl5RjVHdV9mbVFIN1RtU1VZRFNrNTdmcGw4R3ZBd1J3ZVNYU0VUOXNtZWF3bEVvSnpuVnVDcU9BVXFjRXlmWkxhVnNYVTBoT1A4OXRQXzNXMQ?oc=5",
+     "source": "Prefeitura de Botelhos",
+     "date": "2026-12-20",
+     "collected": false
+    },
+    {
+     "title": "PREFEITURA MUNICIPAL DE BOTELHOS",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0d2cU5tRVNXZXhITFlPTUNXek5pX0pLZ2dxRURKdk4xNGdwaEVaakhna3ZMR2ZwU3RLbHhOZmRLY1hMVzdJdlBSWDVtZXB0UV9ydmxtNU5lZUw3UTlOTGVuRmxLZ0RqMWNCQnFGb1pjbl94cDF5cWpySUJWTUFuZ1hVUUFNWWlVTHlaSmxwTkJDTEswMDdESW1scDZSQ3hSVjRjdnJ0UzBiUEotaVQ3T0tqWkZJNGVkVDMwRlo1VQ?oc=5",
+     "source": "Prefeitura de Botelhos",
+     "date": "2026-12-20",
+     "collected": false
+    },
+    {
+     "title": "PREFEITURA MUNICIPAL DE BOTELHOS ESTADO DE MINAS GERAIS",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWncyaUQ1UU0wTWI3dWhYSXo3TF9iY1hMaTlEWDZPMDdpY3BoU3lrOEpXb25HTGR5UDUtOW51NXRRekVrUkh4dGlGbVNuUUVKckZMZ19FbGNtMG5hQk5Cd29TSDE5czlLRzFDRTBCQXJLY1ZUMVlMVVlHbGxfUQ?oc=5",
+     "source": "Prefeitura de Botelhos",
+     "date": "2026-12-20",
+     "collected": false
+    },
+    {
+     "title": "PROCESSO LICITATÓRIO 023/2006 – PREGÃO 016/2006-06-30",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sbVlwY3pJR1BXQThveG9HbkNOcWpIeU04X18zdzZFUGNvMWMyRnZlWDN5Wi1haHZ4b3M5VF8zandwXzZVbnByN25nekY0YlNGd0l0TjhndjA1VjRoQThSWXVMX1p1SnhqbWNnVlFtdnZXdTVlMGg4?oc=5",
+     "source": "Prefeitura de Botelhos",
+     "date": "2026-12-20",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Botelhos (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMzVGWDUyV0FvQWxhZlNRd0g1T0thOWdnWnN2TXdZOGFSNzl5R1h2NFFVSW1Bdmk2cFByV09KMjVaTEFpQkhiWG1xbzVXTDIyRXZFLWRmaUduMC1hY183eU5kbkFYQkRYRTRyQW0zdVJydWQ3M1BXM1lCbE9ENGdoMHZ5OWlUekdmRUQ2azRqQnF1QVQzY2VlUzlhVjg1cjVCM1M4Z0lNR1VKb2dLNHZuT1dyQko0eWd4RWNpazJDOHJkZ1otM0gxV3dDR1l0Ynp1VWNLVjF6Z0ZHdTJjZ0ZlR01FbUdnZ1dKMVpCU0lGbjY1UXoxLVRNUnZlY1BFQ1N2bWtLMUZBcDHSAZcCQVVfeXFMT2hzWDhadW04NmdIZVRQM2poOGRaamRjQ2JwVEJEdm5sbVVGQVl6OGptZjBqdHNIX2o1al9YamFWLVpxVllVaFFHQ2c3aUNxcEJqRXV6bHRDTFgySVpzZlVxZlc5cEc2Rmh5eEQ2clJzNHV1bDJjZm5MZjJfZGhFb3pVdlEtalgyc1UwMGpialpJUlFoWWNGWDJzSHRDa19neDlDXzAzS05nRGw4aldXcl9yamRWU1pHRUJyUkx6d0hJS295eG5yXzlNdy1CZmR1NV9rcmhVaUw2cVZTek9Ha3FLUF9iQ2dVYkdtZTFxb3FZQVJhMnB4YTBxb3FUNlFWYTdhS1lIdXhKel9ONmVvSmVITThmRDBj?oc=5",
+     "source": "G1",
+     "date": "2026-12-19",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Botelhos (MG): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
+     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQdUptRDE4R1pBaEdPb2ZJWmZhU044Rm1HMGJXREZyeFlkM0p4M2lUM2pQb1k2OGd4Nk54SnQwM2xndG5zY1FWT0theXhRd0d5TkI4UDgtUTFjSmtSUkRqVUJadC1OdWdPNEs3NjhFS2llTlA5S0J5WkxncXZUOWgzWUtfSGk2MFVMd2ktYWd2cGtEY24wNHhvUTBTdnpNYW1LOVdpT09DcGJueXQtOWlHamgwTWhfQUdRVk4yZU0yTG84aGtrdkVNZkFOdXV2Y05tQ251SEJJcW00WDJjbEVZdzRjanVldF94S1ZtMllFTXcwY3J2QTdZcUhpWlZ5Yl92b091dEVQRTU1QmQ1dGpqSkVnRUxwTHVXeEo4OWR3Y1JjRHloYXhVeFBpS1Fjbjd1WHfSAcACQVVfeXFMTzJvVFI5OG5KM0ZBZVF2Z19aY0NLNFhXQzIycFoxSEZJbVdKVGVnUlc4TFdMbFFSd1c3b05XRThGb2l0bEJEdWpld3BWVXZZS0JRRHFXejBFaXk1Y3otN01SWWRyVGxyaDhxZXItU2UzS3UxazlfNUk4UmVGdFJoWmsxOU9zQS1EX0owdUtkSy1zZHNjTXl2ajJyRUxJXzNySHFvV0NIdEJHTkxfUTJuaS1hVzFlTG1pMGE3aHdrUlMzWGhqemlCVXVvWTRtQ2o5N1oyWmtkbS1WUWVLWW5qcGhjUktueHp2RldjeEZ3cVZEN25iMF83NmdORGxweUN6ZUpoRHp4aGstc2VaUXhuQjZJSHJNeUNNc1FJYnNXZm4wVUVwVkNPR01ORkV6Tnd5UGFiLVZPczNjMm9JeENZLWo?oc=5",
+     "source": "G1",
+     "date": "2026-12-18",
+     "collected": false
+    },
+    {
+     "title": "Cultura, Esporte e Lazer",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JNUQ1Tmg1X01scVBNQW1YN193XzFNTHotb1p2azFvbW93d0hia0ppZTlQN0xWRUdkRmhrZl9zaWUxMHRPXzFIazBiYmNqY3ZiX2NBVnhqVV9GZXFqMzZaNllrazBia2J3SzZNdjlNV3M?oc=5",
+     "source": "Prefeitura de Botelhos",
+     "date": "2026-12-16",
+     "collected": false
+    },
+    {
+     "title": "Decretos",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxcFQybzl1MTB3MmhTV2pCQjctVWxwSkQ2NmxVOWxXeXFVakJMZkUxRUI3MHFzN2JDYV8zcTE1UW4yNUl6cTFXd0pDdGNWTlUycldLcDI2UFZrZDR3WXpn?oc=5",
+     "source": "Prefeitura de Botelhos",
+     "date": "2026-12-16",
+     "collected": false
+    },
+    {
+     "title": "Marco Regulatório",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EYjZaUWVGU2Y1eHRja1lobTFJN2ZkVE5EOWhObjhvR1VrS2pFT21tc0tMeXY0ank5V01xYU9BNUV2R2FxRnozYUFXbTlua0FBMm1USHhDc2xDSEc4S3lWbFNGRmRfaWM?oc=5",
+     "source": "Prefeitura de Botelhos",
+     "date": "2026-12-16",
+     "collected": false
+    },
+    {
+     "title": "Secretária Municipal de Agricultura e Meio Ambiente",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORGZYREp5RUhfb2swczVWeHBOc2s4aF9STlRjZ2p4aGJEd0VUTlhVOFNpREliNGlQUXRCNThaMmZDbEFlMGc1dG9ucHkwT0c5amQyajFRdjZLQ2ZaTHRRcUtDNGdBV0tRMlNKNWV0WFJzZDk2QmlvSjRrc04zVzJheE0xNWo4Nmoyb1pIb183ZE5YYXpRM0xvMUV3?oc=5",
+     "source": "Prefeitura de Botelhos",
+     "date": "2026-12-16",
+     "collected": false
+    },
+    {
+     "title": "Documentário destaca envelhecimento ativo e protagonismo feminino na terceira idade",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RRXQyMVRGY0VmWTVDWGxocXdudjJFeTNQWjNObXZZdDd0Qi0xX2JuZUh6dEpRYVV1d0FNWGt2WEk1RC1DaF9ZQkttRlMxMjQtQjh1ak5OY2k3M0hqcktQOFd6MG9keEt3VGc?oc=5",
+     "source": "Prefeitura de Botelhos",
+     "date": "2026-11-25",
+     "collected": false
+    },
+    {
+     "title": "Prefeitura inicia recuperação de estradas rurais",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ0lYdTQxblA5WUNUSDlra21WMDNiUHd1NlVsZnNQeTdkeDZuZFZEVkxJcmltb0pWY2o4NVlrZW5KWTBjdjV0MHZvWE5SNEx1YjZXSzJVdUU4a1o3MF9HX2RGa3NDWEpJNERfcTRZY2Q1Y2d1QURCSVEtekZvY0lzMUFiVFBWTl8teU9Hd0NCZ3E4V0J2M2ZPWmRn?oc=5",
+     "source": "Prefeitura de Botelhos",
+     "date": "2026-11-25",
+     "collected": false
+    }
+   ]
+  }
+ },
+ "status": [
+  {
+   "id": "wikipedia",
+   "ok": true
+  },
+  {
+   "id": "wikidata",
+   "ok": true
+  },
+  {
+   "id": "photos",
+   "ok": true
+  },
+  {
+   "id": "inat",
+   "ok": true
+  },
+  {
+   "id": "camara",
+   "ok": true
+  },
+  {
+   "id": "culture",
+   "ok": true
+  },
+  {
+   "id": "munic",
+   "ok": true
+  },
+  {
+   "id": "pnab",
+   "ok": true
+  },
+  {
+   "id": "osm",
+   "ok": true
+  },
+  {
+   "id": "wikisections",
+   "ok": true
+  },
+  {
+   "id": "ibge",
+   "ok": true
+  },
+  {
+   "id": "heritage",
+   "ok": true
+  },
+  {
+   "id": "spots",
+   "ok": true,
+   "skipped": true
+  },
+  {
+   "id": "geopark",
+   "ok": true,
+   "skipped": true
+  },
+  {
+   "id": "osmplaces",
+   "ok": true
+  },
+  {
+   "id": "falls",
+   "ok": true
+  },
+  {
+   "id": "gmapsplaces",
+   "ok": true
+  },
+  {
+   "id": "visit",
+   "ok": true
+  },
+  {
+   "id": "cnuc",
+   "ok": true
+  },
+  {
+   "id": "news",
+   "ok": true
+  }
+ ]
+}

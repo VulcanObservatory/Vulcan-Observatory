@@ -1,0 +1,72 @@
+{
+ "id": "sao-sebastiao-da-grama-weekly-2026-12-27",
+ "kind": "weekly",
+ "number": 4,
+ "city": "sao-sebastiao-da-grama",
+ "city_name": "São Sebastião da Grama",
+ "label": "21 de dezembro a 27 de dezembro de 2026 (semana)",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
+ "complete": true,
+ "generated_at": "2026-12-27T17:28:43.090Z",
+ "data_as_of": "2026-12-27",
+ "featured": null,
+ "items": [
+  {
+   "section": "noticias",
+   "date": "2026-12-21",
+   "title": "Previsão do tempo hoje para São Sebastião da Grama (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "source": "G1",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPOUYxc2tVMmYzUnZ3WWlGVFQ2ajNYa3J3Y0FIU2Z0bW4tLUlSNElEYnlwaVBhX0RFTE1iR0RjUm5qTUstN2kzT2JnNmIxbkhCcElxUl8zQW55bHRRY0ZuRkg2MGplVWlkeGZQUlZYQ0R4RmZaSHQwQ3RrTUFVWTk3UjdPQjFhVUtNc25LRE1SZklRQkQ1ZTdHZHZSbkNkMWRaaTdqSWthNXp5T3F4dlpGbGZobTlEMUs1RTBodmNyYVo1UGJZallRUFRINXk0c2hObTAzS2JBUFZSNEdYNVQtZzJzNzBNWU9RVEU4QVV0UHlxaEc5alQzQnd4TF91TXQ0c2MtV3F4bi10c1hfMDNjS0tWWk1USlFVZXA3RHdnYTR1N3h60gGzAkFVX3lxTFAtbnk4Y1Y5bTBlZkFFLVFGeHBHR3M3X2JlVG03M2Vqd19fNThaeDUzQ1VwdlJ0MWZfQjZ3bGlTZ0ZjUGp0bmJxejlhLXQ0c21hV1lfeGdQRkExaUdiczNST0ZURFQtSVVzdEstbHRoZmVFZ1FSbWhzSXo3dUk5RFYyaHpad2tMR1RYVVhZN0VkRzhaOEtTTlF6ZER5TWNjYTIwOHYyVDZWLTlxVnZoZ2NabGNBOXplVmhGU09ObkFHU2c3dXBjSVc5ZWhZYlFZSmVfaGJ3MmQ5cUhuU2gzQmtUcVZiTUZHSTZCaWExaXE3V2o2NFFqZ3gzOXI3V1FSTEZHUW9oTlI5ekUybmliY3RxRHRXZWtucjJKUnhydHNHNTB3d2tkTjFSVG9yRnZOVGJsMUE?oc=5",
+   "license": ""
+  },
+  {
+   "section": "cultura",
+   "date": "",
+   "title": "PAOLY ALMEIDA BAPTISTELLA",
+   "source": "floresta_ativista",
+   "url": "https://rede.florestaativista.org/agente/328476/",
+   "license": "ODbL"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Imprensa (Google News, Bing News, feeds oficiais)",
+   "collected": "2026-12-27",
+   "license": "títulos e links"
+  },
+  {
+   "name": "Câmara Municipal de São Sebastião da Grama",
+   "collected": "2026-12-27",
+   "license": "link",
+   "url": "https://www.camarassgrama.sp.gov.br/"
+  },
+  {
+   "name": "Agregador de cultura: Mapa da Cultura (MinC), Floresta Ativista, Fora do Eixo, Mídia Ninja e OpenStreetMap",
+   "collected": "2026-12-27",
+   "license": "ODbL"
+  },
+  {
+   "name": "iNaturalist",
+   "collected": "2026-12-27",
+   "license": "CC0/CC BY-NC por observador",
+   "url": "https://www.inaturalist.org/observations?place_id=25316&quality_grade=research"
+  },
+  {
+   "name": "Wikipédia",
+   "collected": "2026-12-27",
+   "license": "CC BY-SA 4.0",
+   "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Sebasti%C3%A3o_da_Grama"
+  },
+  {
+   "name": "IBGE · MUNIC",
+   "collected": "2026-12-27",
+   "license": "pesquisa pública"
+  },
+  {
+   "name": "PNAB / SNIC",
+   "collected": "2026-12-05",
+   "license": "links oficiais e de imprensa"
+  }
+ ]
+}

@@ -1,0 +1,805 @@
+{
+ "slug": "vargem-grande-do-sul",
+ "name": "Vargem Grande do Sul",
+ "uf": "SP",
+ "ibge": 3556404,
+ "lat": -21.8319,
+ "lon": -46.8939,
+ "generated_at": "2026-12-28T21:14:13.402Z",
+ "blocks": {
+  "wikipedia": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "title": "Vargem Grande do Sul",
+   "description": "município brasileiro do estado de São Paulo",
+   "extract": "Vargem Grande do Sul é um município brasileiro do Estado de São Paulo. Sua população estimada em 2024 pelo IBGE era de 41.226 habitantes.",
+   "url": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul",
+   "revised": "2026-10-31",
+   "license": "CC BY-SA 4.0",
+   "en": {
+    "extract": "Vargem Grande do Sul is a municipality in the northeast of the state of São Paulo in Brazil. The population is 43,110 in an area of 267 km2 (103 sq mi). The elevation is 721 m. Access through state roads SP-344 and SP-215. The Human Development Index is 0.802.",
+    "url": "https://en.wikipedia.org/wiki/Vargem_Grande_do_Sul"
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Bandeira_vgsul.jpg/330px-Bandeira_vgsul.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "page": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul"
+   }
+  },
+  "wikidata": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "qid": "Q767854",
+   "url": "https://www.wikidata.org/wiki/Q767854",
+   "population": {
+    "value": 41256,
+    "year": 2025
+   },
+   "area_km2": 266.53,
+   "elevation_m": 721,
+   "website": "http://www.vgsul.sp.gov.br/",
+   "ibge": "3556404",
+   "license": "CC0"
+  },
+  "inat": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "place_id": 25381,
+   "place": "Vargem Grande do Sul, SP, BR",
+   "url": "https://www.inaturalist.org/observations?place_id=25381&quality_grade=research",
+   "species_url": "https://www.inaturalist.org/observations?place_id=25381&quality_grade=research&view=species",
+   "species_total": 44,
+   "observations_total": 48,
+   "by_group": {
+    "Aves": 13,
+    "Mammalia": 2,
+    "Reptilia": 0,
+    "Amphibia": 1,
+    "Insecta": 11,
+    "Plantae": 14,
+    "Fungi": 0,
+    "Arachnida": 3,
+    "Actinopterygii": 1
+   },
+   "quality": "grau pesquisa (identificação confirmada pela comunidade)",
+   "top": [
+    {
+     "name": "Zeyheria montana",
+     "common": "Bolsa-de-pastor",
+     "count": 2,
+     "url": "https://www.inaturalist.org/taxa/182116",
+     "photo": "https://static.inaturalist.org/photos/342444417/square.jpeg",
+     "photo_credit": "(c) Richard Olmstead, all rights reserved, uploaded by Richard Olmstead",
+     "photo_license": null
+    },
+    {
+     "name": "Geranoaetus albicaudatus",
+     "common": "Gavião-de-rabo-branco",
+     "count": 2,
+     "url": "https://www.inaturalist.org/taxa/201043",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/28307351/square.jpg",
+     "photo_credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Caracara plancus",
+     "common": "Carcará",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/4715",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/229340308/square.jpg",
+     "photo_credit": "(c) jachatata, some rights reserved (CC BY-NC), uploaded by jachatata",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Coragyps atratus",
+     "common": "Urubu-preto",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/4765",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/176419188/square.jpg",
+     "photo_credit": "(c) eduardovieira17, some rights reserved (CC BY-NC), uploaded by eduardovieira17",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Sporophila caerulescens",
+     "common": "Coleirinho",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/9517",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/303058924/square.jpeg",
+     "photo_credit": "(c) Palhas, some rights reserved (CC BY-NC), uploaded by Palhas",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Phacellodomus ruber",
+     "common": "Graveteiro",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/11632",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/515853140/square.jpg",
+     "photo_credit": "(c) Leonardo Zoat, some rights reserved (CC BY-NC), uploaded by Leonardo Zoat",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Progne chalybea",
+     "common": "andorinha-grande",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/11872",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/172076738/square.jpeg",
+     "photo_credit": "(c) Esteban Poveda, some rights reserved (CC BY), uploaded by Esteban Poveda",
+     "photo_license": "cc-by"
+    },
+    {
+     "name": "Ramphastos toco",
+     "common": "Tucano-toco",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/18793",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/63281117/square.jpg",
+     "photo_credit": "(c) Paul Steeves, some rights reserved (CC BY-NC), uploaded by Paul Steeves",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Ara ararauna",
+     "common": "Arara-canindé",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/19018",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/414331079/square.jpeg",
+     "photo_credit": "(c) KENNEDY BORGES, some rights reserved (CC BY-NC), uploaded by KENNEDY BORGES",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Nasua nasua",
+     "common": "Quati-de-Cauda-Anelada",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/41670",
+     "photo": "https://static.inaturalist.org/photos/91135803/square.jpg",
+     "photo_credit": "(c) Luiz Carlos Ramassotti, all rights reserved, uploaded by Luiz Carlos Ramassotti",
+     "photo_license": null
+    },
+    {
+     "name": "Callithrix penicillata",
+     "common": "Sagui-de-tufos-pretos",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/43374",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/17876736/square.jpg",
+     "photo_credit": "(c) Ouwesok, some rights reserved (CC BY-NC)",
+     "photo_license": "cc-by-nc"
+    },
+    {
+     "name": "Latrodectus geometricus",
+     "common": "Viúva-marrom",
+     "count": 1,
+     "url": "https://www.inaturalist.org/taxa/47383",
+     "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/29119102/square.jpg",
+     "photo_credit": "(c) Wayne Fidler, some rights reserved (CC BY-NC), uploaded by Wayne Fidler",
+     "photo_license": "cc-by-nc"
+    }
+   ],
+   "license": "dados CC0/CC BY-NC por observador; fotos conforme crédito"
+  },
+  "camara": {
+   "fetched_at": "2026-12-09T13:20:27.374Z",
+   "name": "Câmara Municipal de Vargem Grande do Sul",
+   "site": "https://www.vargemgrandedosul.sp.leg.br/",
+   "items": [],
+   "method": "link",
+   "what": "sem coleta automática: o site da Câmara não oferece feed nem API aberta",
+   "stale": true
+  },
+  "culture": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "counts": {},
+   "total": 0,
+   "items": [],
+   "api": "https://vulcan-preview.earthguardians-host.workers.dev/api/places",
+   "note": "Agregador: dados do Mapa da Cultura (MinC), da Floresta Ativista, do Fora do Eixo e da Mídia Ninja, além do OpenStreetMap, com fonte e data em cada item."
+  },
+  "munic": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "survey": "IBGE, Pesquisa de Informações Básicas Municipais (MUNIC) 2021, bloco Cultura",
+   "items": [
+    {
+     "table": 9703,
+     "label": "Plano Municipal de Cultura",
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Em elaboração"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Na fase de discussão com a sociedade"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9703"
+    },
+    {
+     "table": 9706,
+     "label": "Fundo Municipal (cultura e saúde)",
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Cultura"
+       ]
+      },
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Com Fundo Municipal de Saúde"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9706"
+    },
+    {
+     "table": 9702,
+     "label": "Conferência Municipal de Cultura nos últimos 4 anos",
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9702"
+    },
+    {
+     "table": 9705,
+     "label": "Legislação municipal de proteção ao patrimônio cultural",
+     "year": "2021",
+     "answers": [
+      {
+       "variable": "Número de municípios",
+       "value": 1,
+       "cats": [
+        "Não"
+       ]
+      }
+     ],
+     "url": "https://sidra.ibge.gov.br/tabela/9705"
+    }
+   ]
+  },
+  "pnab": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "links": [],
+   "snc": {
+    "name": "Sistema Nacional de Cultura, adesão do município",
+    "url": "https://snc.cultura.gov.br/adesao/detalhar/3556404"
+   },
+   "note": "Links oficiais e de imprensa levantados por cidade. O \"status\" diz o que cada link é. Valores e prazos devem ser lidos na fonte.",
+   "checked": "2026-12-05"
+  },
+  "osm": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "areas": [],
+   "rivers": [
+    {
+     "name": "Rio Verde",
+     "url": "https://www.openstreetmap.org/way/603487185"
+    }
+   ],
+   "springs": [],
+   "places_springs": [],
+   "waterways": 31,
+   "water_bodies": 229,
+   "springs_total": 0,
+   "license": "ODbL, © colaboradores do OpenStreetMap",
+   "url": "https://www.openstreetmap.org/relation/297971",
+   "note": "Contagem de elementos mapeados no OSM, não é medição oficial. Nascentes mapeadas são aproximadas."
+  },
+  "wikisections": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [
+    {
+     "title": "História",
+     "level": 2,
+     "text": "Desde meados do século XVII, bandeirantes e tropeiros percorriam a chamada Estrada Grande, Boiadeira ou Francana rumo a Goiás, entre elas a de Bartolomeu Bueno, o Anhanguera, e de seu filho, Bartolomeu Bueno da Silva. Ao longo desta estrada, vão se instalando fazendas necessárias para o fornecimento de alimentos aos Bandeirantes e casas para seu abrigo e repouso. Estas fazendas são resultantes das Semarias que foram sendo concedidas ao longo do traçado da estrada. Entre outras, são concedidas Sesmarias ao Padre João José Vieira Ramalho e ao Sargento Mor José Garcia Leal. Da Sesmaria de João José Vieira Ramalho surgiria São João da Boa Vista.",
+     "url": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul#Hist%C3%B3ria",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Planta_da_Cidade_de_Vargem_Grande_do_Sul_-_1%2C_Acervo_do_Museu_Paulista_da_USP.jpg/960px-Planta_da_Cidade_de_Vargem_Grande_do_Sul_-_1%2C_Acervo_do_Museu_Paulista_da_USP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Planta_da_Cidade_de_Vargem_Grande_do_Sul_-_1,_Acervo_do_Museu_Paulista_da_USP.jpg",
+      "title": "Planta da Cidade de Vargem Grande do Sul - 1, Acervo do Museu Paulista da USP.jpg",
+      "author": "José Rosael/HélioNobre/Museu Paulista da USP",
+      "license": "Public domain",
+      "license_url": null
+     }
+    },
+    {
+     "title": "Formação territorial-administrativa",
+     "level": 3,
+     "text": "Histórico da formação do município: Distrito criado com a denominação de Vargem Grande, pela Lei Provincial n.º 14, de 18/02/1888, subordinado ao município de São João da Boa Vista. Elevado à categoria de município com a denominação de Vargem Grande, pela Lei Estadual n.º 1.804, de 01/12/1921, desmembrado do município de São João da Boa Vista. Instalado em 24/02/1922. Pelo Decreto Estadual n.º 7.595, de 14/03/1936, é criado o distrito policial de Vila Polar, com sede no bairro de mesmo nome, mas pertencendo ao município de Casa Branca, já que a divisa entre os dois municípios nessa época era o rio Verde.",
+     "url": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul#Forma%C3%A7%C3%A3o_territorial-administrativa",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Planta_da_Cidade_de_Vargem_Grande_do_Sul_-_1%2C_Acervo_do_Museu_Paulista_da_USP.jpg/960px-Planta_da_Cidade_de_Vargem_Grande_do_Sul_-_1%2C_Acervo_do_Museu_Paulista_da_USP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Planta_da_Cidade_de_Vargem_Grande_do_Sul_-_1,_Acervo_do_Museu_Paulista_da_USP.jpg",
+      "title": "Planta da Cidade de Vargem Grande do Sul - 1, Acervo do Museu Paulista da USP.jpg",
+      "author": "José Rosael/HélioNobre/Museu Paulista da USP",
+      "license": "Public domain",
+      "license_url": null
+     }
+    },
+    {
+     "title": "Geografia",
+     "level": 2,
+     "text": "Localiza-se na região nordeste do estado, a uma latitude 21º49'56\" sul e a uma longitude 46º53'37\" oeste, estando a uma altitude de 721 metros.",
+     "url": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul#Geografia",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Alckmin_entrega_256_casas_e_recupera%C3%A7%C3%A3o_de_rodovia_em_Vargem_Grande_do_Sul._%2815849473068%29.jpg/960px-Alckmin_entrega_256_casas_e_recupera%C3%A7%C3%A3o_de_rodovia_em_Vargem_Grande_do_Sul._%2815849473068%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Alckmin_entrega_256_casas_e_recupera%C3%A7%C3%A3o_de_rodovia_em_Vargem_Grande_do_Sul._(15849473068).jpg",
+      "title": "Alckmin entrega 256 casas e recuperação de rodovia em Vargem Grande do Sul. (15849473068).jpg",
+      "author": "Governo do Estado de São Paulo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+     }
+    },
+    {
+     "title": "Variação linguística",
+     "level": 3,
+     "text": "Especialmente no decorrer do século XIX, o português brasileiro sofreu influências de imigrantes europeus que se instalaram no centro e sul do país. Isso explica certas modalidades de pronúncia e algumas mudanças superficiais de léxico que existem entre as regiões do Brasil, que variam de acordo com o fluxo migratório que cada uma recebeu. De acordo com a classificação de Antenor Nascentes, de 1922 e ainda hoje estudada, Vargem Grande do Sul enquadra-se na isoglossa referente ao \"Dialeto Sulista\". Segundo classificação mais específica feita por Amadeu Amaral em 1976, o município pertence a região em que é falada uma variante do \"Dialeto caipira\".",
+     "url": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul#Varia%C3%A7%C3%A3o_lingu%C3%ADstica"
+    },
+    {
+     "title": "Política e administração",
+     "level": 2,
+     "text": "Gestão atual (2025/2028): Prefeito: Celso Luís Ribeiro (Republicanos) Vice-prefeito: Guilherme Brunetti Nicolau (MDB) Presidente da câmara: Maicon do Carmo Canato (Republicanos)",
+     "url": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul#Pol%C3%ADtica_e_administra%C3%A7%C3%A3o"
+    },
+    {
+     "title": "Comunicações",
+     "level": 3,
+     "text": "O sistema de telefones automáticos foi inaugurado na cidade em 1966. Já o sistema de discagem direta à distância (DDD) foi implantado em 1981 pela Telecomunicações de São Paulo (TELESP) com o código de área (0196). Na década de 90 o código DDD da cidade foi alterado para (019), para padronização do sistema telefônico com a telefonia celular que estava sendo implantada em todo o estado.",
+     "url": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul#Comunica%C3%A7%C3%B5es"
+    },
+    {
+     "title": "Filmagens na cidade",
+     "level": 3,
+     "text": "A cidade já foi palco de um filme brasileiro premiado no exterior. Trata-se de O Cangaceiro, filme de 1953 escrito e dirigido por Lima Barreto, com diálogos criados por Rachel de Queiroz. O filme foi rodado em Vargem Grande do Sul, pois segundo o diretor a paisagem da cidade se parecia muito com a nordestina.",
+     "url": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul#Filmagens_na_cidade"
+    },
+    {
+     "title": "Pessoas ilustres",
+     "level": 2,
+     "text": "João Pinto Fontão Washington Novaes - jornalista brasileiro que tratou com especial destaque os temas de meio ambiente e culturas indígenas.",
+     "url": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul#Pessoas_ilustres"
+    },
+    {
+     "title": "Igrejas Evangélicas",
+     "level": 3,
+     "text": "Entre as igrejas protestantes históricas, pentecostais e neopentecostais, encontram-se na cidade: Assembleia de Deus Ministério do Belém. Congregação Cristã no Brasil.",
+     "url": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul#Igrejas_Evang%C3%A9licas"
+    }
+   ],
+   "article": "Vargem Grande do Sul",
+   "url": "https://pt.wikipedia.org/wiki/Vargem_Grande_do_Sul",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "note": "Trechos do artigo da Wikipédia, cortados no fim de uma frase. Autoria: colaboradores da Wikipédia (histórico no link)."
+  },
+  "ibge": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "population": {
+    "value": 40133,
+    "year": 2022
+   },
+   "area_km2": {
+    "value": 267.178,
+    "year": 2022
+   },
+   "density": {
+    "value": 150.21,
+    "year": 2022
+   },
+   "estimate": {
+    "value": 41283,
+    "year": 2026
+   },
+   "url": "https://sidra.ibge.gov.br/tabela/4714",
+   "estimate_url": "https://sidra.ibge.gov.br/tabela/6579",
+   "source": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 4714) e estimativa de população (tabela 6579)"
+  },
+  "heritage": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [],
+   "note": "Bens e lugares levantados em páginas primárias (prefeitura, dossiês técnicos). Cada item mostra fonte e data."
+  },
+  "osmplaces": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "see": [
+    {
+     "name": "Barragem Eduíno Sbardellini",
+     "category": "atração",
+     "url": "https://www.openstreetmap.org/relation/7609169",
+     "lat": -21.8244344,
+     "lon": -46.8811954
+    },
+    {
+     "name": "Paróquia de Sant'Ana",
+     "category": "atração",
+     "url": "https://www.openstreetmap.org/way/547989667",
+     "lat": -21.8318298,
+     "lon": -46.8938519
+    },
+    {
+     "name": "Parque de Exposições",
+     "category": "parque temático",
+     "url": "https://www.openstreetmap.org/way/603158834",
+     "lat": -21.8351671,
+     "lon": -46.9280076
+    }
+   ],
+   "stay": [
+    {
+     "name": "Pousada da Dona Cidinha",
+     "category": "hotel",
+     "url": "https://www.openstreetmap.org/node/4705929489",
+     "lat": -21.8349006,
+     "lon": -46.8055612
+    }
+   ],
+   "source": "OpenStreetMap",
+   "license": "ODbL",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Dados colaborativos do OpenStreetMap: nome, categoria e link para o objeto no mapa. Podem estar incompletos."
+  },
+  "falls": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [],
+   "source": "OpenStreetMap (ODbL), Google Maps e lugares aprovados no mapa do Vulcan",
+   "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "note": "Só cachoeiras com nome e fonte. Pode estar incompleto: quem conhece uma cachoeira que falta pode sugeri-la no mapa."
+  },
+  "gmapsplaces": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [
+    {
+     "name": "Bosque Municipal",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Bosque+Municipal&query_place_id=ChIJN5m6BLsryJQRqKiN61Rs3P0",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.8243169,
+     "lon": -46.8855165,
+     "place_id": "ChIJN5m6BLsryJQRqKiN61Rs3P0"
+    },
+    {
+     "name": "Mansão Via Crucis",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Mans%C3%A3o+Via+Crucis&query_place_id=ChIJ6zdNBJ4tyJQRkbQbreFggNs",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.848599399999998,
+     "lon": -46.8572309,
+     "place_id": "ChIJ6zdNBJ4tyJQRkbQbreFggNs"
+    },
+    {
+     "name": "Mina do Zecão",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Mina+do+Zec%C3%A3o&query_place_id=ChIJq4mD_ggryJQRPMeu8XSSCbo",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.831521199999997,
+     "lon": -46.8802224,
+     "place_id": "ChIJq4mD_ggryJQRPMeu8XSSCbo"
+    },
+    {
+     "name": "Pico da toca",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Pico+da+toca&query_place_id=ChIJNUEdXf4vyJQR0nBXOVmdR08",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.8955928,
+     "lon": -46.95147,
+     "place_id": "ChIJNUEdXf4vyJQR0nBXOVmdR08"
+    },
+    {
+     "name": "Ponto do Peito",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Ponto+do+Peito&query_place_id=ChIJ2UXPLgAryJQRYnr29zeqFw0",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.8313854,
+     "lon": -46.8952312,
+     "place_id": "ChIJ2UXPLgAryJQRYnr29zeqFw0"
+    },
+    {
+     "name": "Praça da Bíblia",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+da+B%C3%ADblia&query_place_id=ChIJO3zhPuEryJQRuAhKmOOwa_g",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.8275517,
+     "lon": -46.8989903,
+     "place_id": "ChIJO3zhPuEryJQRuAhKmOOwa_g"
+    },
+    {
+     "name": "Praça Ivor José Barion",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Ivor+Jos%C3%A9+Barion&query_place_id=ChIJJw7IV2ApyJQRnYmiO2WoNiI",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.8242309,
+     "lon": -46.905190399999995,
+     "place_id": "ChIJJw7IV2ApyJQRnYmiO2WoNiI"
+    },
+    {
+     "name": "Praça Publica",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a+Publica&query_place_id=ChIJtXSXS_wryJQR_u-P_wdlw3s",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.8372778,
+     "lon": -46.9004638,
+     "place_id": "ChIJtXSXS_wryJQR_u-P_wdlw3s"
+    },
+    {
+     "name": "Represa",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Represa+Vargem+Grande+do+Sul&query_place_id=ChIJs-k3XusryJQRB2HTql_zQqY",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.8259904,
+     "lon": -46.8779922,
+     "place_id": "ChIJs-k3XusryJQRB2HTql_zQqY"
+    },
+    {
+     "name": "Trilha do sim - Música para casamentos",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Trilha+do+sim+-+M%C3%BAsica+para+casamentos&query_place_id=ChIJ1Sf9snprXKIRYNIqMuInsXQ",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.8275076,
+     "lon": -46.9088911,
+     "place_id": "ChIJ1Sf9snprXKIRYNIqMuInsXQ"
+    },
+    {
+     "name": "Zoológico Municipal",
+     "category": "Ponto turístico",
+     "url": "https://www.google.com/maps/search/?api=1&query=Zool%C3%B3gico+Municipal&query_place_id=ChIJa6e773sryJQRE-cz9DIPa_A",
+     "source": "Google Maps",
+     "collected_at": "2026-12-09",
+     "lat": -21.8214486,
+     "lon": -46.8830029,
+     "place_id": "ChIJa6e773sryJQRE-cz9DIPa_A"
+    }
+   ],
+   "source": "Google Maps",
+   "note": "Nome, categoria, coordenada e link do Google Maps, com a data da coleta. Achados já listados no OpenStreetMap não se repetem."
+  },
+  "visit": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [
+    {
+     "kind": "guia",
+     "label": "Wikivoyage: guia de viagem",
+     "url": "https://pt.wikivoyage.org/wiki/Vargem_Grande_do_Sul",
+     "note": "Texto colaborativo, CC BY-SA 4.0.",
+     "source": "Wikivoyage",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "kind": "mapa",
+     "label": "Mapa e lugares no OpenStreetMap",
+     "url": "https://www.openstreetmap.org/search?query=Vargem%20Grande%20do%20Sul%2C%20S%C3%A3o%20Paulo%2C%20Brasil",
+     "note": "Mapa colaborativo, ODbL.",
+     "source": "OpenStreetMap",
+     "license": "ODbL"
+    },
+    {
+     "kind": "hospedagem",
+     "label": "Hospedagem no Booking.com",
+     "url": "https://www.booking.com/searchresults.pt-br.html?ss=Vargem%20Grande%20do%20Sul%2C%20S%C3%A3o%20Paulo%2C%20Brasil",
+     "note": "Link para a busca do site. Preços e avaliações são do site.",
+     "source": "Booking.com"
+    },
+    {
+     "kind": "hospedagem",
+     "label": "Hospedagem no Airbnb",
+     "url": "https://www.airbnb.com.br/s/Vargem%20Grande%20do%20Sul--SP--Brasil/homes",
+     "note": "Link para a busca do site. Preços e avaliações são do site.",
+     "source": "Airbnb"
+    },
+    {
+     "kind": "atrações",
+     "label": "Atrações e roteiros no Tripadvisor",
+     "url": "https://www.tripadvisor.com.br/Search?q=Vargem%20Grande%20do%20Sul%20SP",
+     "note": "Link para a busca do site. Avaliações são do site.",
+     "source": "Tripadvisor"
+    }
+   ],
+   "note": "Atalhos por cidade. Não copiamos conteúdo de sites comerciais; cada cartão leva à fonte original."
+  },
+  "cnuc": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [],
+   "extra": [],
+   "source": "MMA, Cadastro Nacional de Unidades de Conservação (CNUC), arquivo cnuc_2026_07.csv (CC BY)",
+   "source_url": "https://dados.mma.gov.br/dataset/44b6dc8a-dc82-4a84-8d95-1b0da7c85dac/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379/download/cnuc_2026_07.csv",
+   "list_url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
+   "total_in_cnuc": 3576
+  },
+  "news": {
+   "fetched_at": "2026-12-28T21:14:13.402Z",
+   "items": [
+    {
+     "title": "Moradores de Vargem Grande do Sul reclamam de água suja nas torneiras",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPS0RRZWtHLVpmRmZFOXM4X0lHLS05VDZxSUNyYVB0MGxSNUJLakx0VG9YY05WN0NZNGkwQUpPRDlwR2puUzhIc2VKcUE0Z3R1T1EtRVZCcFk3N3BPcUlwZDA2TXRLRDlnMm5xNTFpQTM3S1hXZUVPd25NUWlMc1RvZUs5MFJENEd3bnBQbGhCcGtjNFlJYTE0czh3QUFkNVFTOHpXWGtITTlPSlZzeEtTN2JPSC1rZndKNkg3UUFoSjVzSEtpci1tQTdPaEJxRlVMczJIMlB1RUZfRm5vRHVmd3lZbTZSLV9BTVk3T2pvS0szOU42U0HSAYQCQVVfeXFMTkRUZ2Q1dVlhSUNSRy00SVNSLXg1N3BQcF82RGp2V25tZlRaQ1JnSDJUa2x3OEFxMVN0aml6M25pXzY2aHBjaV9ab3RiSWpBUXpRVnYtR3JfbGpRODB6bVZ5S2p3eVRXZ1FzVUQ3OTNQaFRaUjlFXzJGTUlIUDVkZWEyZEJpNUF5ZTZKaHRoMzdLcFVLTnVwOUV3MEdmWGk5U0lOb1ppOElfTzRQbEJ2QTBJTHNtMEZIMmVPX19SM0J6RkVYY2RfTFVtQlFUb3pkSXM1cWYxUWxfYTB4VXlwbWNwMjhoblhLbFdRc0xjVUhoX3M5V3pDc0h5eXczNXQwS3I0SlM?oc=5",
+     "source": "G1",
+     "date": "2026-12-28",
+     "collected": false
+    },
+    {
+     "title": "DEFESA CIVIL ORIENTA POPULAÇÃO SOBRE PREVISÃO DE TEMPESTA...",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdU4yWEFueDVjWkZ1M1cxaHNNcUdNaVdocXVrbnNiMGRYOURONGFBbnVjZ0s2b29EQzZjUEZJdDg1aTUzMmNMbFFVVmZtUE5heXB1Sl9yRHJxTkFkaHNzNmFHYUQtc0d0Y3JWbnJ1SGN4M2pITVI0cDc2c2tqa2FPVjRtdWNjMmxueDktVVN2ZkhMYWhHeDQ3ZkZGVGhMeTF5dC02cS1kc0xCd0tBYjZpOUdvaXVNVjZ4TGc?oc=5",
+     "source": "Prefeitura de Vargem Grande do Sul",
+     "date": "2026-12-23",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Vargem Grande do Sul (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOc3VZVUNqVTZHOWM0aEpDd2YxcE9fVlBvOE5Zc2lGUUhMWFNzQzRIWjVlZUV1VzZMRG5Nd2ZFdGdMUkNoQnl2eTJYeE5UNnFURXkwN1pfMER1akVROVFsMUQ3QTBmejd3VEdIemt3bk0yd0l0RjRIaXQ2aGhxcjdzWWFzVUh2ZjZBUlAxdUt5dG5wemdxVjQwYWd1empHbTNNMzg0Z3pfemRBLTB2UHVUZWxUMFNxSkl0NmtpcmZYekRHczh1c2JXcFNhdTFDNlhUQ3A2V3hpdGpsc0l3eDhQeHh6WGlIQzZBSmxFcFRoeTJ5U05lbXBCUzFNNDVyVEVCMW9MVDA2X19RYVRlLVVtUC1vUDAyOXN5cjV6bEI3V3N6WlZUdTRLX3pOQVZwUdIBvAJBVV95cUxNaTkwVHdYZXdkemxrNXVVMmYtcWhoby01TF9vQnZvMnpaSHhSNmpiSG5MdDcxYWwtZ091ZWhqeE5zNHU4aDdJWGdTZDctNUcwOElPSEo5MWRFblpnYzNUVURVa3FldVEzRzVUNnZ3ZHRucTNldWx3UEZlVS1YSU9JNHM5SkYtcW1xN1dPU3NWTEw0RDdtWHp0Ul80elV3U2R0cFJ5YndXZl9oZXlGcldjS0g5TDd4dzRCZEZIS1E1WXRId256MWRPMy1wM29sZXpaR0lZTnYxbl9Ib3VmWFVPcEEwNGR3ZW5fTUF1TWZQc0xyMDFOOUFVZG1ZRFJzblJITFZrQXhYU19fSl8xamhmUmVVLVBNbEVSZG9EcGVKX2I2bEd4cXhrNDdqMC1nN1Y3MUpTNDFPMGd0cDE2?oc=5",
+     "source": "G1",
+     "date": "2026-12-22",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Vargem Grande do Sul (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNaHJrSi1KRDVGc3J1b2NIMFdHSFNMaGFlbnNMSUlHNmFuN29uemhfTWtwS0JKVnFWOTNHQ0dBQU9pd0hiTzlqZHZjdHE1ZGhabVBNbUZkZ2pVOVYtWXl0cmFMYlJNX2UtNXdrN0NBdlE0TzlVNF8xSTZHWDlzemp0Z05aV1liX3JOYjdycm1NbjB3dlJWMWFnMzAzTlhRMHBNNWxTZHRJZThWMjJuOWRDUnlFNnZCNWUwSVdXUWlhcXV3U3NNcGQ5cEVIUm9yVTlCd3JJWDJFOEJBQzAwTjE3NzdOM3Vvc3MzY1p6d2hrNDdWQkpMMGdRandzLTk0clZ4MUc5OE5lWWhJc0V1dkM0R1ZZTXhOUktjY3RpS3kxMFFUNnk2WXdEWFZ0MlDSAbsCQVVfeXFMT0c0MThmUGhRNnlkcl9yZnFHSzNyNzFJd1QtZjdxZVljLXdxcXRvcGxUU0VrVV9adTRhQThBYmFSTEpnQ2tRaktHUnRTRzlkRnBDaXJxakljc1RZcWxMdTA1WHdsbmU3bnNwQ1E5YnFDS3E2dERRX1dFYkZCZ0JkdkhrclJiTElUQktlSGoyV2FqSkVBNVBKSW9EdlhuTDJQOUNsZEZJejRvbk5VQkU4eV9ueG0wdG5BWmwzaVU2bnFEV0FWa3hoMThWa0trQm1MQWJqUHRvS216ZkpMX2FMM3hRVkhabGo1dWZQc0Q0Wk03SWVxS1N4VUtrbDdla0I1VnR4cFZvcUFTVzRqTXBXdmZGZmxHXzl3OEVrX0RzQVRTNmpfdDNBWFA4ektNVmJXYTItQWJyWjMtNXA4?oc=5",
+     "source": "G1",
+     "date": "2026-12-21",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Vargem Grande do Sul (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQVl9XQjRJZTJzVldYZ1Noa05wcUpreXVHbDcyMGNoTkNLTGpRTzdQOTU0YlNxTXFZM0VOMUxQVUJCVDdWWFdsUHJtNlgzeE9xVG9IaElWS0ZtUVhDWmdZOWpPMXV2RUJ2bEpiV3JvTHdONDZfS0h0ckNncnhjRzNwQ2lUbDVNRjNtOUhacGJwS1p3VDJ4Um1iTTAyWC12eTlVMGxiY0ttemdkOE1wZlBzV3V1NzlMWWtXTHVDSnZFMkZacjVjdk4tUWlrUUlHQzlueXVxLUNTaWxTU1ludTNiTHV5UG9IcF9Zb012akI5NzZURDFETGI5ZEgzWmJfYkotcHhZaC0wNS1TRUxKX0xqLTVSdFBiY3kySDgwUmVRdkdBZ9IBsAJBVV95cUxOYmxkVG5sUDJZWFZkTnZEY0I0Z2t0b0x4WDl4bXA3a0ZrUWRlRVpWb3p2YTNxdm9XdzVZdURROWRZT1M5dmxVb004dEhoWU8tM2s4bVFqS2dzNzJaV0ZEWjh6RU91VWdfT2pvT05BUlFDbHBXSHVndkNDVUNZQVJxUXQxNnh0a3BORnJzTFNCM2JMakljR29PX0hHYklhOTFUZ1kwaHlvZTNIMkxuNGdFX3VBNER3c09HcklzQnF6a0Y2TlJrX1B4cTVCQXg4S0VxUjB3aEVyQ3lkMFVRSWpocklZUnJjM2JTU01aQktReHExdG1fdnZJWWdveTVod0RjNWRibnk2V2dfSUFqeVJ4U2JWZnNEc1BXa0lvbjN2TU1ULUdEZk9CU2lrbGRyel9Y?oc=5",
+     "source": "G1",
+     "date": "2026-12-20",
+     "collected": false
+    },
+    {
+     "title": "Previsão do tempo hoje para Vargem Grande do Sul (SP): Sol com muitas nuvens a nublado com chuva de manhã; tarde e noite com temporal",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOazlXZmRCRzlNck9XbUlaQl9UR3ZOb0Nobm5lb2xkcXo3bjloR2Z1WHBRZDVHemF0ejVDd0lvQkdUb2IxT2lzZVI2OGJZaGVjdHc1LVVaOTF3QnhrbUhnVzBNYkN5dE9EQ25HMU43UXNDYl9WekVGMUpUZFp6bkNsM1ozeU5rUjZ0dWFSbnhKX1hwbWozWGRFcFNDYmZlTEJKYXFiWHJpR2c2SEVKaUV2SWl6b2h3RmVtT3ltXzlTczdSYWF0TUV2UWZFekVNY0sxTFlsakxFZU00TlMzY3dha0JHWmFfa3JkLVI0S2o1QWFWYlozcjBMdmJIMWp3b2hxQU5JUkdTU0Q4bzFmaU1wNlE3bGp3Q3lXbXRvN0tUTVFqUdIBsAJBVV95cUxNdDN6Y3NOUUlOSnRBVHBrZWpOc1J4bGJXWG5LQWZpb3d5MElFalV4aW8xYjdPRW9TTk9wVWRSRlBhMFoxblM0Q0ZOckUxb1JxZ1VWbXZqcW5TLS1DdXdsaGpmN1dtcjdYN1h3WHEwWGNyZ0NHVWlqM2VEY05QVVg4SVJpXzB2S1l1NUR3SEVtUG1zaVlDX0V3Z0RzQXFZcDhsYnZKdFFydlJEc0o3dm5xX1NXeE1GeFJzaDFxcXdFMnZhczR2S0EyT2xfeFV0cHpkRG1aVTVNeThrcmhEa2puR0NmNzZHYzNwcm11X2JxSHlTNE9FREdPUS1sa0drTEVsd3l1SEZ1ZldvNzI5LTBqbTNuQlhyaDkxNHMxSW9hRTlQSGJTOXc4c3FpVDhtbVdt?oc=5",
+     "source": "G1",
+     "date": "2026-12-16",
+     "collected": false
+    },
+    {
+     "title": "Orquestra Conexão - Prefeitura de Vargem Grande do Sul",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5MmtlMnl6TENlNlYxWEo3bVc1bjFyUnNNdEtjMjJBZUZxNWVldS00ME5IUENLYWZNLTM0MENFV0w0R25hQ3VsNmRmc3poMzdQa2MzenRaQlA0bzVURmZTTnhucUxSUEcybkxkQ0pzek5wYWNhU29fVA?oc=5",
+     "source": "Prefeitura de Vargem Grande do Sul",
+     "date": "2026-12-09",
+     "collected": false
+    },
+    {
+     "title": "Passarela do Rio Verde, em Vargem Grande do Sul, está interditada após forte chuva",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQYXBnaE9JY0NLY01IT1NRTHRSemE5VW1IT0FQa0FfZFZucEFOM3VvVEdzd0ZsMlFhdjI3ZmFsdTRkdDhoY29IdGxZRnpiMXNpLVRNRWhvN1RkRmM0bllRX1dzbkFXODAzVllDVFJnZmU1ekFyNE4xdTJvNWNsRldOaXNicFVoYTB6NUtOc1BfellHV1k4VHFmcXQ4aUpNbFV4ZG1ZXzlOUnJjcGVLSHVpNFpRcFUyeVl6SWdDQ3hfc1VyWWdrUGN5ZzVEY1ItSUpXa19RSE5lMUpkcFU0S1dRZHdJUFlaNTZvNkpBdlNEazZpWGx4eEREMGZzQ0x1WmhuMXc3b9IBkwJBVV95cUxONll3X3o4ejNkMHhzVHZ5OTc4REVrS1pzOGt5Sl8zeHp5c1NNSnZZZVRqbnIxNzR3WWZfb3gya3p6TWhIeFFpY2FvdmRyWFE3dWIxUVdjYWxhUXZlNnViZmQ3R0JxSWRNTG9qelBsc2ZJMXE0SWJmN2wwdTRXZkNrY012SEhDbW10cXRCMnUyZU1qYUZXd212OW1sUzZzYVZCNXZSQmU5ZmR3NmJWRFZ0ci0wSFJEYnc0b0lqOUpiSklkMGQxUlBOSmZSRmRoYXhzeU5pUXNjeXlfd3RSZ2pfR3BHT0pVVkVzemhrUXdvMzRPczh4NzNsOVlMX1lJZHUxd2hvWGQzYzFwbWlXcVFUMFdOMA?oc=5",
+     "source": "G1",
+     "date": "2026-11-30",
+     "collected": false
+    },
+    {
+     "title": "link de acesso para protocolo de defesa de autuação - Prefeitura de Vargem Grande do Sul",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ3g4LVp1X1p2YXVvbXZlWjVYeEljY2RPaVNqcWw3ZV9aWmowNEJlVFNzdkVkcTJuTVBHZnc2TmN5NnBPd1hiSEl3bzFUdWlHU0UxYVhKc2NJZFMwd04zV0JWc3JuRDJIcUhKOW9NRTJDX1U3SHExVUxhYW1xRHY3U0RNVlNVb1d5aS1EZ3ZrSU5EeTNKWmNyR3BRNmJMS1piemxSY21wVnRMTU0?oc=5",
+     "source": "Prefeitura de Vargem Grande do Sul",
+     "date": "2026-05-26",
+     "collected": false
+    },
+    {
+     "title": "Água oleosa e amarelada: dejetos irregulares de mineradora em rio causaram problema, diz prefeitura",
+     "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/04/17/agua-oleosa-e-amarelada-dejetos-irregulares-de-mineradora-em-rio-causaram-problema-diz-prefeitura.ghtml",
+     "source": "globo",
+     "date": "2026-04-17",
+     "collected": false
+    },
+    {
+     "title": "A Prefeitura Municipal de Vargem Grande do Sul, por meio do Departamento de Cultura e Turismo, torna pública a Inscrição de P",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV2NudnIxQWhOOTVpWnZLNWxEMlBVZ0hydFMxQzdKSGYtM09LMU9ZNk1ZNzcwY0NJNlpNZnBCdFFpVm80YVp2ZXVVWGZvTWhsTHpaQUVWS0F5MDZna0hoLURtMXNVdDhGS3RCQ3pYczJIWXZDb1VWM2QzczdVdWhqcUZmOEpnSHVEbWl0VzNVZERGTG1RU2hZYTl3?oc=5",
+     "source": "Prefeitura de Vargem Grande do Sul",
+     "date": "2026-04-15",
+     "collected": false
+    },
+    {
+     "title": "DIÁRIO DE BORDO - VEÍCULO OFICIAL",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVpCNkQ5c0JNYUhZTzVmRlVhTW5MMkR5aHZQYUt1OE1GcHlXRG96d2g3MnJmZXNsNktHTkJDLVJQR2ZGNFoydmtjQXBXRmptSHFKaGNRNkpZVGdRV0NkQ1ZDbmwyTXJJdEtLVnk4VTFkSXEyYUgwZjlLaG1RMXZXMVJFdEN2WWdEZWdlaVhHV0F0eVcyTy04ODF1Y1lCN0d2ejhOWVhWTGlXclE5X2JMYU1LR3hWUQ?oc=5",
+     "source": "Prefeitura de Vargem Grande do Sul",
+     "date": "2026-02-13",
+     "collected": false
+    }
+   ]
+  }
+ },
+ "status": [
+  {
+   "id": "wikipedia",
+   "ok": true
+  },
+  {
+   "id": "wikidata",
+   "ok": true
+  },
+  {
+   "id": "photos",
+   "ok": true,
+   "skipped": true
+  },
+  {
+   "id": "inat",
+   "ok": true
+  },
+  {
+   "id": "camara",
+   "ok": false,
+   "error": "camara: o site responde com verificacao de robo (\"Bot Verification\"), sem HTML publico para leitura automatica",
+   "kept_previous": true
+  },
+  {
+   "id": "culture",
+   "ok": true
+  },
+  {
+   "id": "munic",
+   "ok": true
+  },
+  {
+   "id": "pnab",
+   "ok": true
+  },
+  {
+   "id": "osm",
+   "ok": true
+  },
+  {
+   "id": "wikisections",
+   "ok": true
+  },
+  {
+   "id": "ibge",
+   "ok": true
+  },
+  {
+   "id": "heritage",
+   "ok": true
+  },
+  {
+   "id": "spots",
+   "ok": true,
+   "skipped": true
+  },
+  {
+   "id": "geopark",
+   "ok": true,
+   "skipped": true
+  },
+  {
+   "id": "osmplaces",
+   "ok": true
+  },
+  {
+   "id": "falls",
+   "ok": true
+  },
+  {
+   "id": "gmapsplaces",
+   "ok": true
+  },
+  {
+   "id": "visit",
+   "ok": true
+  },
+  {
+   "id": "cnuc",
+   "ok": true
+  },
+  {
+   "id": "news",
+   "ok": true
+  }
+ ]
+}

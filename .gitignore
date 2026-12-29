@@ -1,0 +1,18 @@
+node_modules
+.nuxt
+.output
+dist
+.data
+*.log
+.env
+.env.*
+public/data/municipios/_places.json
+jornal/out/
+scripts/.cache
+
+# rascunhos de posts sociais (gerados por scripts/social/generate-posts.py)
+social-drafts/
+
+# cache python
+__pycache__/
+*.pyc
